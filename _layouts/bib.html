@@ -1,4 +1,11 @@
-<div class="lc-paper">
+{% if entry.patentnumber %}
+<div class="lc-paper" data-patent id="{{ entry.key }}">
+  <div class="lc-paper-head"><span class="lc-venue">Patent</span> <span class="lc-paper-title">{{ entry.title }}</span></div>
+  <div class="lc-authors-line">{{ entry.inventors }}</div>
+  <a href="{{ entry.url }}">{{ entry.patentnumber }}</a>
+</div>
+{% else %}
+<div class="lc-paper" id="{{ entry.key }}">
   <div class="lc-paper-head">
     {%- if entry.abbr %}<span class="lc-venue">{{ entry.abbr }}</span>{% endif %}
     <span class="lc-paper-title">{{ entry.title }}</span>
@@ -22,3 +29,4 @@
     {%- if entry.code %}<a class="lc-btn small" href="{{ entry.code }}">Code</a>{% endif %}
   </div>
 </div>
+{% endif %}

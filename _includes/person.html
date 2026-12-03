@@ -1,5 +1,5 @@
 {%- assign p = include.p -%}
-<article class="lc-card lc-person">
+<article class="lc-card lc-person{% if p.lead %} lc-person-lead{% endif %}">
   {%- if p.photo %}
   <img class="lc-avatar" src="{{ p.photo | prepend: '/' | relative_url }}" alt="{{ p.name }}" width="96" height="96" loading="lazy">
   {%- else %}
@@ -9,6 +9,8 @@
     <h2 class="lc-ctitle">{{ p.name }}</h2>
     <p class="lc-role">{{ p.role }}</p>
     {%- if p.bio %}<div class="lc-bio">{{ p.bio | markdownify }}</div>{% endif %}
+    {% if p.teaching %}<h3>Teaching</h3>
+    <div class="lc-bio">{{ p.teaching | markdownify }}</div>{% endif %}
     <p class="lc-iconlinks">
       {%- for k in p.links %}
       {%- assign kind = k[0] -%}

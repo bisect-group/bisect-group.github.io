@@ -57,3 +57,11 @@ cards:
     links:
       - {label: Paper, url: "https://doi.org/10.1021/acs.jcim.5c02769"}
       - {label: Code, url: "https://github.com/bisect-group/fgmolprop"}
+  - title: SINDy-CRN
+    research_only: true
+    tag: "Reaction network identification · CDC 2023"
+    summary: >-
+      Which reactions explain the changes in concentration measured over time?
+      SINDy-CRN uses sparse regression to select reactions that fit the measurements and satisfy the constraints of a chemical reaction network.
+    links:
+      - {label: Paper, url: "https://doi.org/10.1109/CDC49753.2023.10384032"}

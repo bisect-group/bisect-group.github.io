@@ -6,7 +6,8 @@ layout: default
 <div class="lc-wrap lc-section lc-page">
   <h1 class="lc-pagetitle">{{ page.title }}</h1>
   {{ content }}
-  <div class="lc-people">{% for p in current %}{% include person.html p=p %}{% endfor %}</div>
+  {% for p in current %}{% if p.lead %}{% include person.html p=p %}{% endif %}{% endfor %}
+  <div class="lc-people">{% for p in current %}{% unless p.lead %}{% include person.html p=p %}{% endunless %}{% endfor %}</div>
   {%- if alumni.size > 0 %}
   <h2 class="lc-sub">Alumni</h2>
   <div class="lc-people">{% for p in alumni %}{% include person.html p=p %}{% endfor %}</div>

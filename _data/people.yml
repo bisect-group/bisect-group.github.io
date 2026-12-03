@@ -1,12 +1,18 @@
 # TODO: Lab may want to hide student emails.
 - name: Nirav Pravinbhai Bhatt
+  lead: true
   role: Head of lab; Associate Professor
   group: current
   photo: assets/img/people/nirav.webp
   bio: >-
     Nirav Bhatt has a BE in Chemical Engineering from The M. S. University of Baroda, an MTech from IIT Madras, and a DSc from EPFL, Switzerland.
     He is an Associate Professor at the Wadhwani School of Data Science and AI (WSAI) and the Department of Biotechnology, IIT Madras, and Program Chair of the MTech in Data Science and AI at the IIT Madras Zanzibar campus.
+    Before joining the faculty, he held a DST–INSPIRE Faculty Fellowship in Chemical Engineering at IIT Madras.
     He is affiliated with RBCDSAI and IBSE at IIT Madras. His research covers modelling and identification of biological and chemical systems, bioprocess control, and machine learning for engineering systems.
+  teaching: |
+    Nirav introduced two courses at IIT Madras. In **BT5091**, students use Python to analyse biological data and implement a method from a published paper. **BT5450** covers data-driven modelling and optimisation of bioprocesses.
+
+    He co-authored [*Process Control Fundamentals*](/publications/#rengaswamy2020process) with Raghunathan Rengaswamy and Babji Srinivasan.
   links:
     email: niravbhatt@iitm.ac.in
   todo: "add scholar/website links."

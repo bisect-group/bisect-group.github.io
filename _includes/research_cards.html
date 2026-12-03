@@ -1,6 +1,7 @@
 {%- assign cards = site.data.research.cards -%}
 <div class="lc-cards-wide">
   {%- for c in cards %}
+  {%- if c.research_only and include.full != true %}{% continue %}{% endif %}
   <article class="lc-card lc-item">
     {%- if c.image and include.full %}<img class="lc-thumb" src="{{ c.image | prepend: '/' | relative_url }}" alt="" loading="lazy">{% endif %}
     {%- if c.tag %}<span class="lc-venue">{{ c.tag }}</span>{% endif %}
