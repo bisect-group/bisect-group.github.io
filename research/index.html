@@ -15,7 +15,7 @@
   const t = localStorage.getItem("lc-theme");
   if (t) document.documentElement.dataset.theme = t;
 </script>
-<link rel="stylesheet" href="/assets/css/site.css">
+<link rel="stylesheet" href="/assets/css/site.css?v=1796328157">
 
 </head>
 <body>
@@ -82,6 +82,12 @@
     <h2 class="lc-ctitle">Functional groups for molecular property prediction</h2>
     <p>FGMolProp predicts molecular properties from the functional groups in a molecule. This gives representations that chemists can interpret, and it works on more than 35 datasets.</p>
     <div class="lc-buttons"><a class="lc-btn small" href="https://doi.org/10.1021/acs.jcim.5c02769">Paper</a><a class="lc-btn small" href="https://github.com/bisect-group/fgmolprop">Code</a>
+    </div>
+  </article>
+  <article class="lc-card lc-item"><span class="lc-venue">Reaction network identification · CDC 2023</span>
+    <h2 class="lc-ctitle">SINDy-CRN</h2>
+    <p>Which reactions explain the changes in concentration measured over time? SINDy-CRN uses sparse regression to select reactions that fit the measurements and satisfy the constraints of a chemical reaction network.</p>
+    <div class="lc-buttons"><a class="lc-btn small" href="https://doi.org/10.1109/CDC49753.2023.10384032">Paper</a>
     </div>
   </article>
 </div>
