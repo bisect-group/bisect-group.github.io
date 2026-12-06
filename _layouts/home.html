@@ -1,32 +1,43 @@
 ---
 layout: default
 ---
-<section class="lc-hero lc-wrap">
-  <span class="lc-venue">IIT Madras · Wadhwani School of Data Science and AI</span>
-  <h1 class="lc-title">{{ site.title }}</h1>
-  <div class="lc-tagline">{{ content }}</div>
-  <div class="lc-logos">
-    <img src="{{ '/assets/img/logos/iitm.webp' | relative_url }}" alt="IIT Madras" width="52" height="52">
-    <img src="{{ '/assets/img/logos/wsai.webp' | relative_url }}" alt="Wadhwani School of Data Science and AI" width="45" height="52">
-    <img src="{{ '/assets/img/logos/rbcdsai.webp' | relative_url }}" alt="RBCDSAI" width="39" height="52">
-    <img src="{{ '/assets/img/logos/ibse.webp' | relative_url }}" alt="IBSE" width="52" height="52">
+{%- assign areas = site.data.research.areas -%}
+<section class="bl-hero" data-dotfield-root>
+  <div class="bl-hero-figure">
+    <canvas class="bl-field" data-dotfield="hero" role="img" aria-label="A field of dots that lights up in turn as a molecule, a reaction, a network, a process and a population: the five scales the lab works at."></canvas>
+  </div>
+  <div class="bl-hero-lockup">
+    <h1 class="bl-logo"><span class="bl-logo-a" data-dotfield-mask>BiSECt</span> <span class="bl-logo-b" data-dotfield-mask data-dotfield-gain="2.5">Lab</span></h1>
+    <p class="bl-tagline" data-dotfield-mask="soft">{% for line in page.tagline %}<span>{{ line }}</span> {% endfor %}</p>
+  </div>
+  <div class="bl-hero-scales">
+    <div class="bl-scales" role="group" aria-label="Scales the lab works at">
+      {%- assign pressed = "true" -%}
+      {%- for a in areas %}{% for sc in a.scenes %}
+      <button type="button" data-dotfield-tab="{{ sc.key }}" data-caption="{{ sc.line | default: a.title | escape }}" aria-pressed="{{ pressed }}">{{ sc.label }}</button>
+      {%- assign pressed = "false" -%}
+      {%- endfor %}{% endfor %}
+    </div>
+    <p class="bl-scale-line" data-dotfield-caption data-opening="BioSystems Engineering and Control Lab">{{ areas[0].scenes[0].line | default: areas[0].title }}</p>
   </div>
 </section>
 
-<section class="lc-section lc-wrap">
-  <h2>Research</h2>
-  {% include research_cards.html %}
-  <p class="lc-more"><a href="{{ '/research/' | relative_url }}">All research</a></p>
+<section class="bl-section bl-about">
+  <div class="bl-wrap">
+    {%- comment %} The lab's full name. The letters that make up "BiSECt" are bold. {% endcomment %}
+    <p class="bl-fullname"><span class="bl-sr">BioSystems Engineering and Control Lab</span><span aria-hidden="true"><b>Bi</b>o<b>S</b>ystems <b>E</b>ngineering and <b>C</b>on<b>t</b>rol Lab</span></p>
+    <div class="bl-about-body">
+      <h2 class="bl-eyebrow">Our Research</h2>
+      {{ content }}
+    </div>
+  </div>
 </section>
 
-<section class="lc-section lc-wrap narrow">
-  <h2>Latest news</h2>
-  {% include news_list.html limit=5 %}
-  <p class="lc-more"><a href="{{ '/news/' | relative_url }}">All news</a></p>
+<section class="bl-band bl-band-plain">
+  <div class="bl-wrap">
+    <p class="bl-eyebrow">Selected Publications</p>
+    <div class="bl-pubs bl-pubs-flat">{% bibliography -f papers -q @*[selected=true]* -g none %}</div>
+    <p class="bl-more"><a href="{{ '/publications/' | relative_url }}">All publications &gt;&gt;</a></p>
+  </div>
 </section>
-
-<section class="lc-section lc-wrap narrow">
-  <h2>Selected papers</h2>
-  <div class="lc-papers">{% bibliography -f papers -q @*[selected=true]* -g none %}</div>
-  <p class="lc-more"><a href="{{ '/publications/' | relative_url }}">All publications</a></p>
-</section>
+<script src="{{ '/assets/js/dotfield.js' | relative_url }}" defer></script>

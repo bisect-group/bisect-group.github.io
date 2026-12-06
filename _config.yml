@@ -7,7 +7,7 @@ baseurl: ""
 github_url: https://github.com/bisect-group
 
 include: [_pages]
-exclude: [README.md, LICENSE, vendor, .github]
+exclude: [README.md, LICENSE, vendor, .github, scripts]
 
 collections:
   news:

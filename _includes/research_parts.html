@@ -1,0 +1,15 @@
+{%- comment %}
+  The sub-problems of a research area or topic.
+    parts  list of {title, text}
+    intro  optional line above them; when given, the parts are numbered I, II, III
+    tag    heading element for each title (h3 or h4)
+{% endcomment -%}
+{%- if include.intro %}<p class="bl-parts-intro">{{ include.intro }}</p>{% endif %}
+<div class="bl-parts{% if include.intro %} bl-parts-numbered{% endif %}">
+  {%- for part in include.parts %}
+  <section class="bl-part">
+    <{{ include.tag }} class="bl-part-title">{{ part.title }}</{{ include.tag }}>
+    <p>{{ part.text }}</p>
+  </section>
+  {%- endfor %}
+</div>
