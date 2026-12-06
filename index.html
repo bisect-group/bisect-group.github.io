@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-hero="band-inset" data-behind="soft" data-strength="medium" data-gaps="filled" data-crowd="block" data-shape="lens" data-opening="none" data-font="inter" data-palette="mono" data-areas="rows" data-portraits="circle">
 <head>
   <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1"><title>BiSECt Lab</title><meta name="description" content="The BioSystems Engineering and Control (BiSECt) Lab at the Wadhwani School of Data Science and AI, IIT Madras.">
@@ -11,190 +11,174 @@
 <link rel="icon" href="/assets/img/logos/favicon.ico" sizes="any">
 <link rel="icon" href="/assets/img/logos/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/assets/img/logos/apple-touch-icon.png">
-<script>
-  const t = localStorage.getItem("lc-theme");
-  if (t) document.documentElement.dataset.theme = t;
-</script>
-<link rel="stylesheet" href="/assets/css/site.css?v=1796328157">
+<link rel="stylesheet" href="/assets/css/site.css?v=1796550408">
 
 </head>
 <body>
-<a class="lc-sr lc-skip" href="#main">Skip to content</a>
-<header class="lc-site-header">
-  <div class="lc-wrap lc-bar">
-    <a class="lc-brand" href="/">
-      <img src="/assets/img/logos/bisect.webp" alt="" width="30" height="26">
-      <span>BiSECt Lab</span>
-    </a>
-    <button class="lc-theme" id="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false">
-      <svg class="lc-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12.800A9 9 0 1 1 11.200 3a7 7 0 0 0 9.800 9.800z"/></svg>
-<svg class="lc-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.900 4.900l1.400 1.400m11.400 11.400 1.400 1.400M2 12h2m16 0h2M4.900 19.100l1.400-1.400M17.700 6.300l1.400-1.400"/></svg>
-
+<a class="bl-skip" href="#main">Skip to content</a>
+<header class="bl-header">
+  <div class="bl-wrap bl-bar">
+    <div class="bl-affil">
+      <a href="https://www.iitm.ac.in/"><img src="/assets/img/logos/iitm.webp" alt="Indian Institute of Technology Madras" width="48" height="48"></a>
+      <a href="https://wsai.iitm.ac.in/"><img src="/assets/img/logos/wsai.webp" alt="Wadhwani School of Data Science and AI" width="41" height="48"></a>
+    </div>
+    <button class="bl-menu" type="button" aria-expanded="false" aria-controls="bl-nav">
+      <span class="bl-menu-bars" aria-hidden="true"></span><span class="bl-sr">Menu</span>
     </button>
-    <nav class="lc-nav" aria-label="Main">
+    <nav class="bl-nav" id="bl-nav" aria-label="Main">
       <a href="/" aria-current="page">Home</a>
       <a href="/research/">Research</a>
+      <a href="/people/">Lab Members</a>
       <a href="/publications/">Publications</a>
-      <a href="/people/">People</a>
-      <a href="/news/">News</a>
+      <a href="/software/">Software</a>
+      <a href="/contact/">Contact</a>
     </nav>
   </div>
 </header>
 
 <main id="main">
-<section class="lc-hero lc-wrap">
-  <span class="lc-venue">IIT Madras · Wadhwani School of Data Science and AI</span>
-  <h1 class="lc-title">BiSECt Lab</h1>
-  <div class="lc-tagline"><!-- TODO: Nirav to approve this summary. -->
-<p>The BiSECt lab (BioSystems Engineering and Control) is led by Dr. Nirav Pravinbhai Bhatt at the Wadhwani School of Data Science and AI, IIT Madras. We build models of biological and chemical systems from data. Our work covers metabolic network reconstruction, reaction network identification, machine learning benchmarks for enzymes and molecules, and process control. We release our methods as open-source software.</p>
-</div>
-  <div class="lc-logos">
-    <img src="/assets/img/logos/iitm.webp" alt="IIT Madras" width="52" height="52">
-    <img src="/assets/img/logos/wsai.webp" alt="Wadhwani School of Data Science and AI" width="45" height="52">
-    <img src="/assets/img/logos/rbcdsai.webp" alt="RBCDSAI" width="39" height="52">
-    <img src="/assets/img/logos/ibse.webp" alt="IBSE" width="52" height="52">
+<section class="bl-hero" data-dotfield-root>
+  <div class="bl-hero-figure">
+    <canvas class="bl-field" data-dotfield="hero" role="img" aria-label="A field of dots that lights up in turn as a molecule, a reaction, a network, a process and a population: the five scales the lab works at."></canvas>
+  </div>
+  <div class="bl-hero-lockup">
+    <h1 class="bl-logo"><span class="bl-logo-a" data-dotfield-mask>BiSECt</span> <span class="bl-logo-b" data-dotfield-mask data-dotfield-gain="2.5">Lab</span></h1>
+    <p class="bl-tagline" data-dotfield-mask="soft"><span>AI and Control</span> <span>for Biological Systems</span> </p>
+  </div>
+  <div class="bl-hero-scales">
+    <div class="bl-scales" role="group" aria-label="Scales the lab works at">
+      <button type="button" data-dotfield-tab="molecules" data-caption="AI for Drug Discovery: de-novo generation of molecules" aria-pressed="true">Molecules</button>
+      <button type="button" data-dotfield-tab="reactions" data-caption="AI for Drug Discovery: synthesis pathway design" aria-pressed="false">Reactions</button>
+      <button type="button" data-dotfield-tab="networks" data-caption="Construction and Analysis of Genome-scale Metabolic Models using Omics Data" aria-pressed="false">Networks</button>
+      <button type="button" data-dotfield-tab="processes" data-caption="Data-driven Monitoring and Control of Bioprocesses" aria-pressed="false">Processes</button>
+      <button type="button" data-dotfield-tab="populations" data-caption="Public Health Modeling" aria-pressed="false">Populations</button>
+    </div>
+    <p class="bl-scale-line" data-dotfield-caption data-opening="BioSystems Engineering and Control Lab">AI for Drug Discovery: de-novo generation of molecules</p>
   </div>
 </section>
 
-<section class="lc-section lc-wrap">
-  <h2>Research</h2>
-  <div class="lc-cards-wide">
-  <article class="lc-card lc-item"><span class="lc-venue">NeurIPS 2026 · Benchmark</span>
-    <h3 class="lc-ctitle">Leak-CURBER</h3>
-    <p>Leak-CURBER is a benchmark for enzymatic reaction tasks with leakage-aware data splits. It covers kinetic parameter prediction, binding affinity, enzyme classification, enzyme retrieval, and reaction outcome.</p>
-  </article>
-  <article class="lc-card lc-item"><span class="lc-venue">Metabolic modelling · bioRxiv 2026</span>
-    <h3 class="lc-ctitle">SPECTRA</h3>
-    <p>SPECTRA reconstructs metabolic models from multi-omics data at many scales. These range from minimal reactomes and context-specific models to microbial community and multi-tissue models.</p>
-  </article>
-  <article class="lc-card lc-item"><span class="lc-venue">Metabolic modelling · iScience 2025</span>
-    <h3 class="lc-ctitle">ThermOptCOBRA</h3>
-    <p>ThermOptCOBRA finds and removes thermodynamically infeasible cycles in genome-scale metabolic models. This gives more reliable phenotype predictions and context-specific models.</p>
-  </article>
-  <article class="lc-card lc-item"><span class="lc-venue">Molecule generation · arXiv 2025</span>
-    <h3 class="lc-ctitle">NovoMolGen</h3>
-    <p>NovoMolGen is a family of transformer foundation models pretrained on 1.5 billion molecules for de novo molecule generation. It outperforms prior molecular language models in unconstrained and goal-directed generation. The paper is on arXiv under the title "A Large Scale Investigation of Scaling Limits in Chemical Language Models".</p>
-  </article>
-  <article class="lc-card lc-item"><span class="lc-venue">Biomedical retrieval · AAAI 2026</span>
-    <h3 class="lc-ctitle">BiCA</h3>
-    <p>BiCA trains biomedical dense retrieval models with hard negatives taken from the PubMed citation graph. The repository holds the pipeline to build the corpus, train the model, and evaluate it.</p>
-  </article>
-  <article class="lc-card lc-item"><span class="lc-venue">Cheminformatics · JCIM 2026</span>
-    <h3 class="lc-ctitle">Functional groups for molecular property prediction</h3>
-    <p>FGMolProp predicts molecular properties from the functional groups in a molecule. This gives representations that chemists can interpret, and it works on more than 35 datasets.</p>
-  </article>
-</div>
+<section class="bl-section bl-about">
+  <div class="bl-wrap">
+    <p class="bl-fullname"><span class="bl-sr">BioSystems Engineering and Control Lab</span><span aria-hidden="true"><b>Bi</b>o<b>S</b>ystems <b>E</b>ngineering and <b>C</b>on<b>t</b>rol Lab</span></p>
+    <div class="bl-about-body">
+      <h2 class="bl-eyebrow">Our Research</h2>
+      <!--
+  From the second paragraph on, this is Nirav's wording: the "Research Vision"
+  and "Preamble" of his research statement, including the two questions.
+  Keep it word for word. A figure is planned for this section later.
+-->
+<p>The BiSECt Lab is a data science and AI lab led by Dr. Nirav Pravinbhai Bhatt at the Wadhwani School of Data Science and AI, IIT Madras.</p>
 
-  <p class="lc-more"><a href="/research/">All research</a></p>
+<p class="bl-vision">Our research vision is to develop AI and Control methods and protocols for affordable personalized and public healthcare by leveraging <strong>multi-sensor and multi-scale data</strong>.</p>
+
+<p>(Bio-)chemical systems are omnipresent and we encounter them in various spheres of our lives. These systems are present in living cells in healthy and diseased conditions, manufacturing of (bio-)chemicals, interactions between different species, spreading of infectious disease, etc. A better understanding of these biochemical systems can help in revealing disease mechanisms, discovering novel drugs, and developing sustainable and commercial routes to produce different chemicals and novel therapeutic strategies. The goal of our research group is to develop new control and learning theoretical approaches using multi-sensors and multi-scale data to answer the following two questions related to biochemical systems:</p>
+
+<ol>
+  <li>How can we better understand the workings of biological systems?</li>
+  <li>How can we manipulate these systems to gain a desired behavior?</li>
+</ol>
+
+<p>Our group has been investigating Questions Q1 and Q2 for different application areas, namely, modeling of reaction and disease networks, drug discovery, smart (bio-)chemical manufacturing, and epidemiological processes by integrating process data, multi-omics data, texts, health records, etc. We develop and use tools from systems and control theory and AI and machine learning theory to investigate questions Q1 and Q2.</p>
+
+    </div>
+  </div>
 </section>
 
-<section class="lc-section lc-wrap narrow">
-  <h2>Latest news</h2>
-  <ul class="lc-news">
-  <li>
-    <time datetime="2026-10-08T00:00:00+00:00">Oct 2026</time>
-    <div><strong>ThermOptCOBRA protocol in STAR Protocols</strong><br>Our protocol for building and analysing metabolic networks with ThermOptCOBRA appeared in STAR Protocols. <a href="https://doi.org/10.1016/j.xpro.2026.104890">DOI</a></div>
-  </li>
-  <li>
-    <time datetime="2026-09-24T00:00:00+00:00">Sep 2026</time>
-    <div><strong>Leak-CURBER accepted at NeurIPS 2026</strong><br>Our paper on Leak-CURBER was accepted at the NeurIPS 2026 Evaluations and Datasets Track. <a href="https://bisect-group.github.io/Leak-CURBER/">Project page</a>.</div>
-  </li>
-  <li>
-    <time datetime="2026-05-11T00:00:00+00:00">May 2026</time>
-    <div><strong>Functional groups paper in JCIM</strong><br>“Functional Groups Are All You Need for Chemically Interpretable Molecular Property Prediction” appeared in the Journal of Chemical Information and Modeling. <a href="https://doi.org/10.1021/acs.jcim.5c02769">DOI</a></div>
-  </li>
-  <li>
-    <time datetime="2026-04-06T00:00:00+00:00">Apr 2026</time>
-    <div><strong>SPECTRA preprint on bioRxiv</strong><br>We posted a preprint on SPECTRA, a method to reconstruct metabolic networks from multi-omics data at large scale. <a href="https://doi.org/10.64898/2026.04.02.716249">DOI</a></div>
-  </li>
-  <li>
-    <time datetime="2025-12-13T00:00:00+00:00">Dec 2025</time>
-    <div><strong>Paper in npj Systems Biology and Applications</strong><br>“Modelling reliable metabolic phenotypes by analysing the context-specific transcriptomics data” appeared in npj Systems Biology and Applications. <a href="https://doi.org/10.1038/s41540-025-00617-8">DOI</a></div>
-  </li>
-</ul>
-
-  <p class="lc-more"><a href="/news/">All news</a></p>
-</section>
-
-<section class="lc-section lc-wrap narrow">
-  <h2>Selected papers</h2>
-  <div class="lc-papers"><ol class="bibliography"><li>
-<div class="lc-paper" id="ahmed2026leakcurber">
-  <div class="lc-paper-head"><span class="lc-venue">NeurIPS</span>
-    <span class="lc-paper-title">Leak-CURBER: A Leakage-Controlled Multimodal Evaluation Benchmark for Enzymatic Reaction Tasks</span>
+<section class="bl-band bl-band-plain">
+  <div class="bl-wrap">
+    <p class="bl-eyebrow">Selected Publications</p>
+    <div class="bl-pubs bl-pubs-flat"><ol class="bibliography"><li>
+<div class="bl-pub" id="ahmed2026leakcurber">
+  <div class="bl-pub-main">
+    <div class="bl-pub-title">Leak-CURBER: A Leakage-Controlled Multimodal Evaluation Benchmark for Enzymatic Reaction Tasks</div>
+    <div class="bl-pub-venue">Advances in Neural Information Processing Systems, Evaluations and Datasets Track</div>
+    <div class="bl-pub-authors"><span>Ahmed A</span>, <span>Balaji R</span>, <span class="bl-pub-pi">Bhatt NP</span></div>
+    <div class="bl-pub-year">2026 · * Equal contribution: Adhil Ahmed and Roshan Balaji</div>
   </div>
-  <div class="lc-authors-line">Ahmed, A; Balaji, R; <strong>Bhatt, N</strong> <span class="lc-note-inline">* Equal contribution: Adhil Ahmed and Roshan Balaji</span>
-  </div>
-  <div class="lc-venue-line"><em>Advances in Neural Information Processing Systems, Evaluations and Datasets Track</em>, 2026</div>
-  <div class="lc-buttons left"><a class="lc-btn small" href="https://bisect-group.github.io/Leak-CURBER/">Project page</a><a class="lc-btn small" href="https://github.com/bisect-group/Leak-CURBER">Code</a>
+  <div class="bl-pub-links"><a href="https://bisect-group.github.io/Leak-CURBER/">Project page</a><a href="https://github.com/bisect-group/Leak-CURBER">Code</a>
   </div>
 </div>
-
 </li>
 <li>
-<div class="lc-paper" id="balaji2026functional">
-  <div class="lc-paper-head"><span class="lc-venue">JCIM</span>
-    <span class="lc-paper-title">Functional Groups Are All You Need for Chemically Interpretable Molecular Property Prediction</span>
+<div class="bl-pub" id="balaji2026functional">
+  <div class="bl-pub-main">
+    <div class="bl-pub-title">Functional Groups Are All You Need for Chemically Interpretable Molecular Property Prediction</div>
+    <div class="bl-pub-venue">Journal of Chemical Information and Modeling</div>
+    <div class="bl-pub-authors"><span>Balaji R</span>, <span>Bobby J</span>, <span class="bl-pub-pi">Bhatt NP</span></div>
+    <div class="bl-pub-year">2026</div>
   </div>
-  <div class="lc-authors-line">Balaji, R; Bobby, J; <strong>Bhatt, N</strong>
-  </div>
-  <div class="lc-venue-line"><em>Journal of Chemical Information and Modeling</em>, 2026</div>
-  <div class="lc-buttons left"><a class="lc-btn small" href="https://doi.org/10.1021/acs.jcim.5c02769">DOI</a><a class="lc-btn small" href="https://github.com/bisect-group/fgmolprop">Code</a>
+  <div class="bl-pub-links"><a href="https://doi.org/10.1021/acs.jcim.5c02769">Link to publication</a><a href="https://github.com/bisect-group/fgmolprop">Code</a>
   </div>
 </div>
-
 </li>
 <li>
-<div class="lc-paper" id="kumar2026generalist">
-  <div class="lc-paper-head"><span class="lc-venue">bioRxiv</span>
-    <span class="lc-paper-title">Generalist method to reconstruct metabolic networks from multi-omics data at large-scale</span>
+<div class="bl-pub" id="kumar2026generalist">
+  <div class="bl-pub-main">
+    <div class="bl-pub-title">Generalist method to reconstruct metabolic networks from multi-omics data at large-scale</div>
+    <div class="bl-pub-venue">bioRxiv</div>
+    <div class="bl-pub-authors"><span>Kumar S P</span>, <span>Sridhar S</span>, <span>Alsmadi N</span>, <span>Mahadevan R</span>, <span class="bl-pub-pi">Bhatt NP</span></div>
+    <div class="bl-pub-year">2026</div>
   </div>
-  <div class="lc-authors-line">Kumar S, P; Sridhar, S; Alsmadi, N; Mahadevan, R; <strong>Bhatt, N</strong>
-  </div>
-  <div class="lc-venue-line"><em>bioRxiv</em>, 2026</div>
-  <div class="lc-buttons left"><a class="lc-btn small" href="https://doi.org/10.64898/2026.04.02.716249">DOI</a><a class="lc-btn small" href="https://github.com/bisect-group/SPECTRA">Code</a>
+  <div class="bl-pub-links"><a href="https://doi.org/10.64898/2026.04.02.716249">Link to publication</a><a href="https://github.com/bisect-group/SPECTRA">Code</a>
   </div>
 </div>
-
 </li>
 <li>
-<div class="lc-paper" id="kumar2025thermoptcobra">
-  <div class="lc-paper-head"><span class="lc-venue">iScience</span>
-    <span class="lc-paper-title">ThermOptCobra: Thermodynamically optimal construction and analysis of metabolic networks for reliable phenotype predictions</span>
+<div class="bl-pub" id="kumar2025thermoptcobra">
+  <div class="bl-pub-main">
+    <div class="bl-pub-title">ThermOptCobra: Thermodynamically optimal construction and analysis of metabolic networks for reliable phenotype predictions</div>
+    <div class="bl-pub-venue">iScience</div>
+    <div class="bl-pub-authors"><span>Kumar S P</span>, <span class="bl-pub-pi">Bhatt NP</span></div>
+    <div class="bl-pub-year">2025</div>
   </div>
-  <div class="lc-authors-line">Kumar S, P; <strong>Bhatt, N</strong>
-  </div>
-  <div class="lc-venue-line"><em>iScience</em>, 2025</div>
-  <div class="lc-buttons left"><a class="lc-btn small" href="https://doi.org/10.1016/j.isci.2025.113005">DOI</a><a class="lc-btn small" href="https://github.com/bisect-group/Protocol_ThermOptCOBRA">Code</a>
+  <div class="bl-pub-links"><a href="https://doi.org/10.1016/j.isci.2025.113005">Link to publication</a><a href="https://github.com/bisect-group/Protocol_ThermOptCOBRA">Code</a>
   </div>
 </div>
-
 </li>
 <li>
-<div class="lc-paper" id="kumar2025modelling">
-  <div class="lc-paper-head"><span class="lc-venue">npj SBA</span>
-    <span class="lc-paper-title">Modelling reliable metabolic phenotypes by analysing the context-specific transcriptomics data</span>
+<div class="bl-pub" id="kumar2025modelling">
+  <div class="bl-pub-main">
+    <div class="bl-pub-title">Modelling reliable metabolic phenotypes by analysing the context-specific transcriptomics data</div>
+    <div class="bl-pub-venue">npj Systems Biology and Applications</div>
+    <div class="bl-pub-authors"><span>Kumar S P</span>, <span class="bl-pub-pi">Bhatt NP</span></div>
+    <div class="bl-pub-year">2025</div>
   </div>
-  <div class="lc-authors-line">Kumar S, P; <strong>Bhatt, N</strong>
-  </div>
-  <div class="lc-venue-line"><em>npj Systems Biology and Applications</em>, 2025</div>
-  <div class="lc-buttons left"><a class="lc-btn small" href="https://doi.org/10.1038/s41540-025-00617-8">DOI</a>
+  <div class="bl-pub-links"><a href="https://doi.org/10.1038/s41540-025-00617-8">Link to publication</a>
   </div>
 </div>
-
 </li></ol></div>
-  <p class="lc-more"><a href="/publications/">All publications</a></p>
+    <p class="bl-more"><a href="/publications/">All publications &gt;&gt;</a></p>
+  </div>
 </section>
+<script src="/assets/js/dotfield.js" defer></script>
 
 </main>
-<footer class="lc-footer">
-  <div class="lc-wrap">
-    <p>BiSECt Lab, Wadhwani School of Data Science and AI, Indian Institute of Technology Madras, Chennai, India.</p>
-    <p><a href="https://github.com/bisect-group">GitHub: bisect-group</a></p>
-    <p>&copy; 2026 BiSECt Lab, IIT Madras</p>
+<footer class="bl-footer">
+  <div class="bl-wrap bl-footer-grid">
+    <div class="bl-footer-brand">
+      <a href="/" aria-label="BiSECt Lab: home"><span class="bl-wordmark"><span class="bl-wordmark-a">BiSECt</span><span class="bl-wordmark-b">LAB</span></span>
+</a>
+      <p>Wadhwani School of Data Science and AI<br>Indian Institute of Technology Madras<br>Chennai, India</p>
+    </div>
+    <ul class="bl-sitemap">
+      <li><a href="/">Home</a></li>
+      <li><a href="/research/">Research</a></li>
+      <li><a href="/people/">Lab Members</a></li>
+      <li><a href="/publications/">Publications</a></li>
+      <li><a href="/software/">Software</a></li>
+      <li><a href="/contact/">Contact</a></li>
+      <li><a href="https://github.com/bisect-group">GitHub</a></li>
+    </ul>
+    <div class="bl-footer-logos">
+      <img src="/assets/img/logos/iitm.webp" alt="IIT Madras" width="52" height="52" loading="lazy">
+      <img src="/assets/img/logos/wsai.webp" alt="Wadhwani School of Data Science and AI" width="45" height="52" loading="lazy">
+      <img src="/assets/img/logos/rbcdsai.webp" alt="RBCDSAI" width="39" height="52" loading="lazy">
+      <img src="/assets/img/logos/ibse.webp" alt="IBSE" width="52" height="52" loading="lazy">
+    </div>
   </div>
+  <p class="bl-wrap bl-copy">&copy; 2026 BiSECt Lab, IIT Madras</p>
 </footer>
 
-<script src="/assets/js/theme.js"></script>
+<script src="/assets/js/site.js" defer></script>
 </body>
 </html>

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-hero="band-inset" data-behind="soft" data-strength="medium" data-gaps="filled" data-crowd="block" data-shape="lens" data-opening="none" data-font="inter" data-palette="mono" data-areas="rows" data-portraits="circle">
 <head>
   <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1"><title>Page not found | BiSECt Lab</title><meta name="description" content="Looks like there has been a mistake. Nothing exists here.">
@@ -11,52 +11,69 @@
 <link rel="icon" href="/assets/img/logos/favicon.ico" sizes="any">
 <link rel="icon" href="/assets/img/logos/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/assets/img/logos/apple-touch-icon.png">
-<script>
-  const t = localStorage.getItem("lc-theme");
-  if (t) document.documentElement.dataset.theme = t;
-</script>
-<link rel="stylesheet" href="/assets/css/site.css?v=1796328157">
+<link rel="stylesheet" href="/assets/css/site.css?v=1796550408">
 
 </head>
 <body>
-<a class="lc-sr lc-skip" href="#main">Skip to content</a>
-<header class="lc-site-header">
-  <div class="lc-wrap lc-bar">
-    <a class="lc-brand" href="/">
-      <img src="/assets/img/logos/bisect.webp" alt="" width="30" height="26">
-      <span>BiSECt Lab</span>
-    </a>
-    <button class="lc-theme" id="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false">
-      <svg class="lc-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12.800A9 9 0 1 1 11.200 3a7 7 0 0 0 9.800 9.800z"/></svg>
-<svg class="lc-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.900 4.900l1.400 1.400m11.400 11.400 1.400 1.400M2 12h2m16 0h2M4.900 19.100l1.400-1.400M17.700 6.300l1.400-1.400"/></svg>
-
+<a class="bl-skip" href="#main">Skip to content</a>
+<header class="bl-header">
+  <div class="bl-wrap bl-bar">
+    <a class="bl-brand" href="/" aria-label="BiSECt Lab: home"><span class="bl-wordmark"><span class="bl-wordmark-a">BiSECt</span><span class="bl-wordmark-b">LAB</span></span>
+</a>
+    <button class="bl-menu" type="button" aria-expanded="false" aria-controls="bl-nav">
+      <span class="bl-menu-bars" aria-hidden="true"></span><span class="bl-sr">Menu</span>
     </button>
-    <nav class="lc-nav" aria-label="Main">
+    <nav class="bl-nav" id="bl-nav" aria-label="Main">
       <a href="/">Home</a>
       <a href="/research/">Research</a>
+      <a href="/people/">Lab Members</a>
       <a href="/publications/">Publications</a>
-      <a href="/people/">People</a>
-      <a href="/news/">News</a>
+      <a href="/software/">Software</a>
+      <a href="/contact/">Contact</a>
     </nav>
   </div>
 </header>
 
 <main id="main">
-<div class="lc-wrap narrow lc-section lc-page">
-  <h1 class="lc-pagetitle">Page not found</h1>
-  <p>You will be redirected to the main page within 3 seconds. If not redirected, please go back to the <a href="https://bisect-group.github.io">home page</a>.</p>
+<section class="bl-pagehead">
+  <div class="bl-wrap">
+    <h1>Page not found</h1>
+  </div>
+</section>
+<section class="bl-section">
+  <div class="bl-wrap bl-narrow">
+    <p>You will be redirected to the main page within 3 seconds. If not redirected, please go back to the <a href="https://bisect-group.github.io">home page</a>.</p>
 
-</div>
+  </div>
+</section>
 
 </main>
-<footer class="lc-footer">
-  <div class="lc-wrap">
-    <p>BiSECt Lab, Wadhwani School of Data Science and AI, Indian Institute of Technology Madras, Chennai, India.</p>
-    <p><a href="https://github.com/bisect-group">GitHub: bisect-group</a></p>
-    <p>&copy; 2026 BiSECt Lab, IIT Madras</p>
+<footer class="bl-footer">
+  <div class="bl-wrap bl-footer-grid">
+    <div class="bl-footer-brand">
+      <a href="/" aria-label="BiSECt Lab: home"><span class="bl-wordmark"><span class="bl-wordmark-a">BiSECt</span><span class="bl-wordmark-b">LAB</span></span>
+</a>
+      <p>Wadhwani School of Data Science and AI<br>Indian Institute of Technology Madras<br>Chennai, India</p>
+    </div>
+    <ul class="bl-sitemap">
+      <li><a href="/">Home</a></li>
+      <li><a href="/research/">Research</a></li>
+      <li><a href="/people/">Lab Members</a></li>
+      <li><a href="/publications/">Publications</a></li>
+      <li><a href="/software/">Software</a></li>
+      <li><a href="/contact/">Contact</a></li>
+      <li><a href="https://github.com/bisect-group">GitHub</a></li>
+    </ul>
+    <div class="bl-footer-logos">
+      <img src="/assets/img/logos/iitm.webp" alt="IIT Madras" width="52" height="52" loading="lazy">
+      <img src="/assets/img/logos/wsai.webp" alt="Wadhwani School of Data Science and AI" width="45" height="52" loading="lazy">
+      <img src="/assets/img/logos/rbcdsai.webp" alt="RBCDSAI" width="39" height="52" loading="lazy">
+      <img src="/assets/img/logos/ibse.webp" alt="IBSE" width="52" height="52" loading="lazy">
+    </div>
   </div>
+  <p class="bl-wrap bl-copy">&copy; 2026 BiSECt Lab, IIT Madras</p>
 </footer>
 
-<script src="/assets/js/theme.js"></script>
+<script src="/assets/js/site.js" defer></script>
 </body>
 </html>

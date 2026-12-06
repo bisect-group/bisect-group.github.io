@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-hero="band-inset" data-behind="soft" data-strength="medium" data-gaps="filled" data-crowd="block" data-shape="lens" data-opening="none" data-font="inter" data-palette="mono" data-areas="rows" data-portraits="circle">
 <head>
   <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1"><title>People | BiSECt Lab</title><meta name="description" content="The BioSystems Engineering and Control (BiSECt) Lab at the Wadhwani School of Data Science and AI, IIT Madras.">
-<meta property="og:title" content="People">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Lab Members | BiSECt Lab</title><meta name="description" content="The BioSystems Engineering and Control (BiSECt) Lab at the Wadhwani School of Data Science and AI, IIT Madras.">
+<meta property="og:title" content="Lab Members">
 <meta property="og:description" content="The BioSystems Engineering and Control (BiSECt) Lab at the Wadhwani School of Data Science and AI, IIT Madras.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://bisect-group.github.io/people/">
@@ -11,149 +11,578 @@
 <link rel="icon" href="/assets/img/logos/favicon.ico" sizes="any">
 <link rel="icon" href="/assets/img/logos/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/assets/img/logos/apple-touch-icon.png">
-<script>
-  const t = localStorage.getItem("lc-theme");
-  if (t) document.documentElement.dataset.theme = t;
-</script>
-<link rel="stylesheet" href="/assets/css/site.css?v=1796328157">
+<link rel="stylesheet" href="/assets/css/site.css?v=1796550408">
 
 </head>
 <body>
-<a class="lc-sr lc-skip" href="#main">Skip to content</a>
-<header class="lc-site-header">
-  <div class="lc-wrap lc-bar">
-    <a class="lc-brand" href="/">
-      <img src="/assets/img/logos/bisect.webp" alt="" width="30" height="26">
-      <span>BiSECt Lab</span>
-    </a>
-    <button class="lc-theme" id="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false">
-      <svg class="lc-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12.800A9 9 0 1 1 11.200 3a7 7 0 0 0 9.800 9.800z"/></svg>
-<svg class="lc-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.900 4.900l1.400 1.400m11.400 11.400 1.400 1.400M2 12h2m16 0h2M4.900 19.100l1.400-1.400M17.700 6.300l1.400-1.400"/></svg>
-
+<a class="bl-skip" href="#main">Skip to content</a>
+<header class="bl-header">
+  <div class="bl-wrap bl-bar">
+    <a class="bl-brand" href="/" aria-label="BiSECt Lab: home"><span class="bl-wordmark"><span class="bl-wordmark-a">BiSECt</span><span class="bl-wordmark-b">LAB</span></span>
+</a>
+    <button class="bl-menu" type="button" aria-expanded="false" aria-controls="bl-nav">
+      <span class="bl-menu-bars" aria-hidden="true"></span><span class="bl-sr">Menu</span>
     </button>
-    <nav class="lc-nav" aria-label="Main">
+    <nav class="bl-nav" id="bl-nav" aria-label="Main">
       <a href="/">Home</a>
       <a href="/research/">Research</a>
+      <a href="/people/" aria-current="page">Lab Members</a>
       <a href="/publications/">Publications</a>
-      <a href="/people/" aria-current="page">People</a>
-      <a href="/news/">News</a>
+      <a href="/software/">Software</a>
+      <a href="/contact/">Contact</a>
     </nav>
   </div>
 </header>
 
 <main id="main">
-<div class="lc-wrap lc-section lc-page">
-  <h1 class="lc-pagetitle">People</h1>
-  
-
-  <article class="lc-card lc-person lc-person-lead">
-  <img class="lc-avatar" src="/assets/img/people/nirav.webp" alt="Nirav Pravinbhai Bhatt" width="96" height="96" loading="lazy">
-  <div class="lc-person-body">
-    <h2 class="lc-ctitle">Nirav Pravinbhai Bhatt</h2>
-    <p class="lc-role">Head of lab; Associate Professor</p><div class="lc-bio"><p>Nirav Bhatt has a BE in Chemical Engineering from The M. S. University of Baroda, an MTech from IIT Madras, and a DSc from EPFL, Switzerland. He is an Associate Professor at the Wadhwani School of Data Science and AI (WSAI) and the Department of Biotechnology, IIT Madras, and Program Chair of the MTech in Data Science and AI at the IIT Madras Zanzibar campus. Before joining the faculty, he held a DST–INSPIRE Faculty Fellowship in Chemical Engineering at IIT Madras. He is affiliated with RBCDSAI and IBSE at IIT Madras. His research covers modelling and identification of biological and chemical systems, bioprocess control, and machine learning for engineering systems.</p>
+<section class="bl-pagehead">
+  <div class="bl-wrap">
+    <h1>Lab Members</h1>
+    <nav class="bl-jump" aria-label="Groups on this page">
+      <a href="#postdoc">Postdoctoral researchers and research scientists <span>4</span></a>
+      <a href="#phd">PhD students <span>8</span></a>
+      <a href="#associate">Project associates <span>3</span></a>
+      <a href="#ms">MS students <span>3</span></a>
+      <a href="#mtech">MTech students <span>2</span></a>
+      <a href="#dual">Dual degree students <span>1</span></a>
+      <a href="#alumni">Alumni <span>1</span></a>
+    </nav>
+  </div>
+</section>
+<section class="bl-section">
+  <div class="bl-wrap">
+    <article class="bl-member bl-member-lead">
+  <div class="bl-portrait">
+    <img src="/assets/img/people/nirav.webp" alt="Nirav Pravinbhai Bhatt" width="296" height="296" loading="lazy">
+  </div>
+  <div class="bl-member-body">
+    <h2 class="bl-member-name">Nirav Pravinbhai Bhatt</h2>
+    <p class="bl-member-role">Head of lab<br>Associate Professor</p><div class="bl-member-bio"><p>Nirav Bhatt has a BE in Chemical Engineering from The M. S. University of Baroda, an MTech from IIT Madras, and a DSc from EPFL, Switzerland. He is an Associate Professor at the Wadhwani School of Data Science and AI (WSAI) and the Department of Biotechnology, IIT Madras, and Program Chair of the MTech in Data Science and AI at the IIT Madras Zanzibar campus. Before joining the faculty, he held a DST–INSPIRE Faculty Fellowship in Chemical Engineering at IIT Madras. He is affiliated with RBCDSAI and IBSE at IIT Madras. His research covers modelling and identification of biological and chemical systems, bioprocess control, and machine learning for engineering systems.</p>
 </div>
-    <h3>Teaching</h3>
-    <div class="lc-bio"><p>Nirav introduced two courses at IIT Madras. In <strong>BT5091</strong>, students use Python to analyse biological data and implement a method from a published paper. <strong>BT5450</strong> covers data-driven modelling and optimisation of bioprocesses.</p>
+    <h3 class="bl-member-sub">Teaching</h3>
+    <div class="bl-member-bio"><p>Nirav introduced two courses at IIT Madras. In <strong>BT5091</strong>, students use Python to analyse biological data and implement a method from a published paper. <strong>BT5450</strong> covers data-driven modelling and optimisation of bioprocesses.</p>
 
 <p>He co-authored <a href="/publications/#rengaswamy2020process"><em>Process Control Fundamentals</em></a> with Raghunathan Rengaswamy and Babji Srinivasan.</p>
 </div>
-    <p class="lc-iconlinks">
-      <a href="mailto:niravbhatt@iitm.ac.in" aria-label="Nirav Pravinbhai Bhatt: email" title="Email"><svg class="lc-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-</a>
+    <p class="bl-member-links">
+      <a href="mailto:niravbhatt@iitm.ac.in">Email</a>
     </p>
   </div>
 </article>
 
-  <div class="lc-people"><article class="lc-card lc-person">
-  <img class="lc-avatar" src="/assets/img/people/roshan.webp" alt="Roshan Balaji" width="96" height="96" loading="lazy">
-  <div class="lc-person-body">
-    <h2 class="lc-ctitle">Roshan Balaji</h2>
-    <p class="lc-role">PhD scholar</p><div class="lc-bio"><p>Roshan Balaji is a PhD scholar at IIT Madras and a PMRF fellow. He has a BTech in Biotechnology from NIT Calicut. His work covers multimodal AI and deep learning for biological systems, including enzyme benchmarks and molecular property prediction.</p>
+    <section class="bl-group" id="postdoc" aria-labelledby="postdoc-title">
+      <h2 class="bl-group-title" id="postdoc-title">Postdoctoral researchers and research scientists <span>4</span></h2>
+      <div class="bl-members">
+        <article class="bl-member">
+  <div class="bl-portrait">
+    <span aria-hidden="true">P</span>
+  </div>
+  <div class="bl-member-body">
+    <h3 class="bl-member-name">Prerna Bhalla</h3>
+    <p class="bl-member-role">Research scientist</p>
+    <p class="bl-member-meta">Project staff, Wadhwani School of Data Science and AI · Joined 2024</p><div class="bl-member-bio"><p>Prerna Bhalla is a Project Scientist with a PhD in Biotechnology. Her research focuses on computational disease modeling, particularly in cancer and metabolic disorders, using genome-scale metabolic modeling, compartmental mathematical models, and machine learning approaches.</p>
 </div>
-    
-    <p class="lc-iconlinks">
-      <a href="mailto:bt21d401@smail.iitm.ac.in" aria-label="Roshan Balaji: email" title="Email"><svg class="lc-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-</a>
+    <ul class="bl-member-topics" aria-label="Research topics">
+      <li>Genome-scale metabolic modelling and context-specific metabolic reconstruction</li>
+      <li>Host–microbe metabolic interactions</li>
+      <li>Metabolic disorders and ROS-mediated metabolic reprogramming</li>
+      <li>Compartmental modeling and machine learning applications in cancer</li>
+    </ul>
+    <p class="bl-member-links">
+      <a href="mailto:prernabhalla89@gmail.com">Email</a>
+      <a href="https://orcid.org/0009-0000-3861-3660">ORCID</a>
+      <a href="https://www.linkedin.com/in/dr-prerna-bhalla-b5b21a62/">LinkedIn</a>
     </p>
   </div>
 </article>
-<article class="lc-card lc-person">
-  <span class="lc-avatar lc-initial" aria-hidden="true">A</span>
-  <div class="lc-person-body">
-    <h2 class="lc-ctitle">Adhil Ahmed</h2>
-    <p class="lc-role">MS research scholar</p><div class="lc-bio"><p>Adhil Ahmed is a research scholar at the Wadhwani School of Data Science and AI, IIT Madras, supported by WSAI. He works on Leak-CURBER, a leakage-controlled benchmark for enzymatic reaction tasks.</p>
+<article class="bl-member">
+  <div class="bl-portrait">
+    <img src="/assets/img/people/gunjan.webp" alt="Gunjan Chorasiya" width="296" height="296" loading="lazy">
+  </div>
+  <div class="bl-member-body">
+    <h3 class="bl-member-name">Gunjan Chorasiya</h3>
+    <p class="bl-member-role">Postdoctoral researcher</p>
+    <p class="bl-member-meta">Department of Data Science and AI · Joined 2026</p><div class="bl-member-bio"><p>Gunjan Chorasiya is a postdoctoral researcher. She works on building a universal parameter estimator from all kinds of data.</p>
 </div>
-    
-    <p class="lc-iconlinks">
-      <a href="mailto:da24s023@smail.iitm.ac.in" aria-label="Adhil Ahmed: email" title="Email"><svg class="lc-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-</a>
+    <ul class="bl-member-topics" aria-label="Research topics">
+      <li>Dynamical modelling</li>
+      <li>Parameter estimation</li>
+      <li>Optimisation and control of biological systems</li>
+    </ul>
+    <p class="bl-member-links">
+      <a href="mailto:gunjanchorasiya@gmail.com">Email</a>
+      <a href="https://scholar.google.com/citations?user=vYLbFAEAAAAJ&hl=en">Google Scholar</a>
+      <a href="https://orcid.org/0000-0002-6954-6031">ORCID</a>
+      <a href="https://github.com/GunjanGit95">GitHub</a>
+      <a href="https://www.linkedin.com/in/ergunjanchorasiya">LinkedIn</a>
+      <a href="https://sites.google.com/view/gunjanchorasiya/home">Website</a>
     </p>
   </div>
 </article>
-<article class="lc-card lc-person">
-  <img class="lc-avatar" src="/assets/img/people/pavan.webp" alt="Pavan Kumar S" width="96" height="96" loading="lazy">
-  <div class="lc-person-body">
-    <h2 class="lc-ctitle">Pavan Kumar S</h2>
-    <p class="lc-role">PhD scholar</p><div class="lc-bio"><p>Pavan Kumar S is a PhD scholar working with Nirav Bhatt on integrated models of biological networks. His project links metabolic, signalling, and gene regulatory networks using omics and literature data.</p>
+<article class="bl-member">
+  <div class="bl-portrait">
+    <img src="/assets/img/people/sugunadevi.webp" alt="Sugunadevi Sakkiah" width="296" height="296" loading="lazy">
+  </div>
+  <div class="bl-member-body">
+    <h3 class="bl-member-name">Sugunadevi Sakkiah</h3>
+    <p class="bl-member-role">Postdoctoral researcher</p><div class="bl-member-bio"><p>Sugunadevi Sakkiah is a computational drug discovery scientist with more than 18 years of research experience in computer-aided drug design, cheminformatics, molecular modelling, computational toxicology, and AI-driven drug discovery. Her research integrates computational chemistry, structural biology, molecular simulations, and machine learning to speed up the identification and development of therapeutic candidates. She has worked at the U.S. FDA National Center for Toxicological Research and at C4 Therapeutics, and has authored or co-authored more than 80 scientific publications.</p>
 </div>
-    
-    <p class="lc-iconlinks">
-      <a href="mailto:bt19d200@smail.iitm.ac.in" aria-label="Pavan Kumar S: email" title="Email"><svg class="lc-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-</a>
+    <ul class="bl-member-topics" aria-label="Research topics">
+      <li>AI, machine learning and deep learning in drug discovery</li>
+      <li>Computer-aided drug design and cheminformatics</li>
+      <li>Structure-based and ligand-based drug design</li>
+      <li>Molecular docking and pharmacophore modelling</li>
+      <li>Molecular dynamics simulations and quantum chemistry</li>
+    </ul>
+    <p class="bl-member-links">
+      <a href="https://scholar.google.com/citations?user=JbejlJcAAAAJ&hl=en">Google Scholar</a>
+      <a href="https://www.linkedin.com/in/sugunadevisakkiah/">LinkedIn</a>
     </p>
   </div>
 </article>
-<article class="lc-card lc-person">
-  <img class="lc-avatar" src="/assets/img/people/rajeeva.webp" alt="Rajeeva Lokshanan" width="96" height="96" loading="lazy">
-  <div class="lc-person-body">
-    <h2 class="lc-ctitle">Rajeeva Lokshanan</h2>
-    <p class="lc-role">PhD scholar</p><div class="lc-bio"><p>Rajeeva Lokshanan Reguna Madhan works with Nirav Bhatt and Himanshu Sinha. He builds machine learning and statistical models of the relationship between genotype and phenotype.</p>
+<article class="bl-member">
+  <div class="bl-portrait">
+    <img src="/assets/img/people/moumita.webp" alt="Moumita Dholey" width="296" height="296" loading="lazy">
+  </div>
+  <div class="bl-member-body">
+    <h3 class="bl-member-name">Moumita Dholey</h3>
+    <p class="bl-member-role">Postdoctoral research fellow</p>
+    <p class="bl-member-meta">Wadhwani School of Data Science and AI · Joined 2026</p><p class="bl-member-meta">Supervisors: Dr. Nirav P. Bhatt and Dr. Himanshu Sinha</p><div class="bl-member-bio"><p>Moumita Dholey is a postdoctoral research fellow. She collects clinical data with CMC Vellore and builds multimodal pipelines that combine ECG, medical images and clinical text. Her PhD at IIT Kharagpur was on radiomics and state-space learning for predicting breast cancer treatment response from PET/CT.</p>
 </div>
-    
-    <p class="lc-iconlinks">
-      <a href="mailto:rajeeva@smail.iitm.ac.in" aria-label="Rajeeva Lokshanan: email" title="Email"><svg class="lc-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-</a>
+    <ul class="bl-member-topics" aria-label="Research topics">
+      <li>Medical foundation models</li>
+      <li>Multimodal fusion and explainable AI</li>
+      <li>Oncologic PET/CT imaging and computational pathology</li>
+      <li>ECG and biosignal analysis</li>
+    </ul>
+    <p class="bl-member-links">
+      <a href="mailto:dholey.moumita5@gmail.com">Email</a>
     </p>
   </div>
 </article>
-<article class="lc-card lc-person">
-  <img class="lc-avatar" src="/assets/img/people/krithika.webp" alt="Krithika Padmanabhan" width="96" height="96" loading="lazy">
-  <div class="lc-person-body">
-    <h2 class="lc-ctitle">Krithika Padmanabhan</h2>
-    <p class="lc-role">PhD scholar</p><div class="lc-bio"><p>Krithika Padmanabhan is a PhD scholar guided jointly by Sridharakumar Narasimhan and Nirav Bhatt. Her area is sensors, instrumentation, and control. She works on near-infrared spectroscopic analysis.</p>
+
+      </div>
+    </section>
+    <section class="bl-group" id="phd" aria-labelledby="phd-title">
+      <h2 class="bl-group-title" id="phd-title">PhD students <span>8</span></h2>
+      <div class="bl-members">
+        <article class="bl-member">
+  <div class="bl-portrait">
+    <img src="/assets/img/people/roshan.webp" alt="Roshan Balaji" width="296" height="296" loading="lazy">
+  </div>
+  <div class="bl-member-body">
+    <h3 class="bl-member-name">Roshan Balaji</h3>
+    <p class="bl-member-role">PhD scholar</p><div class="bl-member-bio"><p>Roshan Balaji is a PhD scholar at IIT Madras and a PMRF fellow. He has a BTech in Biotechnology from NIT Calicut. His work covers multimodal AI and deep learning for biological systems, including enzyme benchmarks and molecular property prediction.</p>
 </div>
-    
-    <p class="lc-iconlinks">
-      <a href="mailto:ch22d300@smail.iitm.ac.in" aria-label="Krithika Padmanabhan: email" title="Email"><svg class="lc-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-</a>
+    <p class="bl-member-links">
+      <a href="mailto:bt21d401@smail.iitm.ac.in">Email</a>
     </p>
   </div>
 </article>
-<article class="lc-card lc-person">
-  <img class="lc-avatar" src="/assets/img/people/keerthana.webp" alt="Keerthana C" width="96" height="96" loading="lazy">
-  <div class="lc-person-body">
-    <h2 class="lc-ctitle">Keerthana C</h2>
-    <p class="lc-role">PhD scholar</p><div class="lc-bio"><p>Keerthana C is a biotechnologist who works on bioprocess control. She uses near-infrared spectroscopy and model-based predictive control to manage the extracellular and intracellular environment of microorganisms.</p>
+<article class="bl-member">
+  <div class="bl-portrait">
+    <img src="/assets/img/people/rajeeva.webp" alt="R.M. Rajeeva Lokshanan" width="296" height="296" loading="lazy">
+  </div>
+  <div class="bl-member-body">
+    <h3 class="bl-member-name">R.M. Rajeeva Lokshanan</h3>
+    <p class="bl-member-role">PhD scholar</p>
+    <p class="bl-member-meta">PhD, Department of Biotechnology · Joined 2020</p><p class="bl-member-meta">Co-guide: Dr. Himanshu Sinha</p><div class="bl-member-bio"><p>Rajeeva Lokshanan is a PhD scholar. He works on methodologies for better understanding the relationship between the environment and biology at multiple scales.</p>
 </div>
-    
-    <p class="lc-iconlinks">
-      <a href="mailto:bt19d019@smail.iitm.ac.in" aria-label="Keerthana C: email" title="Email"><svg class="lc-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-</a>
+    <ul class="bl-member-topics" aria-label="Research topics">
+      <li>Genotype–phenotype relationships</li>
+      <li>Metabolic modelling</li>
+      <li>Cytological profile prediction</li>
+      <li>Genomic language models</li>
+    </ul>
+    <p class="bl-member-links">
+      <a href="mailto:rajeeva@smail.iitm.ac.in">Email</a>
+      <a href="https://scholar.google.com/citations?hl=en&user=r6dzniYAAAAJ">Google Scholar</a>
+      <a href="https://orcid.org/0000-0002-3210-8249">ORCID</a>
+      <a href="https://github.com/Rajeeva-IITM">GitHub</a>
+      <a href="https://www.linkedin.com/in/rajeeva-lokshanan-b98725170/">LinkedIn</a>
     </p>
   </div>
 </article>
+<article class="bl-member">
+  <div class="bl-portrait">
+    <img src="/assets/img/people/keerthana.webp" alt="Keerthana Chandrasekaran" width="296" height="296" loading="lazy">
+  </div>
+  <div class="bl-member-body">
+    <h3 class="bl-member-name">Keerthana Chandrasekaran</h3>
+    <p class="bl-member-role">PhD scholar</p>
+    <p class="bl-member-meta">PhD, Department of Biotechnology · Joined 2020</p><div class="bl-member-bio"><p>Keerthana explores a fundamental challenge in intelligent biomanufacturing: how can predictive models remain reliable when biological systems are constantly evolving? Her research integrates analytical spectroscopy, data-driven modelling, calibration maintenance, and process control to enable reliable real-time bioprocess monitoring and regulation, with an emphasis on experimental implementation and validation.</p>
 </div>
+    <ul class="bl-member-topics" aria-label="Research topics">
+      <li>Intelligent biomanufacturing and process analytical technology</li>
+      <li>Calibration model maintenance and drift correction</li>
+      <li>Model-based state estimation</li>
+      <li>Real-time bioprocess monitoring and control</li>
+    </ul>
+    <p class="bl-member-links">
+      <a href="mailto:bt19d019@smail.iitm.ac.in">Email</a>
+      <a href="https://scholar.google.com/citations?user=ikI3O4AAAAAJ">Google Scholar</a>
+      <a href="https://orcid.org/0009-0007-5922-9941">ORCID</a>
+      <a href="https://www.linkedin.com/in/keerthana-chandrasekaran-a42aba131">LinkedIn</a>
+    </p>
+  </div>
+</article>
+<article class="bl-member">
+  <div class="bl-portrait">
+    <img src="/assets/img/people/krithika.webp" alt="Krithika Padmanabhan" width="296" height="296" loading="lazy">
+  </div>
+  <div class="bl-member-body">
+    <h3 class="bl-member-name">Krithika Padmanabhan</h3>
+    <p class="bl-member-role">PhD scholar</p>
+    <p class="bl-member-meta">PhD (IDRP), Chemical Engineering · Joined 2022</p><p class="bl-member-meta">Co-guide: Prof. Sridharakumar Narasimhan</p><div class="bl-member-bio"><p>Krithika Padmanabhan is a PhD scholar guided jointly by Prof. Sridharakumar Narasimhan and Dr. Nirav Bhatt. Her areas of interest are sensors, instrumentation, and control. She works on spectroscopic analysis for chemical and biochemical processes.</p>
 </div>
+    <ul class="bl-member-topics" aria-label="Research topics">
+      <li>Spectrometry</li>
+      <li>Sensors</li>
+      <li>Control</li>
+    </ul>
+    <p class="bl-member-links">
+      <a href="mailto:ch22d300@smail.iitm.ac.in">Email</a>
+      <a href="https://www.linkedin.com/in/krithika-padmanabhan-3045b121a/">LinkedIn</a>
+    </p>
+  </div>
+</article>
+<article class="bl-member">
+  <div class="bl-portrait">
+    <img src="/assets/img/people/kanakalakshmi.webp" alt="Kanakalakshmi K" width="296" height="296" loading="lazy">
+  </div>
+  <div class="bl-member-body">
+    <h3 class="bl-member-name">Kanakalakshmi K</h3>
+    <p class="bl-member-role">PhD scholar</p>
+    <p class="bl-member-meta">PhD, Department of Chemical Engineering · Joined 2023</p><p class="bl-member-meta">Guide: Prof. Sridharakumar Narasimhan. Co-guide: Dr. Nirav Bhatt</p><div class="bl-member-bio"><p>Kanakalakshmi K is a PhD research scholar. She works on real-time bioprocess monitoring and control using Process Analytical Technology (PAT).</p>
+</div>
+    <ul class="bl-member-topics" aria-label="Research topics">
+      <li>Bioprocessing</li>
+      <li>Process modelling and control</li>
+      <li>Metabolic modelling</li>
+    </ul>
+    <p class="bl-member-links">
+      <a href="mailto:ch23d010@smail.iitm.ac.in">Email</a>
+      <a href="https://www.linkedin.com/in/kanakalakshmi-k-05643718b">LinkedIn</a>
+    </p>
+  </div>
+</article>
+<article class="bl-member">
+  <div class="bl-portrait">
+    <img src="/assets/img/people/keertana.webp" alt="Keertana Chamarti" width="296" height="296" loading="lazy">
+  </div>
+  <div class="bl-member-body">
+    <h3 class="bl-member-name">Keertana Chamarti</h3>
+    <p class="bl-member-role">PhD scholar</p>
+    <p class="bl-member-meta">PhD, Department of Chemical Engineering · Joined 2023</p><p class="bl-member-meta">Guide: Prof. Sridharakumar Narasimhan. Co-guide: Dr. Nirav Bhatt</p><div class="bl-member-bio"><p>Keertana Chamarti is a PhD scholar in Chemical Engineering. She works on inferring reaction networks and kinetics from concentration data, including gas–liquid systems. She also contributed to PYKINEMOD, a Python package for kinetic modelling.</p>
+</div>
+    <ul class="bl-member-topics" aria-label="Research topics">
+      <li>Reaction network (stoichiometry) inference from data</li>
+      <li>Kinetic modelling and parameter identification</li>
+      <li>Spectral data analysis for reaction monitoring</li>
+    </ul>
+    <p class="bl-member-links">
+      <a href="mailto:ch23d403@smail.iitm.ac.in">Email</a>
+    </p>
+  </div>
+</article>
+<article class="bl-member">
+  <div class="bl-portrait">
+    <img src="/assets/img/people/sukanya.webp" alt="Sukanya Tukaram Naik" width="296" height="296" loading="lazy">
+  </div>
+  <div class="bl-member-body">
+    <h3 class="bl-member-name">Sukanya Tukaram Naik</h3>
+    <p class="bl-member-role">PhD scholar</p>
+    <p class="bl-member-meta">PhD, Department of Data Science and Artificial Intelligence · Joined 2024</p><p class="bl-member-meta">Co-guide: Dr. David Tay</p><div class="bl-member-bio"><p>Sukanya is a PhD scholar. She works on Topological Data Analysis with application to proteins.</p>
+</div>
+    <ul class="bl-member-topics" aria-label="Research topics">
+      <li>Persistent homology</li>
+      <li>Hodge Laplacians</li>
+      <li>Topology and geometry informed neural networks</li>
+    </ul>
+    <p class="bl-member-links">
+      <a href="mailto:da25d900@smail.iitm.ac.in">Email</a>
+      <a href="https://scholar.google.com/citations?hl=en&user=3ocmy8gAAAAJ">Google Scholar</a>
+      <a href="https://github.com/ii-sukanya-ii">GitHub</a>
+    </p>
+  </div>
+</article>
+<article class="bl-member">
+  <div class="bl-portrait">
+    <img src="/assets/img/people/pradeepa.webp" alt="Pradeepa Selvaraj" width="296" height="296" loading="lazy">
+  </div>
+  <div class="bl-member-body">
+    <h3 class="bl-member-name">Pradeepa Selvaraj</h3>
+    <p class="bl-member-role">PhD scholar</p>
+    <p class="bl-member-meta">PhD, Department of Data Science and Artificial Intelligence · Joined 2026</p><p class="bl-member-meta">Co-guide: Prof. Rohit Batra (Department of Metallurgical and Materials Engineering)</p><div class="bl-member-bio"><p>Pradeepa Selvaraj is a PhD scholar. Her work focuses on scientific reasoning, knowledge discovery, composition design, and process optimization to accelerate innovation in the glass and ceramics industry.</p>
+</div>
+    <ul class="bl-member-topics" aria-label="Research topics">
+      <li>Multimodal AI for materials science</li>
+      <li>Materials knowledge mining</li>
+    </ul>
+    <p class="bl-member-links">
+      <a href="mailto:pradeepa110598@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/pradeepa-s-221935177">LinkedIn</a>
+    </p>
+  </div>
+</article>
+
+      </div>
+    </section>
+    <section class="bl-group" id="associate" aria-labelledby="associate-title">
+      <h2 class="bl-group-title" id="associate-title">Project associates <span>3</span></h2>
+      <div class="bl-members">
+        <article class="bl-member">
+  <div class="bl-portrait">
+    <img src="/assets/img/people/shuvayan.webp" alt="Shuvayan Dasgupta" width="296" height="296" loading="lazy">
+  </div>
+  <div class="bl-member-body">
+    <h3 class="bl-member-name">Shuvayan Dasgupta</h3>
+    <p class="bl-member-role">Project associate</p>
+    <p class="bl-member-meta">Wadhwani School of Data Science and AI · Joined 2025</p><p class="bl-member-meta">Co-guide: Arun Ayyar</p><div class="bl-member-bio"><p>Shuvayan Dasgupta is a Project Associate and an MTech graduate from IIT Madras. He works with time series finance data and NLP.</p>
+</div>
+    <ul class="bl-member-topics" aria-label="Research topics">
+      <li>Event-driven stock prediction</li>
+      <li>Edge AI model</li>
+      <li>Explainable AI</li>
+    </ul>
+    <p class="bl-member-links">
+      <a href="mailto:shuvayan.dasgupta.job@gmail.com">Email</a>
+      <a href="https://github.com/shuvbytes">GitHub</a>
+      <a href="https://www.linkedin.com/in/shuvayan-dasgupta-2033461ab/">LinkedIn</a>
+    </p>
+  </div>
+</article>
+<article class="bl-member">
+  <div class="bl-portrait">
+    <img src="/assets/img/people/shreebodh.webp" alt="Shreebodh Inamdar" width="296" height="296" loading="lazy">
+  </div>
+  <div class="bl-member-body">
+    <h3 class="bl-member-name">Shreebodh Inamdar</h3>
+    <p class="bl-member-role">Project associate</p>
+    <p class="bl-member-meta">Department of Data Science and AI, WSAI · Joined 2026</p><div class="bl-member-bio"><p>Shreebodh Inamdar is a Project Associate working on the cardiovascular disease project.</p>
+</div>
+    <p class="bl-member-links">
+      <a href="mailto:shreebodhsi@gmail.com">Email</a>
+      <a href="https://github.com/ShreeA123">GitHub</a>
+      <a href="https://in.linkedin.com/in/shreebodh-inamdar">LinkedIn</a>
+    </p>
+  </div>
+</article>
+<article class="bl-member">
+  <div class="bl-portrait">
+    <img src="/assets/img/people/arvinth.webp" alt="Arvinth S" width="296" height="296" loading="lazy">
+  </div>
+  <div class="bl-member-body">
+    <h3 class="bl-member-name">Arvinth S</h3>
+    <p class="bl-member-role">Post-baccalaureate research fellow</p>
+    <p class="bl-member-meta">Wadhwani School of Data Science and AI</p><div class="bl-member-bio"><p>Arvinth S is a post-baccalaureate research fellow and a graduate of IIT Madras. He builds mathematical and AI models of how disease spreads and what it takes to stop it, including age- and region-structured transmission models of HPV and cervical cancer in India.</p>
+</div>
+    <p class="bl-member-links">
+      <a href="https://arvinthshanmugam.com">Website</a>
+    </p>
+  </div>
+</article>
+
+      </div>
+    </section>
+    <section class="bl-group" id="ms" aria-labelledby="ms-title">
+      <h2 class="bl-group-title" id="ms-title">MS students <span>3</span></h2>
+      <div class="bl-members">
+        <article class="bl-member">
+  <div class="bl-portrait">
+    <span aria-hidden="true">A</span>
+  </div>
+  <div class="bl-member-body">
+    <h3 class="bl-member-name">Adhil Ahmed</h3>
+    <p class="bl-member-role">MS research scholar</p><div class="bl-member-bio"><p>Adhil Ahmed is a research scholar at the Wadhwani School of Data Science and AI, IIT Madras, supported by WSAI. He works on Leak-CURBER, a leakage-controlled benchmark for enzymatic reaction tasks.</p>
+</div>
+    <p class="bl-member-links">
+      <a href="mailto:da24s023@smail.iitm.ac.in">Email</a>
+    </p>
+  </div>
+</article>
+<article class="bl-member">
+  <div class="bl-portrait">
+    <img src="/assets/img/people/ayush.webp" alt="Ayush Kumar" width="296" height="296" loading="lazy">
+  </div>
+  <div class="bl-member-body">
+    <h3 class="bl-member-name">Ayush Kumar</h3>
+    <p class="bl-member-role">MS scholar</p>
+    <p class="bl-member-meta">MS by Research, Department of Data Science and AI · Joined 2024</p><div class="bl-member-bio"><p>Ayush Kumar is an MS by Research scholar in Data Science and AI. Ayush’s research builds transformer models that tag maths questions with subject, topic and subtopic labels. He is also developing a method for hierarchical text classification.</p>
+</div>
+    <ul class="bl-member-topics" aria-label="Research topics">
+      <li>Hierarchical question tagging</li>
+      <li>Hierarchical text classification</li>
+    </ul>
+    <p class="bl-member-links">
+      <a href="mailto:da24s019@smail.iitm.ac.in">Email</a>
+      <a href="https://github.com/The-Ayush">GitHub</a>
+      <a href="https://www.linkedin.com/in/ayush-kumar1729/">LinkedIn</a>
+    </p>
+  </div>
+</article>
+<article class="bl-member">
+  <div class="bl-portrait">
+    <img src="/assets/img/people/sankalp.webp" alt="Sankalp Shrivastava" width="296" height="296" loading="lazy">
+  </div>
+  <div class="bl-member-body">
+    <h3 class="bl-member-name">Sankalp Shrivastava</h3>
+    <p class="bl-member-role">MS scholar</p>
+    <p class="bl-member-meta">MS, Department of Data Science and Artificial Intelligence · Joined 2025</p><div class="bl-member-bio"><p>Sankalp Shrivastava is an MS scholar in Data Science and Artificial Intelligence at IIT Madras. He works on automatic question generation for education, using knowledge graphs and multimodal large language models to create questions that connect ideas across an entire course.</p>
+</div>
+    <ul class="bl-member-topics" aria-label="Research topics">
+      <li>Automatic question generation for education</li>
+      <li>Knowledge graphs</li>
+      <li>Multimodal large language models</li>
+      <li>Fine-tuning LLMs for question generation</li>
+    </ul>
+    <p class="bl-member-links">
+      <a href="mailto:sankalpshrivastava2017@gmail.com">Email</a>
+      <a href="https://github.com/Sankalp43">GitHub</a>
+      <a href="https://www.linkedin.com/in/sankalp-shrivastava-b0a294205/">LinkedIn</a>
+    </p>
+  </div>
+</article>
+
+      </div>
+    </section>
+    <section class="bl-group" id="mtech" aria-labelledby="mtech-title">
+      <h2 class="bl-group-title" id="mtech-title">MTech students <span>2</span></h2>
+      <div class="bl-members">
+        <article class="bl-member">
+  <div class="bl-portrait">
+    <img src="/assets/img/people/kushpu.webp" alt="Kushpu M" width="296" height="296" loading="lazy">
+  </div>
+  <div class="bl-member-body">
+    <h3 class="bl-member-name">Kushpu M</h3>
+    <p class="bl-member-role">MTech student</p>
+    <p class="bl-member-meta">MTech in Bioprocess Engineering, Department of Biotechnology · Joined 2026</p><div class="bl-member-bio"><p>Kushpu M is an MTech student in Bioprocess Engineering at IIT Madras. Her research focuses on genome-scale metabolic modelling and multi-omics integration to investigate metabolic reprogramming in triple-negative and triple-positive breast cancer.</p>
+</div>
+    <ul class="bl-member-topics" aria-label="Research topics">
+      <li>Genome-scale metabolic modelling</li>
+      <li>Cancer systems biology</li>
+      <li>Transcriptomics and metabolomics integration</li>
+      <li>Constraint-based metabolic analysis</li>
+      <li>Tumor microenvironment analysis</li>
+    </ul>
+    <p class="bl-member-links">
+      <a href="mailto:bt25m013@smail.iitm.ac.in">Email</a>
+      <a href="https://github.com/kushpu-17/Kushpu">GitHub</a>
+      <a href="https://www.linkedin.com/in/kushpu-murugan-131896250/">LinkedIn</a>
+    </p>
+  </div>
+</article>
+<article class="bl-member">
+  <div class="bl-portrait">
+    <span aria-hidden="true">O</span>
+  </div>
+  <div class="bl-member-body">
+    <h3 class="bl-member-name">Ommi Bhagyasri</h3>
+    <p class="bl-member-role">MTech student</p>
+    <p class="bl-member-meta">MTech in Bioprocess Engineering · Joined 2026</p><div class="bl-member-bio"><p>Ommi Bhagyasri is an MTech student in Bioprocess Engineering at the Indian Institute of Technology Madras. Her work focuses on genome-scale metabolic modelling of host–pathogen interactions in gastric cancer and single-cell transcriptomic analysis of gastric premalignant lesions and early gastric cancer.</p>
+</div>
+    <ul class="bl-member-topics" aria-label="Research topics">
+      <li>Genome-scale metabolic modelling</li>
+      <li>Host–pathogen metabolic interactions in gastric cancer</li>
+      <li>Single-cell RNA sequencing and transcriptomic network analysis</li>
+      <li>Constraint-based modelling and metabolic network analysis</li>
+    </ul>
+    <p class="bl-member-links">
+      <a href="mailto:bt25m016@smail.iitm.ac.in">Email</a>
+      <a href="https://orcid.org/0009-0006-5217-2316">ORCID</a>
+      <a href="https://github.com/Bhagyasri20/ScRNA_seq">GitHub</a>
+      <a href="https://www.linkedin.com/in/ommi-bhagya-sri-977362285">LinkedIn</a>
+    </p>
+  </div>
+</article>
+
+      </div>
+    </section>
+    <section class="bl-group" id="dual" aria-labelledby="dual-title">
+      <h2 class="bl-group-title" id="dual-title">Dual degree students <span>1</span></h2>
+      <div class="bl-members">
+        <article class="bl-member">
+  <div class="bl-portrait">
+    <img src="/assets/img/people/ruhaib.webp" alt="Ruhaib Muhammad" width="296" height="296" loading="lazy">
+  </div>
+  <div class="bl-member-body">
+    <h3 class="bl-member-name">Ruhaib Muhammad</h3>
+    <p class="bl-member-role">Dual degree student</p>
+    <p class="bl-member-meta">Interdisciplinary dual degree (IDDD), Data Science · Joined 2024</p><p class="bl-member-meta">Co-guide: Prof. Sarath Chandar</p><div class="bl-member-bio"><p>Ruhaib is a final-year Dual Degree student, pursuing a bachelor’s in Bioengineering and a master’s in Data Science. He works on evaluating and understanding LLMs, particularly for biological and biomedical applications. He is broadly interested in AI for Science, with a focus on model interpretability and understanding the capabilities and limitations of AI systems.</p>
+</div>
+    <ul class="bl-member-topics" aria-label="Research topics">
+      <li>Large language models</li>
+      <li>AI for biology</li>
+      <li>Interpretability</li>
+    </ul>
+    <p class="bl-member-links">
+      <a href="mailto:be22b005@smail.iitm.ac.in">Email</a>
+      <a href="https://scholar.google.com/citations?user=teH2t2kAAAAJ&hl=en">Google Scholar</a>
+      <a href="https://github.com/MRuhaib">GitHub</a>
+      <a href="https://www.linkedin.com/in/ruhaib-muhammad/">LinkedIn</a>
+    </p>
+  </div>
+</article>
+
+      </div>
+    </section>
+    <section class="bl-group" id="alumni" aria-labelledby="alumni-title">
+      <h2 class="bl-group-title" id="alumni-title">Alumni <span>1</span></h2>
+      <div class="bl-members">
+        <article class="bl-member">
+  <div class="bl-portrait">
+    <img src="/assets/img/people/pavan.webp" alt="Pavan Kumar" width="296" height="296" loading="lazy">
+  </div>
+  <div class="bl-member-body">
+    <h3 class="bl-member-name">Pavan Kumar</h3>
+    <p class="bl-member-role">PhD scholar, 2020 to 2026</p>
+    <p class="bl-member-meta">MTech-PhD, Department of Biotechnology</p><p class="bl-member-meta">Now: Postdoctoral fellow, University of Toronto</p><div class="bl-member-bio"><p>Pavan was a PhD scholar. He worked on developing scalable methods to integrate omics data into metabolic networks.</p>
+</div>
+    <ul class="bl-member-topics" aria-label="Research topics">
+      <li>Metabolic modelling</li>
+      <li>Information retrieval</li>
+    </ul>
+    <p class="bl-member-links">
+      <a href="mailto:spavaniitm@smail.iitm.ac.in">Email</a>
+      <a href="https://scholar.google.com/citations?user=kIOdNwQAAAAJ&hl=en">Google Scholar</a>
+      <a href="https://orcid.org/0000-0002-9387-9602">ORCID</a>
+      <a href="https://www.linkedin.com/in/pavan-kumar-135789126/">LinkedIn</a>
+    </p>
+  </div>
+</article>
+
+      </div>
+    </section>
+  </div>
+</section>
 
 </main>
-<footer class="lc-footer">
-  <div class="lc-wrap">
-    <p>BiSECt Lab, Wadhwani School of Data Science and AI, Indian Institute of Technology Madras, Chennai, India.</p>
-    <p><a href="https://github.com/bisect-group">GitHub: bisect-group</a></p>
-    <p>&copy; 2026 BiSECt Lab, IIT Madras</p>
+<footer class="bl-footer">
+  <div class="bl-wrap bl-footer-grid">
+    <div class="bl-footer-brand">
+      <a href="/" aria-label="BiSECt Lab: home"><span class="bl-wordmark"><span class="bl-wordmark-a">BiSECt</span><span class="bl-wordmark-b">LAB</span></span>
+</a>
+      <p>Wadhwani School of Data Science and AI<br>Indian Institute of Technology Madras<br>Chennai, India</p>
+    </div>
+    <ul class="bl-sitemap">
+      <li><a href="/">Home</a></li>
+      <li><a href="/research/">Research</a></li>
+      <li><a href="/people/">Lab Members</a></li>
+      <li><a href="/publications/">Publications</a></li>
+      <li><a href="/software/">Software</a></li>
+      <li><a href="/contact/">Contact</a></li>
+      <li><a href="https://github.com/bisect-group">GitHub</a></li>
+    </ul>
+    <div class="bl-footer-logos">
+      <img src="/assets/img/logos/iitm.webp" alt="IIT Madras" width="52" height="52" loading="lazy">
+      <img src="/assets/img/logos/wsai.webp" alt="Wadhwani School of Data Science and AI" width="45" height="52" loading="lazy">
+      <img src="/assets/img/logos/rbcdsai.webp" alt="RBCDSAI" width="39" height="52" loading="lazy">
+      <img src="/assets/img/logos/ibse.webp" alt="IBSE" width="52" height="52" loading="lazy">
+    </div>
   </div>
+  <p class="bl-wrap bl-copy">&copy; 2026 BiSECt Lab, IIT Madras</p>
 </footer>
 
-<script src="/assets/js/theme.js"></script>
+<script src="/assets/js/site.js" defer></script>
 </body>
 </html>

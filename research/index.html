@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-hero="band-inset" data-behind="soft" data-strength="medium" data-gaps="filled" data-crowd="block" data-shape="lens" data-opening="none" data-font="inter" data-palette="mono" data-areas="rows" data-portraits="circle">
 <head>
   <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1"><title>Research | BiSECt Lab</title><meta name="description" content="The BioSystems Engineering and Control (BiSECt) Lab at the Wadhwani School of Data Science and AI, IIT Madras.">
@@ -11,98 +11,271 @@
 <link rel="icon" href="/assets/img/logos/favicon.ico" sizes="any">
 <link rel="icon" href="/assets/img/logos/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/assets/img/logos/apple-touch-icon.png">
-<script>
-  const t = localStorage.getItem("lc-theme");
-  if (t) document.documentElement.dataset.theme = t;
-</script>
-<link rel="stylesheet" href="/assets/css/site.css?v=1796328157">
+<link rel="stylesheet" href="/assets/css/site.css?v=1796550408">
 
 </head>
 <body>
-<a class="lc-sr lc-skip" href="#main">Skip to content</a>
-<header class="lc-site-header">
-  <div class="lc-wrap lc-bar">
-    <a class="lc-brand" href="/">
-      <img src="/assets/img/logos/bisect.webp" alt="" width="30" height="26">
-      <span>BiSECt Lab</span>
-    </a>
-    <button class="lc-theme" id="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false">
-      <svg class="lc-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12.800A9 9 0 1 1 11.200 3a7 7 0 0 0 9.800 9.800z"/></svg>
-<svg class="lc-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.900 4.900l1.400 1.400m11.400 11.400 1.400 1.400M2 12h2m16 0h2M4.900 19.100l1.400-1.400M17.700 6.300l1.400-1.400"/></svg>
-
+<a class="bl-skip" href="#main">Skip to content</a>
+<header class="bl-header">
+  <div class="bl-wrap bl-bar">
+    <a class="bl-brand" href="/" aria-label="BiSECt Lab: home"><span class="bl-wordmark"><span class="bl-wordmark-a">BiSECt</span><span class="bl-wordmark-b">LAB</span></span>
+</a>
+    <button class="bl-menu" type="button" aria-expanded="false" aria-controls="bl-nav">
+      <span class="bl-menu-bars" aria-hidden="true"></span><span class="bl-sr">Menu</span>
     </button>
-    <nav class="lc-nav" aria-label="Main">
+    <nav class="bl-nav" id="bl-nav" aria-label="Main">
       <a href="/">Home</a>
       <a href="/research/" aria-current="page">Research</a>
+      <a href="/people/">Lab Members</a>
       <a href="/publications/">Publications</a>
-      <a href="/people/">People</a>
-      <a href="/news/">News</a>
+      <a href="/software/">Software</a>
+      <a href="/contact/">Contact</a>
     </nav>
   </div>
 </header>
 
 <main id="main">
-<div class="lc-wrap lc-section lc-page">
-  <h1 class="lc-pagetitle">Research</h1>
-  
-
-  <ul class="lc-themes"><li class="lc-venue">Metabolic network modelling</li><li class="lc-venue">Reaction network identification</li><li class="lc-venue">Machine learning benchmarks for enzymes and molecules</li><li class="lc-venue">Process systems and control</li></ul>
-  <div class="lc-cards-wide">
-  <article class="lc-card lc-item"><span class="lc-venue">NeurIPS 2026 · Benchmark</span>
-    <h2 class="lc-ctitle">Leak-CURBER</h2>
-    <p>Leak-CURBER is a benchmark for enzymatic reaction tasks with leakage-aware data splits. It covers kinetic parameter prediction, binding affinity, enzyme classification, enzyme retrieval, and reaction outcome.</p>
-    <div class="lc-buttons"><a class="lc-btn small" href="https://bisect-group.github.io/Leak-CURBER/">Project page</a><a class="lc-btn small" href="https://github.com/bisect-group/Leak-CURBER">Code</a>
-    </div>
-  </article>
-  <article class="lc-card lc-item"><span class="lc-venue">Metabolic modelling · bioRxiv 2026</span>
-    <h2 class="lc-ctitle">SPECTRA</h2>
-    <p>SPECTRA reconstructs metabolic models from multi-omics data at many scales. These range from minimal reactomes and context-specific models to microbial community and multi-tissue models.</p>
-    <div class="lc-buttons"><a class="lc-btn small" href="https://github.com/bisect-group/SPECTRA">MATLAB code</a><a class="lc-btn small" href="https://github.com/bisect-group/spectra-cobra">Python code</a><a class="lc-btn small" href="https://spectra-cobra.readthedocs.io">Docs</a>
-    </div>
-  </article>
-  <article class="lc-card lc-item"><span class="lc-venue">Metabolic modelling · iScience 2025</span>
-    <h2 class="lc-ctitle">ThermOptCOBRA</h2>
-    <p>ThermOptCOBRA finds and removes thermodynamically infeasible cycles in genome-scale metabolic models. This gives more reliable phenotype predictions and context-specific models.</p>
-    <div class="lc-buttons"><a class="lc-btn small" href="https://doi.org/10.1016/j.isci.2025.113005">Paper</a><a class="lc-btn small" href="https://github.com/bisect-group/Protocol_ThermOptCOBRA">MATLAB code</a><a class="lc-btn small" href="https://github.com/bisect-group/thermoptcobrapy">Python code</a>
-    </div>
-  </article>
-  <article class="lc-card lc-item"><span class="lc-venue">Molecule generation · arXiv 2025</span>
-    <h2 class="lc-ctitle">NovoMolGen</h2>
-    <p>NovoMolGen is a family of transformer foundation models pretrained on 1.5 billion molecules for de novo molecule generation. It outperforms prior molecular language models in unconstrained and goal-directed generation. The paper is on arXiv under the title "A Large Scale Investigation of Scaling Limits in Chemical Language Models".</p>
-    <div class="lc-buttons"><a class="lc-btn small" href="https://arxiv.org/abs/2508.13408">Paper</a><a class="lc-btn small" href="https://github.com/bisect-group/NovoMolGen">Code</a>
-    </div>
-  </article>
-  <article class="lc-card lc-item"><span class="lc-venue">Biomedical retrieval · AAAI 2026</span>
-    <h2 class="lc-ctitle">BiCA</h2>
-    <p>BiCA trains biomedical dense retrieval models with hard negatives taken from the PubMed citation graph. The repository holds the pipeline to build the corpus, train the model, and evaluate it.</p>
-    <div class="lc-buttons"><a class="lc-btn small" href="https://arxiv.org/abs/2511.08029">Paper</a><a class="lc-btn small" href="https://github.com/bisect-group/BiCA">Code</a>
-    </div>
-  </article>
-  <article class="lc-card lc-item"><span class="lc-venue">Cheminformatics · JCIM 2026</span>
-    <h2 class="lc-ctitle">Functional groups for molecular property prediction</h2>
-    <p>FGMolProp predicts molecular properties from the functional groups in a molecule. This gives representations that chemists can interpret, and it works on more than 35 datasets.</p>
-    <div class="lc-buttons"><a class="lc-btn small" href="https://doi.org/10.1021/acs.jcim.5c02769">Paper</a><a class="lc-btn small" href="https://github.com/bisect-group/fgmolprop">Code</a>
-    </div>
-  </article>
-  <article class="lc-card lc-item"><span class="lc-venue">Reaction network identification · CDC 2023</span>
-    <h2 class="lc-ctitle">SINDy-CRN</h2>
-    <p>Which reactions explain the changes in concentration measured over time? SINDy-CRN uses sparse regression to select reactions that fit the measurements and satisfy the constraints of a chemical reaction network.</p>
-    <div class="lc-buttons"><a class="lc-btn small" href="https://doi.org/10.1109/CDC49753.2023.10384032">Paper</a>
-    </div>
-  </article>
+<section class="bl-pagehead">
+  <div class="bl-wrap">
+    <h1>Research</h1>
+    <div class="bl-pagehead-intro"><!-- Nirav's wording, from the opening of "Future Directions" in his research statement. -->
+<p>The vision of our research group is to apply AI and Control theory for healthcare. Particularly, we are interested in developing health protocols for personalized medicine and public health in the long run in collaboration with clinicians, health professionals, and policymakers.</p>
+</div>
+  </div>
+</section>
+<section class="bl-section">
+  <div class="bl-wrap">
+    <div class="bl-areas bl-areas-full"><article class="bl-area bl-area-wide" id="drug-discovery" data-dotfield-replay>
+      <div class="bl-area-text">
+        <p class="bl-area-kicker"><span>01</span>Molecules and Reactions</p>
+        <h2 class="bl-h2">AI for Drug Discovery</h2>
+        <p>Drug discovery is a time and resource-consuming process. Artificial intelligence tools can be useful for reducing costs and improving the pace of drug discovery and development. We are interested in developing AI pipelines that can also incorporate different data types and domain knowledge of biology and chemistry.</p>
+        <p class="bl-area-projects">Projects: <a href="#leak-curber">Leak-CURBER</a>, <a href="#novomolgen">NovoMolGen</a>, <a href="#functional-groups-for-molecular-property-prediction">Functional groups for molecular property prediction</a>
+        </p>
+      </div>
+      <div class="bl-area-glyph">
+        <div class="bl-glyph">
+          <canvas class="bl-field" data-dotfield="glyph" data-scene="molecules" aria-hidden="true"></canvas>
+          <span class="bl-area-label">Molecules</span>
+        </div>
+        <div class="bl-glyph">
+          <canvas class="bl-field" data-dotfield="glyph" data-scene="reactions" aria-hidden="true"></canvas>
+          <span class="bl-area-label">Reactions</span>
+        </div>
+      </div>
+    </article>
+    <div class="bl-area-more">
+      <p class="bl-area-more-title" aria-hidden="true">AI for Drug Discovery</p>
+      <p class="bl-parts-intro">Particularly, our vision is to develop a complete pipeline involving the following modules:</p>
+<div class="bl-parts bl-parts-numbered">
+  <section class="bl-part">
+    <h3 class="bl-part-title">De-novo generation of molecules</h3>
+    <p>Designing de-novo molecules with desired properties is a key to drug discovery. Typically, this task requires efficient exploration of the vast chemical space of possible candidates. Despite various deep generative models that have been developed to design small molecules using various input representations, the string representation has emerged as a scalable approach capable of exploring billions of molecules. In collaboration with Prof. Sarath Chandar's group at Mila, Canada, we are investigating the roles of different string representations such as SMILES, SELFIES, etc., tokenization strategies, foundation model size, and scaling laws and training for de-novo molecule generation. The objective here is to develop a small-size model that is fine-tuned for a particular task.</p>
+  </section>
+  <section class="bl-part">
+    <h3 class="bl-part-title">Molecular property prediction</h3>
+    <p>Molecular property prediction problem deals with developing machine learning and deep learning models that can predict the property of a molecule given the molecule structure. In-silico molecular property prediction is an essential problem for toxicity prediction, side-effect prediction, solubility prediction, etc. in the drug discovery process. However, it is difficult to interpret the relationship between the molecule and its predicted characteristic from a chemist's perspective due to the complex representations generated using these DL-based approaches. Hence, we have been working on developing an approach for chemically interpretable representation for better property prediction models.</p>
+  </section>
+  <section class="bl-part">
+    <h3 class="bl-part-title">Synthesis pathway design</h3>
+    <p>The discovered novel molecule has to be synthesized from available substrates. Designing pathways from a simple substrate to the desired molecule is a challenging task. In the future, it is proposed to create a framework based on artificial intelligence (AI) and first principles modeling that uses the incredible wealth of different biochemical modalities (sequences, 3D structures, pathway networks) to optimize the current process of pathway design.</p>
+  </section>
 </div>
 
+      <div class="bl-projects">
+        <div id="leak-curber"><article class="bl-project"><p class="bl-project-tag">NeurIPS 2026 · Benchmark</p>
+  <h3 class="bl-project-title">Leak-CURBER</h3>
+  <p>Leak-CURBER is a benchmark for enzymatic reaction tasks with leakage-aware data splits. It covers kinetic parameter prediction, binding affinity, enzyme classification, enzyme retrieval, and reaction outcome.</p>
+  <p class="bl-links"><a href="https://bisect-group.github.io/Leak-CURBER/">Project page</a><a href="https://github.com/bisect-group/Leak-CURBER">Code</a>
+  </p>
+</article>
 </div>
+        <div id="novomolgen"><article class="bl-project"><p class="bl-project-tag">Molecule generation · arXiv 2025</p>
+  <h3 class="bl-project-title">NovoMolGen</h3>
+  <p>NovoMolGen is a family of transformer foundation models pretrained on 1.5 billion molecules for de novo molecule generation. It outperforms prior molecular language models in unconstrained and goal-directed generation. The paper is on arXiv under the title "A Large Scale Investigation of Scaling Limits in Chemical Language Models".</p>
+  <p class="bl-links"><a href="https://arxiv.org/abs/2508.13408">Paper</a><a href="https://github.com/bisect-group/NovoMolGen">Code</a>
+  </p>
+</article>
+</div>
+        <div id="functional-groups-for-molecular-property-prediction"><article class="bl-project"><p class="bl-project-tag">Cheminformatics · JCIM 2026</p>
+  <h3 class="bl-project-title">Functional groups for molecular property prediction</h3>
+  <p>FGMolProp predicts molecular properties from the functional groups in a molecule. This gives representations that chemists can interpret, and it works on more than 35 datasets.</p>
+  <p class="bl-links"><a href="https://doi.org/10.1021/acs.jcim.5c02769">Paper</a><a href="https://github.com/bisect-group/fgmolprop">Code</a>
+  </p>
+</article>
+</div>
+      </div>
+    </div><article class="bl-area" id="metabolic-models" data-dotfield-replay>
+      <div class="bl-area-text">
+        <p class="bl-area-kicker"><span>02</span>Networks</p>
+        <h2 class="bl-h2">Construction and Analysis of Genome-scale Metabolic Models using Omics Data</h2>
+        <p>Models of metabolic reaction networks are invaluable tools for understanding biological systems, both healthy and diseased, by capturing the interplay of enzyme-catalyzed, spontaneous, and transport reactions under diverse environmental conditions. Genome-scale metabolic models (GEMs) have emerged as powerful tools to model these networks at a system level.</p>
+        <p class="bl-area-projects">Projects: <a href="#spectra">SPECTRA</a>, <a href="#thermoptcobra">ThermOptCOBRA</a>
+        </p>
+      </div>
+      <div class="bl-area-glyph">
+        <div class="bl-glyph">
+          <canvas class="bl-field" data-dotfield="glyph" data-scene="networks" aria-hidden="true"></canvas>
+          <span class="bl-area-label">Networks</span>
+        </div>
+      </div>
+    </article>
+    <div class="bl-area-more">
+      <p class="bl-area-more-title" aria-hidden="true">Construction and Analysis of Genome-scale Metabolic Models using Omics Data</p>
+      <p>Context-specific GEMs can be constructed by integrating one or more omics data (transcriptomic, proteomics, genomics, metabolomics) for understanding the behavior of biological systems in a particular context (disease, tissue, environment). Despite GEMs’ success in understanding biological reaction networks, uncertainties associated with the reconstruction and integration of omics data may lead to poor predictions and biological interpretation. Currently, our group is working on improving the quality of GEMs by developing novel algorithms for different steps of GEMs reconstruction and analysis.</p>
+      
+<div class="bl-parts">
+  <section class="bl-part">
+    <h3 class="bl-part-title">LocalGini</h3>
+    <p>We have been working on developing a thresholding algorithm to integrate transcriptomics data to obtain better context-specific GEMs. We recently proposed a method called “LocalGini” which exploits inequality in gene expression in different contexts to improve the quality of context-specific models.</p>
+  </section>
+  <section class="bl-part">
+    <h3 class="bl-part-title">ThermOptCOBRA</h3>
+    <p>We are working on developing ThermOptCOBRA, a suite of algorithms designed to enhance the construction and analysis of thermodynamically consistent GEMs.</p>
+  </section>
+  <section class="bl-part">
+    <h3 class="bl-part-title">Reactive species (RS) reactions module</h3>
+    <p>In collaboration with Prof. G K Suraishkumar’s group, we have developed a scalable reactive species (RS) reactions module by manually curating literature data. We also demonstrated that the integration of the RS module in cancer metabolism leads to better GEMs that capture dysregulations occurring in important pathways of three cancers.</p>
+  </section>
+  <section class="bl-part">
+    <h3 class="bl-part-title">Gap-filling algorithms</h3>
+    <p>We are also working on developing better and scalable gap-filling algorithms (an important step in GEMs reconstruction).</p>
+  </section>
+  <section class="bl-part">
+    <h3 class="bl-part-title">Text data</h3>
+    <p>One of the major challenges in constructing genome-scale metabolic models (GEMs) is the manual curation of experimental evidence for refining GEMs further. Manual curation is a time-consuming task as the human has to go through a vast amount of biomedical literature. It is proposed to develop a pipeline using biological domain-specific LLMs for retrieving context-specific literature and then, recognize different biological named entities (NE) (such as metabolites, proteins (enzymes), and genes) and extract relationships (RE) between them using biomedical LLMs.</p>
+  </section>
+</div>
+
+      <div class="bl-projects">
+        <div id="spectra"><article class="bl-project"><p class="bl-project-tag">Metabolic modelling · bioRxiv 2026</p>
+  <h3 class="bl-project-title">SPECTRA</h3>
+  <p>SPECTRA reconstructs metabolic models from multi-omics data at many scales. These range from minimal reactomes and context-specific models to microbial community and multi-tissue models.</p>
+  <p class="bl-links"><a href="https://github.com/bisect-group/SPECTRA">MATLAB code</a><a href="https://github.com/bisect-group/spectra-cobra">Python code</a><a href="https://spectra-cobra.readthedocs.io">Docs</a>
+  </p>
+</article>
+</div>
+        <div id="thermoptcobra"><article class="bl-project"><p class="bl-project-tag">Metabolic modelling · iScience 2025</p>
+  <h3 class="bl-project-title">ThermOptCOBRA</h3>
+  <p>ThermOptCOBRA finds and removes thermodynamically infeasible cycles in genome-scale metabolic models. This gives more reliable phenotype predictions and context-specific models.</p>
+  <p class="bl-links"><a href="https://doi.org/10.1016/j.isci.2025.113005">Paper</a><a href="https://github.com/bisect-group/Protocol_ThermOptCOBRA">MATLAB code</a><a href="https://github.com/bisect-group/thermoptcobrapy">Python code</a>
+  </p>
+</article>
+</div>
+      </div>
+    </div><article class="bl-area" id="process-control" data-dotfield-replay>
+      <div class="bl-area-text">
+        <p class="bl-area-kicker"><span>03</span>Processes</p>
+        <h2 class="bl-h2">Data-driven Monitoring and Control of Bioprocesses</h2>
+        <p>Monitoring and control of reaction systems is essential for maintaining the (near) optimal performance of the processes. The advances in online (in-situ) spectroscopical techniques have made it possible to monitor these processes indirectly in real time. However, inherent process variabilities (particularly in bioprocesses) such as batch-to-batch and within-batch variations lead to sub-optimal performance of processes.</p>
+      </div>
+      <div class="bl-area-glyph">
+        <div class="bl-glyph">
+          <canvas class="bl-field" data-dotfield="glyph" data-scene="processes" aria-hidden="true"></canvas>
+          <span class="bl-area-label">Processes</span>
+        </div>
+      </div>
+    </article>
+    <div class="bl-area-more">
+      <p class="bl-area-more-title" aria-hidden="true">Data-driven Monitoring and Control of Bioprocesses</p>
+      <p>In this work, the main objective is to develop a framework that integrates online near-infrared (NIR) spectroscopy and offline measurements for model maintenance, monitoring, and control of reaction systems.</p>
+      
+<div class="bl-parts">
+  <section class="bl-part">
+    <h3 class="bl-part-title">Model maintenance and monitoring</h3>
+    <p>The objective here is to utilize different offline and online information to determine the change in the current model’s predictive ability (calibration model monitoring) and update it online using the data collected within the batch (drift correction). These steps will help in obtaining better concentration predictions in an online manner for control of reaction systems.</p>
+  </section>
+  <section class="bl-part">
+    <h3 class="bl-part-title">Estimators for bioprocesses</h3>
+    <p>Currently, we are investigating the integration of moving horizon estimators with NIR spectroscopy and delayed HPLC data for better estimates of concentrations.</p>
+  </section>
+  <section class="bl-part">
+    <h3 class="bl-part-title">Model predictive control</h3>
+    <p>We demonstrated a data-driven model predictive controller of nanoparticle synthesis in microreactors using UV spectroscopy. We are also investigating model predictive control for combining extracellular and intracellular processes to get a better product yield and grade change during the process.</p>
+  </section>
+</div>
+
+    </div><article class="bl-area" id="public-health" data-dotfield-replay>
+      <div class="bl-area-text">
+        <p class="bl-area-kicker"><span>04</span>Populations</p>
+        <h2 class="bl-h2">Public Health Modeling</h2>
+        <p>We develop mathematical and machine learning models of epidemiological processes by assimilating epidemiological data, health records and other population data. The models are used to understand how a disease spreads and to compare intervention strategies, in collaboration with clinicians, health professionals, and policymakers.</p>
+      </div>
+      <div class="bl-area-glyph">
+        <div class="bl-glyph">
+          <canvas class="bl-field" data-dotfield="glyph" data-scene="populations" aria-hidden="true"></canvas>
+          <span class="bl-area-label">Populations</span>
+        </div>
+      </div>
+    </article>
+    <div class="bl-area-more">
+      <p class="bl-area-more-title" aria-hidden="true">Public Health Modeling</p>
+      <section class="bl-topic">
+        <h3 class="bl-topic-title">Prevention and Control of Human Papillomavirus (HPV) Infection and Cervical Cancer for India</h3>
+        <p>Cervical cancer is one of the major causes of death due to cancer in India. The recurrent HPV infection over the years leads to cervical cancer in women in India. Hence, prevention and control of HPV can help in eliminating cervical cancer in the long run.</p>
+        <p>Proactive screening and timely treatment of HPV infection and precancerous cervical infections can help in reducing HPV burden and cervical cancer cases. Hence, active screening plays an important role in not only understanding HPV spread and dynamics but also reducing cervical cancer cases. Therefore, the screening-treatment-vaccination (STV) approach should be taken for the prevention and control of HPV infection and cervical cancer in India. The main aim of this working group on HPV and cervical cancer prevention is to develop mathematical high-fidelity and interpretable models for understanding the landscape of HPV spread and trends in India by assimilating epidemiological and other population meta-data.</p>
+        
+<div class="bl-parts">
+  <section class="bl-part">
+    <h4 class="bl-part-title">Compartmental model</h4>
+    <p>In collaboration with Prof. Ganesh Ramakrishnan of the National Disease Modelling Consortium, IIT Bombay, we are working on developing a compartmental model for incorporating screening and vaccinations as manipulated variables.</p>
+  </section>
+  <section class="bl-part">
+    <h4 class="bl-part-title">Predicting HPV prevalence and cervical cancer burden</h4>
+    <p>One of the major challenges in developing high-fidelity compartmental models is the unavailability of HPV prevalence and recovery data. Currently, we are working on developing models to predict HPV prevalence and cervical cancer burden in India and different states using machine learning techniques.</p>
+  </section>
+  <section class="bl-part">
+    <h4 class="bl-part-title">Optimal intervention planning</h4>
+    <p>Scenario-based simulations of epidemiological processes using mathematical models are typically performed to understand the impact of different intervention strategies. However, it is difficult to incorporate different resources and cost constraints in such scenario-based simulation studies. In the future, it is proposed to develop a sequential decision-making framework for investigating the effect of screening, vaccinations, and treatment in the reduction of HPV transmission and cervical cancer cases over the years. The main idea here is to develop optimal or near-optimal time-varying intervention strategies such as screening methods, vaccination doses (single/double), vaccine types, and different treatments to lead to cervical cancer elimination in India under different constraints such as economic and resources to help policymakers.</p>
+  </section>
+</div>
+
+      </section>
+    </div>
+    </div>
+    <div class="bl-area-block bl-area-others">
+      <p class="bl-eyebrow">More from the lab</p>
+      <div class="bl-projects">
+        <div id="bica"><article class="bl-project"><p class="bl-project-tag">Biomedical retrieval · AAAI 2026</p>
+  <h3 class="bl-project-title">BiCA</h3>
+  <p>BiCA trains biomedical dense retrieval models with hard negatives taken from the PubMed citation graph. The repository holds the pipeline to build the corpus, train the model, and evaluate it.</p>
+  <p class="bl-links"><a href="https://arxiv.org/abs/2511.08029">Paper</a><a href="https://github.com/bisect-group/BiCA">Code</a>
+  </p>
+</article>
+</div>
+      </div>
+    </div>
+  </div>
+</section>
+<script src="/assets/js/dotfield.js" defer></script>
 
 </main>
-<footer class="lc-footer">
-  <div class="lc-wrap">
-    <p>BiSECt Lab, Wadhwani School of Data Science and AI, Indian Institute of Technology Madras, Chennai, India.</p>
-    <p><a href="https://github.com/bisect-group">GitHub: bisect-group</a></p>
-    <p>&copy; 2026 BiSECt Lab, IIT Madras</p>
+<footer class="bl-footer">
+  <div class="bl-wrap bl-footer-grid">
+    <div class="bl-footer-brand">
+      <a href="/" aria-label="BiSECt Lab: home"><span class="bl-wordmark"><span class="bl-wordmark-a">BiSECt</span><span class="bl-wordmark-b">LAB</span></span>
+</a>
+      <p>Wadhwani School of Data Science and AI<br>Indian Institute of Technology Madras<br>Chennai, India</p>
+    </div>
+    <ul class="bl-sitemap">
+      <li><a href="/">Home</a></li>
+      <li><a href="/research/">Research</a></li>
+      <li><a href="/people/">Lab Members</a></li>
+      <li><a href="/publications/">Publications</a></li>
+      <li><a href="/software/">Software</a></li>
+      <li><a href="/contact/">Contact</a></li>
+      <li><a href="https://github.com/bisect-group">GitHub</a></li>
+    </ul>
+    <div class="bl-footer-logos">
+      <img src="/assets/img/logos/iitm.webp" alt="IIT Madras" width="52" height="52" loading="lazy">
+      <img src="/assets/img/logos/wsai.webp" alt="Wadhwani School of Data Science and AI" width="45" height="52" loading="lazy">
+      <img src="/assets/img/logos/rbcdsai.webp" alt="RBCDSAI" width="39" height="52" loading="lazy">
+      <img src="/assets/img/logos/ibse.webp" alt="IBSE" width="52" height="52" loading="lazy">
+    </div>
   </div>
+  <p class="bl-wrap bl-copy">&copy; 2026 BiSECt Lab, IIT Madras</p>
 </footer>
 
-<script src="/assets/js/theme.js"></script>
+<script src="/assets/js/site.js" defer></script>
 </body>
 </html>
