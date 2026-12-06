@@ -1,12 +1,180 @@
-# TODO: Nirav to confirm wording of the themes.
-themes:
-  - Metabolic network modelling
-  - Reaction network identification
-  - Machine learning benchmarks for enzymes and molecules
-  - Process systems and control
+# Research areas and projects.
+#
+# The wording of `areas` is taken from the "Current Research Projects" and
+# "Future Directions" sections of Nirav's research statement (2024 version).
+# Headings and sentences are his. Citation numbers, figure references and a
+# few opening connectives are removed, and plain slips are corrected.
+# Keep to that wording when editing; do not paraphrase.
+#
+#   key      used for links to the area on the Research page
+#   title    heading of the research area
+#   scenes   the scenes of the home page animation that belong to the area.
+#            Each has a `key` (a scene in assets/js/dotfield.js), a one-word
+#            `label` for the tab under the animation, and optionally a `line`
+#            shown while it plays (the area's title when left out).
+#   summary  the paragraph beside the animation of that area
+#   detail   further paragraphs, shown under it
+#   parts_intro, parts   the sub-problems of the area, each with a title and text
+#   topics   larger pieces of an area, each with a title, text and its own parts
+areas:
+  - key: drug-discovery
+    title: AI for Drug Discovery
+    scenes:
+      - {key: molecules, label: Molecules, line: "AI for Drug Discovery: de-novo generation of molecules"}
+      - {key: reactions, label: Reactions, line: "AI for Drug Discovery: synthesis pathway design"}
+    summary: >-
+      Drug discovery is a time and resource-consuming process.
+      Artificial intelligence tools can be useful for reducing costs and improving the pace of drug discovery and development.
+      We are interested in developing AI pipelines that can also incorporate different data types and domain knowledge of biology and chemistry.
+    parts_intro: "Particularly, our vision is to develop a complete pipeline involving the following modules:"
+    parts:
+      - title: De-novo generation of molecules
+        text: >-
+          Designing de-novo molecules with desired properties is a key to drug discovery.
+          Typically, this task requires efficient exploration of the vast chemical space of possible candidates.
+          Despite various deep generative models that have been developed to design small molecules using various input representations,
+          the string representation has emerged as a scalable approach capable of exploring billions of molecules.
+          In collaboration with Prof. Sarath Chandar's group at Mila, Canada, we are investigating the roles of different string representations such as SMILES, SELFIES, etc.,
+          tokenization strategies, foundation model size, and scaling laws and training for de-novo molecule generation.
+          The objective here is to develop a small-size model that is fine-tuned for a particular task.
+      - title: Molecular property prediction
+        text: >-
+          Molecular property prediction problem deals with developing machine learning and deep learning models that can predict the property of a molecule given the molecule structure.
+          In-silico molecular property prediction is an essential problem for toxicity prediction, side-effect prediction, solubility prediction, etc. in the drug discovery process.
+          However, it is difficult to interpret the relationship between the molecule and its predicted characteristic from a chemist's perspective
+          due to the complex representations generated using these DL-based approaches.
+          Hence, we have been working on developing an approach for chemically interpretable representation for better property prediction models.
+      - title: Synthesis pathway design
+        text: >-
+          The discovered novel molecule has to be synthesized from available substrates.
+          Designing pathways from a simple substrate to the desired molecule is a challenging task.
+          In the future, it is proposed to create a framework based on artificial intelligence (AI) and first principles modeling
+          that uses the incredible wealth of different biochemical modalities (sequences, 3D structures, pathway networks) to optimize the current process of pathway design.
+
+  - key: metabolic-models
+    title: Construction and Analysis of Genome-scale Metabolic Models using Omics Data
+    scenes:
+      - {key: networks, label: Networks}
+    summary: >-
+      Models of metabolic reaction networks are invaluable tools for understanding biological systems, both healthy and diseased,
+      by capturing the interplay of enzyme-catalyzed, spontaneous, and transport reactions under diverse environmental conditions.
+      Genome-scale metabolic models (GEMs) have emerged as powerful tools to model these networks at a system level.
+    detail:
+      - >-
+        Context-specific GEMs can be constructed by integrating one or more omics data (transcriptomic, proteomics, genomics, metabolomics)
+        for understanding the behavior of biological systems in a particular context (disease, tissue, environment).
+        Despite GEMs’ success in understanding biological reaction networks, uncertainties associated with the reconstruction and integration of omics data may lead to poor predictions and biological interpretation.
+        Currently, our group is working on improving the quality of GEMs by developing novel algorithms for different steps of GEMs reconstruction and analysis.
+    parts:
+      - title: LocalGini
+        text: >-
+          We have been working on developing a thresholding algorithm to integrate transcriptomics data to obtain better context-specific GEMs.
+          We recently proposed a method called “LocalGini” which exploits inequality in gene expression in different contexts to improve the quality of context-specific models.
+      - title: ThermOptCOBRA
+        text: >-
+          We are working on developing ThermOptCOBRA, a suite of algorithms designed to enhance the construction and analysis of thermodynamically consistent GEMs.
+      - title: Reactive species (RS) reactions module
+        text: >-
+          In collaboration with Prof. G K Suraishkumar’s group, we have developed a scalable reactive species (RS) reactions module by manually curating literature data.
+          We also demonstrated that the integration of the RS module in cancer metabolism leads to better GEMs that capture dysregulations occurring in important pathways of three cancers.
+      - title: Gap-filling algorithms
+        text: >-
+          We are also working on developing better and scalable gap-filling algorithms (an important step in GEMs reconstruction).
+      - title: Text data
+        text: >-
+          One of the major challenges in constructing genome-scale metabolic models (GEMs) is the manual curation of experimental evidence for refining GEMs further.
+          Manual curation is a time-consuming task as the human has to go through a vast amount of biomedical literature.
+          It is proposed to develop a pipeline using biological domain-specific LLMs for retrieving context-specific literature and then,
+          recognize different biological named entities (NE) (such as metabolites, proteins (enzymes), and genes) and extract relationships (RE) between them using biomedical LLMs.
+
+  - key: process-control
+    # The statement's own title is "Model Maintenance, Monitoring, and Control of
+    # (Bio-)chemical Reaction Systems from Data". A shorter one was asked for.
+    title: Data-driven Monitoring and Control of Bioprocesses
+    scenes:
+      - {key: processes, label: Processes}
+    summary: >-
+      Monitoring and control of reaction systems is essential for maintaining the (near) optimal performance of the processes.
+      The advances in online (in-situ) spectroscopical techniques have made it possible to monitor these processes indirectly in real time.
+      However, inherent process variabilities (particularly in bioprocesses) such as batch-to-batch and within-batch variations lead to sub-optimal performance of processes.
+    detail:
+      - >-
+        In this work, the main objective is to develop a framework that integrates online near-infrared (NIR) spectroscopy and offline measurements
+        for model maintenance, monitoring, and control of reaction systems.
+    parts:
+      - title: Model maintenance and monitoring
+        text: >-
+          The objective here is to utilize different offline and online information to determine the change in the current model’s predictive ability (calibration model monitoring)
+          and update it online using the data collected within the batch (drift correction).
+          These steps will help in obtaining better concentration predictions in an online manner for control of reaction systems.
+      - title: Estimators for bioprocesses
+        text: >-
+          Currently, we are investigating the integration of moving horizon estimators with NIR spectroscopy and delayed HPLC data for better estimates of concentrations.
+      - title: Model predictive control
+        text: >-
+          We demonstrated a data-driven model predictive controller of nanoparticle synthesis in microreactors using UV spectroscopy.
+          We are also investigating model predictive control for combining extracellular and intracellular processes to get a better product yield and grade change during the process.
+
+  - key: public-health
+    title: Public Health Modeling
+    scenes:
+      - {key: populations, label: Populations}
+    # DRAFT: this summary is not from the statement, which has no general
+    # paragraph on public health. It is put together from its phrases.
+    summary: >-
+      We develop mathematical and machine learning models of epidemiological processes
+      by assimilating epidemiological data, health records and other population data.
+      The models are used to understand how a disease spreads and to compare intervention strategies,
+      in collaboration with clinicians, health professionals, and policymakers.
+    # One topic for each disease or programme. Add more here.
+    topics:
+      - title: Prevention and Control of Human Papillomavirus (HPV) Infection and Cervical Cancer for India
+        text:
+          - >-
+            Cervical cancer is one of the major causes of death due to cancer in India. The recurrent HPV infection over the years leads to cervical cancer in women in India. Hence, prevention and control of HPV can help in eliminating cervical cancer in the long run.
+          - >-
+            Proactive screening and timely treatment of HPV infection and precancerous cervical infections can help in reducing HPV burden and cervical cancer cases. Hence, active screening plays an important role in not only understanding HPV spread and dynamics but also reducing cervical cancer cases. Therefore, the screening-treatment-vaccination (STV) approach should be taken for the prevention and control of HPV infection and cervical cancer in India. The main aim of this working group on HPV and cervical cancer prevention is to develop mathematical high-fidelity and interpretable models for understanding the landscape of HPV spread and trends in India by assimilating epidemiological and other population meta-data.
+        parts:
+          - title: Compartmental model
+            text: >-
+              In collaboration with Prof. Ganesh Ramakrishnan of the National Disease Modelling Consortium, IIT Bombay,
+              we are working on developing a compartmental model for incorporating screening and vaccinations as manipulated variables.
+          - title: Predicting HPV prevalence and cervical cancer burden
+            text: >-
+              One of the major challenges in developing high-fidelity compartmental models is the unavailability of HPV prevalence and recovery data.
+              Currently, we are working on developing models to predict HPV prevalence and cervical cancer burden in India and different states using machine learning techniques.
+          - title: Optimal intervention planning
+            text: >-
+              Scenario-based simulations of epidemiological processes using mathematical models are typically performed to understand the impact of different intervention strategies.
+              However, it is difficult to incorporate different resources and cost constraints in such scenario-based simulation studies.
+              In the future, it is proposed to develop a sequential decision-making framework for investigating the effect of screening, vaccinations, and treatment
+              in the reduction of HPV transmission and cervical cancer cases over the years.
+              The main idea here is to develop optimal or near-optimal time-varying intervention strategies such as screening methods, vaccination doses (single/double), vaccine types,
+              and different treatments to lead to cervical cancer elimination in India under different constraints such as economic and resources to help policymakers.
+
+# Taken off the Research page on 6 Dec 2026 and kept here. Nothing shows it.
+archived:
+  - key: sparse-identification
+    title: Sparse Model Identification of Reaction Networks from Noisy Data
+    summary: >-
+      In traditional model identification approaches, hypotheses for reaction topology (stoichiometry) and kinetic model structures are proposed using the knowledge of domain experts to fit experimental data.
+      In contrast to these methods, “sparse identification of nonlinear dynamics (SINDy)”, data-driven algorithms, use sparse optimization techniques and a dictionary of polynomials to identify dynamical systems from data.
+    detail:
+      - >-
+        However, due to the structural properties of reaction networks such as differential-algebraic systems and rational reaction-rate functions,
+        the SINDy approaches cannot be straightforwardly extended to reaction networks.
+        Recently, we developed an approach, SINDy-CRN, that can identify the algebraic equations between concentration data by ideas borrowed from the model identification using steady-state data.
+        Then, a suitable subset of concentration measurements and a dictionary of polynomials are identified to apply the SINDy algorithm from noise-free data.
+      - >-
+        Currently, we are investigating an extension of the SINDy-CRN to handle noisy data.
+        In contrast to the SINDy algorithm, the SINDy-CRN uses only a subset of independent concentration time series for generating a dictionary of candidate nonlinear functions.
+        Hence, the resulting identified models of a CRN are functions of only the independent concentration variables.
+        Finding physically (or biologically) interpretable reaction kinetics from the identified models will be investigated in the future.
+        Furthermore, we are also investigating the extension of SINDy-CRN to identify a general class of differential-algebraic systems from time series data.
 
 cards:
   - title: Leak-CURBER
+    area: drug-discovery
     tag: "NeurIPS 2026 · Benchmark"
     summary: >-
       Leak-CURBER is a benchmark for enzymatic reaction tasks with leakage-aware data splits.
@@ -16,6 +184,7 @@ cards:
       - {label: Code, url: "https://github.com/bisect-group/Leak-CURBER"}
     # TODO: Replace summary with the paper abstract wording if Nirav prefers.
   - title: SPECTRA
+    area: metabolic-models
     tag: "Metabolic modelling · bioRxiv 2026"
     summary: >-
       SPECTRA reconstructs metabolic models from multi-omics data at many scales.
@@ -25,6 +194,7 @@ cards:
       - {label: Python code, url: "https://github.com/bisect-group/spectra-cobra"}
       - {label: Docs, url: "https://spectra-cobra.readthedocs.io"}
   - title: ThermOptCOBRA
+    area: metabolic-models
     tag: "Metabolic modelling · iScience 2025"
     summary: >-
       ThermOptCOBRA finds and removes thermodynamically infeasible cycles in genome-scale metabolic models.
@@ -34,6 +204,7 @@ cards:
       - {label: MATLAB code, url: "https://github.com/bisect-group/Protocol_ThermOptCOBRA"}
       - {label: Python code, url: "https://github.com/bisect-group/thermoptcobrapy"}
   - title: NovoMolGen
+    area: drug-discovery
     tag: "Molecule generation · arXiv 2025"
     summary: >-
       NovoMolGen is a family of transformer foundation models pretrained on 1.5 billion molecules for de novo molecule generation.
@@ -50,6 +221,7 @@ cards:
       - {label: Paper, url: "https://arxiv.org/abs/2511.08029"}
       - {label: Code, url: "https://github.com/bisect-group/BiCA"}
   - title: Functional groups for molecular property prediction
+    area: drug-discovery
     tag: "Cheminformatics · JCIM 2026"
     summary: >-
       FGMolProp predicts molecular properties from the functional groups in a molecule.
@@ -58,6 +230,8 @@ cards:
       - {label: Paper, url: "https://doi.org/10.1021/acs.jcim.5c02769"}
       - {label: Code, url: "https://github.com/bisect-group/fgmolprop"}
   - title: SINDy-CRN
+    # Archived with its research area on 6 Dec 2026: not shown on the site.
+    archived: true
     research_only: true
     tag: "Reaction network identification · CDC 2023"
     summary: >-

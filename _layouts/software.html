@@ -1,0 +1,25 @@
+---
+layout: default
+---
+{% include pagehead.html %}
+<section class="bl-section">
+  <div class="bl-wrap">
+    {%- assign cards = site.data.research.cards | where_exp: "c", "c.archived != true" -%}
+    {%- for c in cards %}
+    {%- assign has_code = false -%}
+    {%- for l in c.links %}{% assign lab = l.label | downcase %}{% if lab contains "code" %}{% assign has_code = true %}{% endif %}{% endfor -%}
+    {%- if has_code %}
+    <article class="bl-software" id="{{ c.title | slugify }}">
+      <div class="bl-software-text">
+        <h2 class="bl-software-name">{{ c.title }}</h2>
+        <p>{{ c.summary | strip }}{% if c.tag %} <span class="bl-software-tag">({{ c.tag }})</span>{% endif %}</p>
+      </div>
+      <p class="bl-software-links">
+        {%- for l in c.links %}<a class="bl-btn" href="{{ l.url }}">{{ l.label }}</a>{% endfor %}
+      </p>
+    </article>
+    {%- endif %}
+    {%- endfor %}
+    <p class="bl-more">More code is on <a href="{{ site.github_url }}">GitHub</a>.</p>
+  </div>
+</section>

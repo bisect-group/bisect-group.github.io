@@ -1,0 +1,23 @@
+---
+layout: default
+---
+{%- assign lead = site.data.people | where: "lead", true | first -%}
+{% include pagehead.html %}
+<section class="bl-section">
+  <div class="bl-wrap bl-contact">
+    <div>
+      <p class="bl-eyebrow">Address</p>
+      <p>{{ site.title }}<br>Wadhwani School of Data Science and AI<br>Indian Institute of Technology Madras<br>Chennai, India</p>
+    </div>
+    {%- if lead.links.email %}
+    <div>
+      <p class="bl-eyebrow">Email</p>
+      <p>{{ lead.name }}<br><a href="mailto:{{ lead.links.email }}">{{ lead.links.email }}</a></p>
+    </div>
+    {%- endif %}
+    <div>
+      <p class="bl-eyebrow">Code</p>
+      <p><a href="{{ site.github_url }}">{{ site.github_url | remove: "https://" }}</a></p>
+    </div>
+  </div>
+</section>

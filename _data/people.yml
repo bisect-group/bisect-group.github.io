@@ -1,8 +1,10 @@
+# Lab members. The page groups them by `category` (see people_groups.yml).
+# Most entries come from the member profile forms collected in December 2026.
 # TODO: Lab may want to hide student emails.
+
 - name: Nirav Pravinbhai Bhatt
   lead: true
   role: Head of lab; Associate Professor
-  group: current
   photo: assets/img/people/nirav.webp
   bio: >-
     Nirav Bhatt has a BE in Chemical Engineering from The M. S. University of Baroda, an MTech from IIT Madras, and a DSc from EPFL, Switzerland.
@@ -16,63 +18,408 @@
   links:
     email: niravbhatt@iitm.ac.in
   todo: "add scholar/website links."
+
+# ---------------------------------------------------------------- postdoctoral researchers and research scientists
+
+- name: Prerna Bhalla
+  category: postdoc
+  role: Research scientist
+  program: Project staff, Wadhwani School of Data Science and AI
+  joined: 2024
+  photo: null
+  bio: >-
+    Prerna Bhalla is a Project Scientist with a PhD in Biotechnology. Her research focuses on computational disease modeling, particularly in cancer and metabolic disorders, using genome-scale metabolic modeling, compartmental mathematical models, and machine learning approaches.
+  topics:
+    - Genome-scale metabolic modelling and context-specific metabolic reconstruction
+    - Host–microbe metabolic interactions
+    - Metabolic disorders and ROS-mediated metabolic reprogramming
+    - Compartmental modeling and machine learning applications in cancer
+  links:
+    email: prernabhalla89@gmail.com
+    orcid: https://orcid.org/0009-0000-3861-3660
+    linkedin: https://www.linkedin.com/in/dr-prerna-bhalla-b5b21a62/
+
+- name: Gunjan Chorasiya
+  category: postdoc
+  role: Postdoctoral researcher
+  program: Department of Data Science and AI
+  joined: 2026
+  photo: assets/img/people/gunjan.webp
+  bio: >-
+    Gunjan Chorasiya is a postdoctoral researcher. She works on building a universal parameter estimator from all kinds of data.
+  topics:
+    - Dynamical modelling
+    - Parameter estimation
+    - Optimisation and control of biological systems
+  links:
+    email: gunjanchorasiya@gmail.com
+    scholar: https://scholar.google.com/citations?user=vYLbFAEAAAAJ&hl=en
+    orcid: https://orcid.org/0000-0002-6954-6031
+    github: https://github.com/GunjanGit95
+    linkedin: https://www.linkedin.com/in/ergunjanchorasiya
+    website: https://sites.google.com/view/gunjanchorasiya/home
+
+- name: Sugunadevi Sakkiah
+  category: postdoc
+  role: Postdoctoral researcher
+  photo: assets/img/people/sugunadevi.webp
+  bio: >-
+    Sugunadevi Sakkiah is a computational drug discovery scientist with more than 18 years of research experience in computer-aided drug design, cheminformatics, molecular modelling, computational toxicology, and AI-driven drug discovery.
+    Her research integrates computational chemistry, structural biology, molecular simulations, and machine learning to speed up the identification and development of therapeutic candidates.
+    She has worked at the U.S. FDA National Center for Toxicological Research and at C4 Therapeutics, and has authored or co-authored more than 80 scientific publications.
+  topics:
+    - AI, machine learning and deep learning in drug discovery
+    - Computer-aided drug design and cheminformatics
+    - Structure-based and ligand-based drug design
+    - Molecular docking and pharmacophore modelling
+    - Molecular dynamics simulations and quantum chemistry
+    - QSAR modelling and molecular property prediction
+    - Explainable AI and predictive modelling for ADMET assessment
+    - Computational toxicology and toxicity prediction
+    - Protein–ligand interactions and molecular recognition
+    - Targeted protein degradation and PROTAC design
+    - AI-driven approaches for therapeutic target discovery
+  links:
+    scholar: https://scholar.google.com/citations?user=JbejlJcAAAAJ&hl=en
+    linkedin: https://www.linkedin.com/in/sugunadevisakkiah/
+  todo: "Bio shortened from a three-paragraph biosketch. Year joined not given. No email given for the site."
+
+- name: Moumita Dholey
+  category: postdoc
+  role: Postdoctoral research fellow
+  program: Wadhwani School of Data Science and AI
+  joined: 2026
+  guides: "Supervisors: Dr. Nirav P. Bhatt and Dr. Himanshu Sinha"
+  photo: assets/img/people/moumita.webp
+  bio: >-
+    Moumita Dholey is a postdoctoral research fellow. She collects clinical data with CMC Vellore and builds multimodal pipelines that combine ECG, medical images and clinical text.
+    Her PhD at IIT Kharagpur was on radiomics and state-space learning for predicting breast cancer treatment response from PET/CT.
+  topics:
+    - Medical foundation models
+    - Multimodal fusion and explainable AI
+    - Oncologic PET/CT imaging and computational pathology
+    - ECG and biosignal analysis
+  links:
+    email: dholey.moumita5@gmail.com
+  todo: "She sent a CV, not the form. Bio and topics written from the CV; ask her to confirm. Phone number in the CV left out."
+
+# ---------------------------------------------------------------- PhD students
+
 - name: Roshan Balaji
+  category: phd
   role: PhD scholar
-  group: current
   photo: assets/img/people/roshan.webp
   bio: >-
     Roshan Balaji is a PhD scholar at IIT Madras and a PMRF fellow. He has a BTech in Biotechnology from NIT Calicut.
     His work covers multimodal AI and deep learning for biological systems, including enzyme benchmarks and molecular property prediction.
   links:
     email: bt21d401@smail.iitm.ac.in
-  todo: "Add scholar/github/website links."
+  todo: "No form received. Add scholar/github/website links."
+
+- name: R.M. Rajeeva Lokshanan
+  category: phd
+  role: PhD scholar
+  program: PhD, Department of Biotechnology
+  joined: 2020
+  guides: "Co-guide: Dr. Himanshu Sinha"
+  photo: assets/img/people/rajeeva.webp
+  bio: >-
+    Rajeeva Lokshanan is a PhD scholar. He works on methodologies for better understanding the relationship between the environment and biology at multiple scales.
+  topics:
+    - Genotype–phenotype relationships
+    - Metabolic modelling
+    - Cytological profile prediction
+    - Genomic language models
+  links:
+    email: rajeeva@smail.iitm.ac.in
+    scholar: https://scholar.google.com/citations?hl=en&user=r6dzniYAAAAJ
+    orcid: https://orcid.org/0000-0002-3210-8249
+    github: https://github.com/Rajeeva-IITM
+    linkedin: https://www.linkedin.com/in/rajeeva-lokshanan-b98725170/
+
+- name: Keerthana Chandrasekaran
+  category: phd
+  role: PhD scholar
+  program: PhD, Department of Biotechnology
+  joined: 2020
+  photo: assets/img/people/keerthana.webp
+  bio: >-
+    Keerthana explores a fundamental challenge in intelligent biomanufacturing: how can predictive models remain reliable when biological systems are constantly evolving?
+    Her research integrates analytical spectroscopy, data-driven modelling, calibration maintenance, and process control to enable reliable real-time bioprocess monitoring and regulation, with an emphasis on experimental implementation and validation.
+  topics:
+    - Intelligent biomanufacturing and process analytical technology
+    - Calibration model maintenance and drift correction
+    - Model-based state estimation
+    - Real-time bioprocess monitoring and control
+  links:
+    email: bt19d019@smail.iitm.ac.in
+    scholar: https://scholar.google.com/citations?user=ikI3O4AAAAAJ
+    orcid: https://orcid.org/0009-0007-5922-9941
+    linkedin: https://www.linkedin.com/in/keerthana-chandrasekaran-a42aba131
+
+- name: Krithika Padmanabhan
+  category: phd
+  role: PhD scholar
+  program: PhD (IDRP), Chemical Engineering
+  joined: 2022
+  guides: "Co-guide: Prof. Sridharakumar Narasimhan"
+  photo: assets/img/people/krithika.webp
+  bio: >-
+    Krithika Padmanabhan is a PhD scholar guided jointly by Prof. Sridharakumar Narasimhan and Dr. Nirav Bhatt.
+    Her areas of interest are sensors, instrumentation, and control. She works on spectroscopic analysis for chemical and biochemical processes.
+  topics:
+    - Spectrometry
+    - Sensors
+    - Control
+  links:
+    email: ch22d300@smail.iitm.ac.in
+    linkedin: https://www.linkedin.com/in/krithika-padmanabhan-3045b121a/
+
+- name: Kanakalakshmi K
+  category: phd
+  role: PhD scholar
+  program: PhD, Department of Chemical Engineering
+  joined: 2023
+  guides: "Guide: Prof. Sridharakumar Narasimhan. Co-guide: Dr. Nirav Bhatt"
+  photo: assets/img/people/kanakalakshmi.webp
+  bio: >-
+    Kanakalakshmi K is a PhD research scholar. She works on real-time bioprocess monitoring and control using Process Analytical Technology (PAT).
+  topics:
+    - Bioprocessing
+    - Process modelling and control
+    - Metabolic modelling
+  links:
+    email: ch23d010@smail.iitm.ac.in
+    linkedin: https://www.linkedin.com/in/kanakalakshmi-k-05643718b
+
+- name: Keertana Chamarti
+  category: phd
+  role: PhD scholar
+  program: PhD, Department of Chemical Engineering
+  joined: 2023
+  guides: "Guide: Prof. Sridharakumar Narasimhan. Co-guide: Dr. Nirav Bhatt"
+  photo: assets/img/people/keertana.webp
+  bio: >-
+    Keertana Chamarti is a PhD scholar in Chemical Engineering. She works on inferring reaction networks and kinetics from concentration data, including gas–liquid systems.
+    She also contributed to PYKINEMOD, a Python package for kinetic modelling.
+  topics:
+    - Reaction network (stoichiometry) inference from data
+    - Kinetic modelling and parameter identification
+    - Spectral data analysis for reaction monitoring
+  links:
+    email: ch23d403@smail.iitm.ac.in
+
+- name: Sukanya Tukaram Naik
+  category: phd
+  role: PhD scholar
+  program: PhD, Department of Data Science and Artificial Intelligence
+  joined: 2024
+  guides: "Co-guide: Dr. David Tay"
+  photo: assets/img/people/sukanya.webp
+  bio: >-
+    Sukanya is a PhD scholar. She works on Topological Data Analysis with application to proteins.
+  topics:
+    - Persistent homology
+    - Hodge Laplacians
+    - Topology and geometry informed neural networks
+  links:
+    email: da25d900@smail.iitm.ac.in
+    scholar: https://scholar.google.com/citations?hl=en&user=3ocmy8gAAAAJ
+    github: https://github.com/ii-sukanya-ii
+  todo: "Her form gives the name as 'Ms. Sukanya Tukaram Naik'. The title is left off to match the rest of the page."
+
+- name: Pradeepa Selvaraj
+  category: phd
+  role: PhD scholar
+  program: PhD, Department of Data Science and Artificial Intelligence
+  joined: 2026
+  guides: "Co-guide: Prof. Rohit Batra (Department of Metallurgical and Materials Engineering)"
+  photo: assets/img/people/pradeepa.webp
+  bio: >-
+    Pradeepa Selvaraj is a PhD scholar. Her work focuses on scientific reasoning, knowledge discovery, composition design, and process optimization to accelerate innovation in the glass and ceramics industry.
+  topics:
+    - Multimodal AI for materials science
+    - Materials knowledge mining
+  links:
+    email: pradeepa110598@gmail.com
+    linkedin: https://www.linkedin.com/in/pradeepa-s-221935177
+
+# ---------------------------------------------------------------- MS students
+
 - name: Adhil Ahmed
+  category: ms
   role: MS research scholar
-  group: current
   photo: null
   bio: >-
     Adhil Ahmed is a research scholar at the Wadhwani School of Data Science and AI, IIT Madras, supported by WSAI.
     He works on Leak-CURBER, a leakage-controlled benchmark for enzymatic reaction tasks.
   links:
     email: da24s023@smail.iitm.ac.in
-  todo: "Confirm degree program. Add photo. Add GitHub link (do not guess; HF name is starkAhmed43)."
-- name: Pavan Kumar S
-  role: PhD scholar
-  group: current
+  todo: "No form received. Confirm degree program. Add photo. Add GitHub link (do not guess; HF name is starkAhmed43)."
+
+- name: Ayush Kumar
+  category: ms
+  role: MS scholar
+  program: MS by Research, Department of Data Science and AI
+  joined: 2024
+  photo: assets/img/people/ayush.webp
+  bio: >-
+    Ayush Kumar is an MS by Research scholar in Data Science and AI. Ayush's research builds transformer models that tag maths questions with subject, topic and subtopic labels.
+    He is also developing a method for hierarchical text classification.
+  topics:
+    - Hierarchical question tagging
+    - Hierarchical text classification
+  links:
+    email: da24s019@smail.iitm.ac.in
+    github: https://github.com/The-Ayush
+    linkedin: https://www.linkedin.com/in/ayush-kumar1729/
+
+- name: Sankalp Shrivastava
+  category: ms
+  role: MS scholar
+  program: MS, Department of Data Science and Artificial Intelligence
+  joined: 2025
+  photo: assets/img/people/sankalp.webp
+  bio: >-
+    Sankalp Shrivastava is an MS scholar in Data Science and Artificial Intelligence at IIT Madras.
+    He works on automatic question generation for education, using knowledge graphs and multimodal large language models to create questions that connect ideas across an entire course.
+  topics:
+    - Automatic question generation for education
+    - Knowledge graphs
+    - Multimodal large language models
+    - Fine-tuning LLMs for question generation
+  links:
+    email: sankalpshrivastava2017@gmail.com
+    github: https://github.com/Sankalp43
+    linkedin: https://www.linkedin.com/in/sankalp-shrivastava-b0a294205/
+
+# ---------------------------------------------------------------- MTech students
+
+- name: Kushpu M
+  category: mtech
+  role: MTech student
+  program: MTech in Bioprocess Engineering, Department of Biotechnology
+  joined: 2026
+  photo: assets/img/people/kushpu.webp
+  bio: >-
+    Kushpu M is an MTech student in Bioprocess Engineering at IIT Madras.
+    Her research focuses on genome-scale metabolic modelling and multi-omics integration to investigate metabolic reprogramming in triple-negative and triple-positive breast cancer.
+  topics:
+    - Genome-scale metabolic modelling
+    - Cancer systems biology
+    - Transcriptomics and metabolomics integration
+    - Constraint-based metabolic analysis
+    - Tumor microenvironment analysis
+  links:
+    email: bt25m013@smail.iitm.ac.in
+    github: https://github.com/kushpu-17/Kushpu
+    linkedin: https://www.linkedin.com/in/kushpu-murugan-131896250/
+  todo: "Photo is small (179 px). Ask for a larger one."
+
+- name: Ommi Bhagyasri
+  category: mtech
+  role: MTech student
+  program: MTech in Bioprocess Engineering
+  joined: 2026
+  photo: null
+  bio: >-
+    Ommi Bhagyasri is an MTech student in Bioprocess Engineering at the Indian Institute of Technology Madras.
+    Her work focuses on genome-scale metabolic modelling of host–pathogen interactions in gastric cancer and single-cell transcriptomic analysis of gastric premalignant lesions and early gastric cancer.
+  topics:
+    - Genome-scale metabolic modelling
+    - Host–pathogen metabolic interactions in gastric cancer
+    - Single-cell RNA sequencing and transcriptomic network analysis
+    - Constraint-based modelling and metabolic network analysis
+  links:
+    email: bt25m016@smail.iitm.ac.in
+    orcid: https://orcid.org/0009-0006-5217-2316
+    github: https://github.com/Bhagyasri20/ScRNA_seq
+    linkedin: https://www.linkedin.com/in/ommi-bhagya-sri-977362285
+  todo: "No photo sent."
+
+# ---------------------------------------------------------------- dual degree students
+
+- name: Ruhaib Muhammad
+  category: dual
+  role: Dual degree student
+  program: Interdisciplinary dual degree (IDDD), Data Science
+  joined: 2024
+  guides: "Co-guide: Prof. Sarath Chandar"
+  photo: assets/img/people/ruhaib.webp
+  bio: >-
+    Ruhaib is a final-year Dual Degree student, pursuing a bachelor's in Bioengineering and a master's in Data Science.
+    He works on evaluating and understanding LLMs, particularly for biological and biomedical applications.
+    He is broadly interested in AI for Science, with a focus on model interpretability and understanding the capabilities and limitations of AI systems.
+  topics:
+    - Large language models
+    - AI for biology
+    - Interpretability
+  links:
+    email: be22b005@smail.iitm.ac.in
+    scholar: https://scholar.google.com/citations?user=teH2t2kAAAAJ&hl=en
+    github: https://github.com/MRuhaib
+    linkedin: https://www.linkedin.com/in/ruhaib-muhammad/
+  todo: "His form spells the full name 'Ruhain Muhammad'. Every other place says Ruhaib, so Ruhaib is used."
+
+# ---------------------------------------------------------------- project associates
+
+- name: Shuvayan Dasgupta
+  category: associate
+  role: Project associate
+  program: Wadhwani School of Data Science and AI
+  joined: 2025
+  guides: "Co-guide: Arun Ayyar"
+  photo: assets/img/people/shuvayan.webp
+  bio: >-
+    Shuvayan Dasgupta is a Project Associate and an MTech graduate from IIT Madras. He works with time series finance data and NLP.
+  topics:
+    - Event-driven stock prediction
+    - Edge AI model
+    - Explainable AI
+  links:
+    email: shuvayan.dasgupta.job@gmail.com
+    github: https://github.com/shuvbytes
+    linkedin: https://www.linkedin.com/in/shuvayan-dasgupta-2033461ab/
+
+- name: Shreebodh Inamdar
+  category: associate
+  role: Project associate
+  program: Department of Data Science and AI, WSAI
+  joined: 2026
+  photo: assets/img/people/shreebodh.webp
+  bio: >-
+    Shreebodh Inamdar is a Project Associate working on the cardiovascular disease project.
+  links:
+    email: shreebodhsi@gmail.com
+    github: https://github.com/ShreeA123
+    linkedin: https://in.linkedin.com/in/shreebodh-inamdar
+
+- name: Arvinth S
+  category: associate
+  role: Post-baccalaureate research fellow
+  program: Wadhwani School of Data Science and AI
+  photo: assets/img/people/arvinth.webp
+  bio: >-
+    Arvinth S is a post-baccalaureate research fellow and a graduate of IIT Madras. He builds mathematical and AI models of how disease spreads and what it takes to stop it, including age- and region-structured transmission models of HPV and cervical cancer in India.
+  links:
+    website: https://arvinthshanmugam.com
+  todo: "Only a photo was in the folder. Role and bio taken from his own website; he should confirm and add topics and links."
+
+# ---------------------------------------------------------------- alumni
+
+- name: Pavan Kumar
+  category: alumni
+  role: PhD scholar, 2020 to 2026
+  degree: MTech-PhD, Department of Biotechnology
+  now: Postdoctoral fellow, University of Toronto
   photo: assets/img/people/pavan.webp
   bio: >-
-    Pavan Kumar S is a PhD scholar working with Nirav Bhatt on integrated models of biological networks.
-    His project links metabolic, signalling, and gene regulatory networks using omics and literature data.
+    Pavan was a PhD scholar. He worked on developing scalable methods to integrate omics data into metabolic networks.
+  topics:
+    - Metabolic modelling
+    - Information retrieval
   links:
-    email: bt19d200@smail.iitm.ac.in
-  todo: "Confirm current or alumni (2019 roll number)."
-- name: Rajeeva Lokshanan
-  role: PhD scholar
-  group: current
-  photo: assets/img/people/rajeeva.webp
-  bio: >-
-    Rajeeva Lokshanan Reguna Madhan works with Nirav Bhatt and Himanshu Sinha.
-    He builds machine learning and statistical models of the relationship between genotype and phenotype.
-  links:
-    email: rajeeva@smail.iitm.ac.in
-  todo: "Confirm current or alumni."
-- name: Krithika Padmanabhan
-  role: PhD scholar
-  group: current
-  photo: assets/img/people/krithika.webp
-  bio: >-
-    Krithika Padmanabhan is a PhD scholar guided jointly by Sridharakumar Narasimhan and Nirav Bhatt.
-    Her area is sensors, instrumentation, and control. She works on near-infrared spectroscopic analysis.
-  links:
-    email: ch22d300@smail.iitm.ac.in
-  todo: "Confirm current or alumni."
-- name: Keerthana C
-  role: PhD scholar
-  group: current
-  photo: assets/img/people/keerthana.webp
-  bio: >-
-    Keerthana C is a biotechnologist who works on bioprocess control.
-    She uses near-infrared spectroscopy and model-based predictive control to manage the extracellular and intracellular environment of microorganisms.
-  links:
-    email: bt19d019@smail.iitm.ac.in
-  todo: "Confirm current or alumni (2019 roll number)."
+    email: spavaniitm@smail.iitm.ac.in
+    scholar: https://scholar.google.com/citations?user=kIOdNwQAAAAJ&hl=en
+    orcid: https://orcid.org/0000-0002-9387-9602
+    linkedin: https://www.linkedin.com/in/pavan-kumar-135789126/

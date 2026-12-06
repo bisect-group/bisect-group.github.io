@@ -1,5 +1,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+{%- if site.test_site %}
+<meta name="robots" content="noindex, nofollow">
+{%- endif %}
 {%- assign page_title = page.title | default: site.title -%}
 <title>{% if page.url == "/" %}{{ site.title }}{% else %}{{ page_title }} | {{ site.title }}{% endif %}</title>
 {%- assign page_desc = page.description | default: site.description | strip_newlines | strip -%}
@@ -12,8 +15,10 @@
 <link rel="icon" href="{{ '/assets/img/logos/favicon.ico' | relative_url }}" sizes="any">
 <link rel="icon" href="{{ '/assets/img/logos/favicon-32.png' | relative_url }}" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="{{ '/assets/img/logos/apple-touch-icon.png' | relative_url }}">
-<script>
-  const t = localStorage.getItem("lc-theme");
-  if (t) document.documentElement.dataset.theme = t;
-</script>
+{%- if site.design_lab %}
+{%- comment %} Test site only: the design tool. It sets the design switches on <html> before the page paints. {% endcomment %}
+<script>window.BL_DESIGNS = {{ site.data.designs | jsonify }}; window.BL_BASE = "{{ site.baseurl }}";</script>
+<script src="{{ '/assets/js/designlab.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+<link rel="stylesheet" href="{{ '/assets/css/designlab.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+{%- endif %}
 <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">

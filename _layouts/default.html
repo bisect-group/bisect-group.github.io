@@ -1,15 +1,20 @@
+{%- assign designs = site.data.designs -%}
+{%- assign dv = designs.versions | where: "key", designs.default | first -%}
 <!DOCTYPE html>
-<html lang="{{ site.lang }}">
+<html lang="{{ site.lang }}"{% for k in designs.knobs %} data-{{ k.key }}="{{ dv.set[k.key] | default: k.options[0].key }}"{% endfor %}>
 <head>
   {% include head.html %}
 </head>
 <body>
-<a class="lc-sr lc-skip" href="#main">Skip to content</a>
+{%- if site.test_site %}
+<div style="background:#b45309;color:#fff;font:600 13px/1.4 system-ui,sans-serif;text-align:center;padding:4px 8px">Test copy. The live lab site is at <a href="https://bisect-group.github.io" style="color:#fff">bisect-group.github.io</a></div>
+{%- endif %}
+<a class="bl-skip" href="#main">Skip to content</a>
 {% include header.html %}
 <main id="main">
 {{ content }}
 </main>
 {% include footer.html %}
-<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>
 </body>
 </html>

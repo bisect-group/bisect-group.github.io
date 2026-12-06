@@ -1,7 +1,22 @@
-<footer class="lc-footer">
-  <div class="lc-wrap">
-    <p>{{ site.title }}, Wadhwani School of Data Science and AI, Indian Institute of Technology Madras, Chennai, India.</p>
-    <p><a href="{{ site.github_url }}">GitHub: bisect-group</a></p>
-    <p>&copy; {{ site.time | date: "%Y" }} {{ site.title }}, IIT Madras</p>
+<footer class="bl-footer">
+  <div class="bl-wrap bl-footer-grid">
+    <div class="bl-footer-brand">
+      <a href="{{ '/' | relative_url }}" aria-label="{{ site.title }}: home">{% include wordmark.html %}</a>
+      <p>Wadhwani School of Data Science and AI<br>Indian Institute of Technology Madras<br>Chennai, India</p>
+    </div>
+    <ul class="bl-sitemap">
+      {%- assign nav_pages = site.pages | where: "nav", true | sort: "nav_order" -%}
+      {%- for p in nav_pages %}
+      <li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>
+      {%- endfor %}
+      <li><a href="{{ site.github_url }}">GitHub</a></li>
+    </ul>
+    <div class="bl-footer-logos">
+      <img src="{{ '/assets/img/logos/iitm.webp' | relative_url }}" alt="IIT Madras" width="52" height="52" loading="lazy">
+      <img src="{{ '/assets/img/logos/wsai.webp' | relative_url }}" alt="Wadhwani School of Data Science and AI" width="45" height="52" loading="lazy">
+      <img src="{{ '/assets/img/logos/rbcdsai.webp' | relative_url }}" alt="RBCDSAI" width="39" height="52" loading="lazy">
+      <img src="{{ '/assets/img/logos/ibse.webp' | relative_url }}" alt="IBSE" width="52" height="52" loading="lazy">
+    </div>
   </div>
+  <p class="bl-wrap bl-copy">&copy; {{ site.time | date: "%Y" }} {{ site.title }}, IIT Madras</p>
 </footer>

@@ -1,13 +1,17 @@
-<header class="lc-site-header">
-  <div class="lc-wrap lc-bar">
-    <a class="lc-brand" href="{{ '/' | relative_url }}">
-      <img src="{{ '/assets/img/logos/bisect.webp' | relative_url }}" alt="" width="30" height="26">
-      <span>{{ site.title }}</span>
-    </a>
-    <button class="lc-theme" id="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false">
-      {% include icon.html name="moon" %}{% include icon.html name="sun" %}
+<header class="bl-header">
+  <div class="bl-wrap bl-bar">
+    {%- if page.url == "/" %}
+    <div class="bl-affil">
+      <a href="https://www.iitm.ac.in/"><img src="{{ '/assets/img/logos/iitm.webp' | relative_url }}" alt="Indian Institute of Technology Madras" width="48" height="48"></a>
+      <a href="https://wsai.iitm.ac.in/"><img src="{{ '/assets/img/logos/wsai.webp' | relative_url }}" alt="Wadhwani School of Data Science and AI" width="41" height="48"></a>
+    </div>
+    {%- else %}
+    <a class="bl-brand" href="{{ '/' | relative_url }}" aria-label="{{ site.title }}: home">{% include wordmark.html %}</a>
+    {%- endif %}
+    <button class="bl-menu" type="button" aria-expanded="false" aria-controls="bl-nav">
+      <span class="bl-menu-bars" aria-hidden="true"></span><span class="bl-sr">Menu</span>
     </button>
-    <nav class="lc-nav" aria-label="Main">
+    <nav class="bl-nav" id="bl-nav" aria-label="Main">
       {%- assign nav_pages = site.pages | where: "nav", true | sort: "nav_order" -%}
       {%- for p in nav_pages %}
       <a href="{{ p.url | relative_url }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{{ p.title }}</a>

@@ -1,0 +1,11 @@
+{%- assign c = include.c -%}
+<article class="bl-project">
+  {%- if c.tag %}<p class="bl-project-tag">{{ c.tag }}</p>{% endif %}
+  <h3 class="bl-project-title">{{ c.title }}</h3>
+  <p>{{ c.summary | strip }}</p>
+  {%- if c.links %}
+  <p class="bl-links">
+    {%- for l in c.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}
+  </p>
+  {%- endif %}
+</article>
