@@ -1,0 +1,40 @@
+{%- comment %}
+  Everything about a person below their name: role, programme, guides, bio,
+  teaching, topics and links. Used for the head of the lab on the page and
+  for each member's profile window.
+{% endcomment -%}
+{%- assign p = include.p -%}
+{%- comment %} Bios are written with site-root links. Make them work when the site sits under a sub-path. {% endcomment -%}
+{%- capture root_href %}href="{{ site.baseurl }}/{% endcapture -%}
+<p class="bl-member-role">
+  {%- assign roles = p.role | split: ";" -%}
+  {%- for r in roles %}{{ r | strip }}{% unless forloop.last %}<br>{% endunless %}{% endfor -%}
+</p>
+{%- if p.program or p.degree or p.joined %}
+<p class="bl-member-meta">{{ p.program | default: p.degree }}{% if p.joined %}{% if p.program or p.degree %} · {% endif %}Joined {{ p.joined }}{% endif %}</p>
+{%- endif %}
+{%- if p.guides %}<p class="bl-member-meta">{{ p.guides }}</p>{% endif %}
+{%- if p.now %}<p class="bl-member-meta">Now: {{ p.now }}</p>{% endif %}
+{%- if p.bio %}<div class="bl-member-bio">{{ p.bio | markdownify | replace: 'href="/', root_href }}</div>{% endif %}
+{%- if p.teaching %}
+<h3 class="bl-member-sub">Teaching</h3>
+<div class="bl-member-bio">{{ p.teaching | markdownify | replace: 'href="/', root_href }}</div>
+{%- endif %}
+{%- if p.topics %}
+<h3 class="bl-member-sub">Research topics</h3>
+<ul class="bl-member-topics">
+  {%- for t in p.topics limit: 5 %}
+  <li>{{ t }}</li>
+  {%- endfor %}
+</ul>
+{%- endif %}
+{%- if p.links %}
+<p class="bl-member-links">
+  {%- for k in p.links %}
+  {%- assign kind = k[0] -%}
+  {%- assign href = k[1] -%}
+  {%- if kind == "email" %}{% assign href = href | prepend: "mailto:" %}{% endif %}
+  <a href="{{ href }}">{% if kind == "github" %}GitHub{% elsif kind == "orcid" %}ORCID{% elsif kind == "scholar" %}Google Scholar{% elsif kind == "linkedin" %}LinkedIn{% else %}{{ kind | capitalize }}{% endif %}</a>
+  {%- endfor %}
+</p>
+{%- endif %}

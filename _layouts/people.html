@@ -28,9 +28,11 @@ layout: default
     {%- if members.size > 0 %}
     <section class="bl-group" id="{{ g.key }}" aria-labelledby="{{ g.key }}-title">
       <h2 class="bl-group-title" id="{{ g.key }}-title">{{ g.title }} <span>{{ members.size }}</span></h2>
-      <div class="bl-members">
-        {% for p in members %}{% include person.html p=p %}{% endfor %}
-      </div>
+      {%- comment %} Members are listed by name, whatever their order in people.yml. {% endcomment %}
+      {%- assign sorted = members | sort: "name" %}
+      <ul class="bl-members">
+        {% for p in sorted %}{% include member.html p=p %}{% endfor %}
+      </ul>
     </section>
     {%- endif %}
     {%- endfor %}
