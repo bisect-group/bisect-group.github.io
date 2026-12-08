@@ -26,12 +26,13 @@ People fields:
 
 - `name`, `role` (separate several roles with `;`)
 - `lead: true` for the head of the lab
+- The Lab Members page shows each member as a card with photo, name and role. Clicking a card opens the full profile in a window on the same page; each profile also has its own address, such as `/people/#prerna-bhalla`. Within a group, members are listed alphabetically by name. The head of the lab is shown in full at the top.
 - `category`: the group the member is listed under. The groups and their order are in `_data/people_groups.yml` (postdoc, phd, associate, ms, mtech, dual, alumni). Research scientists are listed with the postdoctoral researchers, and research fellows with the project associates..
 - `program`, `joined` (year), `guides`: shown in small text under the role
 - `degree`, `now`: for alumni, the degree completed and the current position
 - `photo`: path such as `assets/img/people/name.webp`, or `null` to show an initial. Use a square photo with no location data in it.
 - `bio`: Markdown text
-- `topics`: a list of research topics. The page shows the first five.
+- `topics`: a list of research topics. The profile shows the first five.
 - `links`: `email`, `scholar`, `orcid`, `github`, `linkedin`, or `website`
 - `todo`: an internal note. The site never shows it.
 

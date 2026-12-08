@@ -1,7 +1,6 @@
+{%- comment %} The head of the lab, shown in full at the top of the Lab Members page. {% endcomment -%}
 {%- assign p = include.p -%}
-{%- comment %} Bios are written with site-root links. Make them work when the site sits under a sub-path. {% endcomment -%}
-{%- capture root_href %}href="{{ site.baseurl }}/{% endcapture -%}
-<article class="bl-member{% if p.lead %} bl-member-lead{% endif %}">
+<article class="bl-member bl-member-lead">
   <div class="bl-portrait">
     {%- if p.photo %}
     <img src="{{ p.photo | prepend: '/' | relative_url }}" alt="{{ p.name }}" width="296" height="296" loading="lazy">
@@ -10,37 +9,7 @@
     {%- endif %}
   </div>
   <div class="bl-member-body">
-    {% if p.lead %}<h2 class="bl-member-name">{{ p.name }}</h2>{% else %}<h3 class="bl-member-name">{{ p.name }}</h3>{% endif %}
-    <p class="bl-member-role">
-      {%- assign roles = p.role | split: ";" -%}
-      {%- for r in roles %}{{ r | strip }}{% unless forloop.last %}<br>{% endunless %}{% endfor -%}
-    </p>
-    {%- if p.program or p.degree or p.joined %}
-    <p class="bl-member-meta">{{ p.program | default: p.degree }}{% if p.joined %}{% if p.program or p.degree %} · {% endif %}Joined {{ p.joined }}{% endif %}</p>
-    {%- endif %}
-    {%- if p.guides %}<p class="bl-member-meta">{{ p.guides }}</p>{% endif %}
-    {%- if p.now %}<p class="bl-member-meta">Now: {{ p.now }}</p>{% endif %}
-    {%- if p.bio %}<div class="bl-member-bio">{{ p.bio | markdownify | replace: 'href="/', root_href }}</div>{% endif %}
-    {%- if p.teaching %}
-    <h3 class="bl-member-sub">Teaching</h3>
-    <div class="bl-member-bio">{{ p.teaching | markdownify | replace: 'href="/', root_href }}</div>
-    {%- endif %}
-    {%- if p.topics %}
-    <ul class="bl-member-topics" aria-label="Research topics">
-      {%- for t in p.topics limit: 5 %}
-      <li>{{ t }}</li>
-      {%- endfor %}
-    </ul>
-    {%- endif %}
-    {%- if p.links %}
-    <p class="bl-member-links">
-      {%- for k in p.links %}
-      {%- assign kind = k[0] -%}
-      {%- assign href = k[1] -%}
-      {%- if kind == "email" %}{% assign href = href | prepend: "mailto:" %}{% endif %}
-      <a href="{{ href }}">{% if kind == "github" %}GitHub{% elsif kind == "orcid" %}ORCID{% elsif kind == "scholar" %}Google Scholar{% elsif kind == "linkedin" %}LinkedIn{% else %}{{ kind | capitalize }}{% endif %}</a>
-      {%- endfor %}
-    </p>
-    {%- endif %}
+    <h2 class="bl-member-name">{{ p.name }}</h2>
+    {% include person_details.html p=p %}
   </div>
 </article>

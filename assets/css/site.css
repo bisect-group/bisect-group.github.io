@@ -412,12 +412,12 @@ html[data-font="serif"] .bl-member-name { font-weight: 600; }
 .bl-member-role { margin: 0; font-size: 18px; font-weight: 400; line-height: 1.5; }
 .bl-member-meta { margin: 4px 0 0; font-size: 15px; line-height: 1.45; color: var(--muted); }
 .bl-member-bio { margin-top: 22px; font-size: 16px; line-height: 1.6; }
-.bl-member-topics { margin: 16px 0 0; padding: 12px 0 0; border-top: 1px solid var(--rule); list-style: none; font-size: 14.5px; line-height: 1.45; color: var(--muted); }
+.bl-member-topics { margin: 8px 0 0; padding: 0; list-style: none; font-size: 15.5px; line-height: 1.45; color: var(--muted); }
 .bl-member-topics li { position: relative; padding-left: 14px; }
 .bl-member-topics li + li { margin-top: 3px; }
 .bl-member-topics li::before { content: ""; position: absolute; left: 0; top: 0.5em; width: 6px; height: 6px; border-radius: 50%; background: var(--dot); box-shadow: inset 0 0 0 1px var(--soft); }
 .bl-member-bio p:last-child { margin-bottom: 0; }
-.bl-member-sub { margin: 26px 0 0; font-family: var(--f-label), "Helvetica Neue", Arial, sans-serif; font-size: 16px; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; }
+.bl-member-sub { margin: 26px 0 0; font-family: var(--f-label), "Helvetica Neue", Arial, sans-serif; font-size: 14px; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; }
 .bl-member-sub + .bl-member-bio { margin-top: 8px; }
 .bl-member-links { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 18px 0 0; font-size: 16px; font-weight: 400; }
 
@@ -431,17 +431,44 @@ html[data-portraits="square"] .bl-member-lead .bl-portrait { border-radius: 30px
 .bl-member-lead .bl-portrait { width: 296px; height: 296px; margin-bottom: 0; }
 .bl-member-lead .bl-member-body { max-width: 640px; padding-top: 6px; }
 
-.bl-members { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 64px 60px; }
-.bl-members .bl-member-bio, .bl-members .bl-member-topics, .bl-members .bl-member-meta { max-width: 320px; }
+/* Member cards: photo, name and role. The whole card opens the profile. */
+.bl-members { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 48px 32px; margin: 0; padding: 0; list-style: none; }
+.bl-member-open { display: flex; flex-direction: column; align-items: flex-start; color: var(--ink); border-radius: 6px; }
+.bl-member-open:hover { color: var(--ink); text-decoration: none; }
+.bl-member-open .bl-portrait { width: 100%; max-width: 168px; height: auto; aspect-ratio: 1; margin-bottom: 16px; transition: box-shadow 0.15s ease; }
+.bl-member-open:hover .bl-portrait { box-shadow: 0 0 0 3px var(--bg), 0 0 0 5px var(--link); }
+.bl-member-open .bl-portrait span { font-size: 54px; }
+.bl-member-open .bl-member-name { display: block; margin: 0 0 3px; font-size: 19px; line-height: 1.3; }
+.bl-member-open:hover .bl-member-name { color: var(--link); }
+.bl-member-open .bl-member-role { display: block; font-size: 15px; line-height: 1.4; color: var(--muted); }
+.bl-member-open:focus-visible { outline: 2px solid var(--ink); outline-offset: 6px; }
+
+/* A member's profile, in a window over the page. */
+.bl-person { width: min(760px, calc(100vw - 32px)); max-width: none; max-height: calc(100vh - 48px); max-height: calc(100dvh - 48px); margin: auto; padding: 0; border: 0; border-radius: 14px; background: var(--bg); color: var(--ink); box-shadow: 0 24px 70px rgba(15, 23, 42, 0.28); overflow: auto; overscroll-behavior: contain; }
+.bl-person::backdrop { background: rgba(15, 23, 42, 0.5); }
+.bl-person:focus { outline: none; }
+html:has(.bl-person[open]) { overflow: hidden; }
+.bl-person-box { position: relative; padding: 44px 48px 40px; }
+.bl-person-grid { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 0 40px; align-items: start; }
+.bl-person-grid .bl-portrait { width: 200px; height: 200px; margin: 0; }
+.bl-person .bl-member-name { margin-top: 4px; padding-right: 36px; font-size: 26px; }
+.bl-person .bl-member-role { font-size: 17px; }
+.bl-person .bl-member-bio { margin-top: 18px; }
+.bl-person-close { position: absolute; top: 14px; right: 14px; margin: 0; }
+.bl-person-close button { display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; padding: 0; border: 0; border-radius: 50%; background: var(--band); color: var(--ink); font-size: 26px; line-height: 1; cursor: pointer; }
+.bl-person-close button:hover { background: var(--rule); }
+/* Without scripts, a profile opened from its address still shows. */
+html:not(.bl-dialogs) .bl-person:target { display: block; position: fixed; inset: 0; z-index: 20; }
 /* groups of members, and the links that jump to them */
 .bl-group { scroll-margin-top: 16px; }
 .bl-group + .bl-group { margin-top: 84px; }
-.bl-group-title { display: flex; align-items: baseline; gap: 12px; margin: 0 0 44px; padding-bottom: 12px; border-bottom: 2px solid var(--ink); font-family: var(--f-head), "Helvetica Neue", Arial, sans-serif; font-size: var(--h2); line-height: 1.3; font-weight: var(--w-head); }
+.bl-group-title { margin: 0 0 44px; padding-bottom: 12px; border-bottom: 2px solid var(--ink); font-family: var(--f-head), "Helvetica Neue", Arial, sans-serif; font-size: var(--h2); line-height: 1.3; font-weight: var(--w-head); }
 .bl-group-title span, .bl-jump a span { font-family: var(--f-label), "Helvetica Neue", Arial, sans-serif; font-size: 13px; font-weight: 500; color: var(--soft); }
 .bl-jump { display: flex; flex-wrap: wrap; gap: 8px 10px; margin-top: 28px; }
 .bl-jump a { padding: 5px 14px; border: 1px solid var(--rule); border-radius: 999px; background: var(--bg); color: var(--ink); font-size: 15px; font-weight: 400; }
 .bl-jump a:hover { border-color: var(--ink); text-decoration: none; }
 .bl-jump a span { margin-left: 4px; }
+.bl-group-title span { margin-left: 10px; white-space: nowrap; }
 
 /* ---------------------------------------------------------------- 10. publications */
 
@@ -521,7 +548,7 @@ html[data-portraits="square"] .bl-member-lead .bl-portrait { border-radius: 30px
   html[data-hero^="band"] .bl-hero { --logo-size: 62px; }
   .bl-parts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .bl-member-lead { gap: 0 56px; }
-  .bl-members { gap: 56px 40px; }
+  .bl-members { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   html[data-areas="grid"] .bl-areas { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
@@ -581,7 +608,10 @@ html[data-portraits="square"] .bl-member-lead .bl-portrait { border-radius: 30px
 
   .bl-member-lead { grid-template-columns: minmax(0, 1fr); margin-bottom: 64px; }
   .bl-member-lead .bl-portrait { width: 220px; height: 220px; margin-bottom: 28px; }
-  .bl-members { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .bl-members { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 24px; }
+  .bl-person-box { padding: 40px 28px 32px; }
+  .bl-person-grid { grid-template-columns: minmax(0, 1fr); }
+  .bl-person-grid .bl-portrait { width: 140px; height: 140px; margin-bottom: 22px; }
 
   .bl-pubs { display: block; }
   .bl-pubs h2.bibliography { margin-bottom: 18px; }
@@ -600,7 +630,12 @@ html[data-portraits="square"] .bl-member-lead .bl-portrait { border-radius: 30px
   :root { --gutter: 20px; }
   .bl-affil img { height: 40px; }
   html[data-hero] .bl-hero { --logo-size: 44px; }
-  .bl-members { grid-template-columns: minmax(0, 1fr); }
+  .bl-members { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 20px; }
+  .bl-member-open .bl-member-name { font-size: 17px; }
+  .bl-member-open .bl-member-role { font-size: 14px; }
+  .bl-person { width: calc(100vw - 20px); max-height: calc(100dvh - 20px); border-radius: 12px; }
+  .bl-person-box { padding: 34px 22px 28px; }
+  .bl-person .bl-member-name { font-size: 23px; }
   html[data-areas="grid"] .bl-areas { grid-template-columns: minmax(0, 1fr); }
   html[data-areas="grid"] .bl-area-wide { grid-column: auto; }
   .bl-pagehead { padding: 40px 0; }

@@ -1,0 +1,38 @@
+{%- comment %}
+  A lab member: a card with photo, name and role. Clicking it opens the
+  member's full profile in a window on the same page (assets/js/site.js).
+  The profile also has its own address, such as /people/#prerna-bhalla.
+{% endcomment -%}
+{%- assign p = include.p -%}
+{%- assign slug = p.name | slugify -%}
+<li class="bl-member-card">
+  <a class="bl-member-open" href="#{{ slug }}" data-member="{{ slug }}" aria-haspopup="dialog">
+    <span class="bl-portrait">
+      {%- if p.photo %}
+      <img src="{{ p.photo | prepend: '/' | relative_url }}" alt="" width="296" height="296" loading="lazy">
+      {%- else %}
+      <span aria-hidden="true">{{ p.name | slice: 0 }}</span>
+      {%- endif %}
+    </span>
+    <span class="bl-member-name">{{ p.name }}</span>
+    <span class="bl-member-role">{{ p.role | split: ";" | first | strip }}</span>
+  </a>
+  <dialog class="bl-person" id="{{ slug }}" aria-labelledby="{{ slug }}-name">
+    <div class="bl-person-box">
+      <form method="dialog" class="bl-person-close"><button type="submit" aria-label="Close">&times;</button></form>
+      <div class="bl-person-grid">
+        <div class="bl-portrait">
+          {%- if p.photo %}
+          <img src="{{ p.photo | prepend: '/' | relative_url }}" alt="{{ p.name }}" width="296" height="296" loading="lazy">
+          {%- else %}
+          <span aria-hidden="true">{{ p.name | slice: 0 }}</span>
+          {%- endif %}
+        </div>
+        <div class="bl-member-body">
+          <h2 class="bl-member-name" id="{{ slug }}-name">{{ p.name }}</h2>
+          {% include person_details.html p=p %}
+        </div>
+      </div>
+    </div>
+  </dialog>
+</li>
