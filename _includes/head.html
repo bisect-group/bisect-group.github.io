@@ -1,5 +1,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 {%- if site.test_site %}
 <meta name="robots" content="noindex, nofollow">
 {%- endif %}
@@ -15,6 +16,7 @@
 <link rel="icon" href="{{ '/assets/img/logos/favicon.ico' | relative_url }}" sizes="any">
 <link rel="icon" href="{{ '/assets/img/logos/favicon-32.png' | relative_url }}" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="{{ '/assets/img/logos/apple-touch-icon.png' | relative_url }}">
+<script>document.documentElement.classList.add("js");try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
 {%- if site.design_lab %}
 {%- comment %} Test site only: the design tool. It sets the design switches on <html> before the page paints. {% endcomment %}
 <script>window.BL_DESIGNS = {{ site.data.designs | jsonify }}; window.BL_BASE = "{{ site.baseurl }}";</script>

@@ -25,7 +25,7 @@
  *   data-gaps     open | filled                       (whether dots between spaced letters react too)
  *   data-crowd    band | block | lens                 (how much of a band the Populations scene uses)
  *   data-opening  none | name                         (lab name written in dots first)
- *   data-palette  coral | teal | saffron | mono | night
+ *   Colours follow the page theme: dark when <html data-theme> is dark, or when it is unset and the system prefers dark.
  * Call BLDotfield.refresh() after changing them.
  *
  * Debug: add ?df_scene=networks&df_t=3.5 to the URL to freeze the hero on one
@@ -74,15 +74,18 @@
 
   // base: resting dot.  glow: resting dot under the lab name, in the 'tint' treatment.
   var PALETTES = {
-    coral:   { base: '#e6eef5', glow: '#f9d3d9', ink: '#17457a', blue: '#3f8fe0', teal: '#18a79b', coral: '#ef5b6c', amber: '#f2ab3a', violet: '#8b72d8', mist: '#8fa9c9', line: '#a9bdd2', rec: '#f6b7bf' },
-    teal:    { base: '#e2edf1', glow: '#c4e9e3', ink: '#12365f', blue: '#3b82d6', teal: '#0f9d8f', coral: '#f0695c', amber: '#f0a630', violet: '#7c6bd6', mist: '#8aa6bf', line: '#a6bccc', rec: '#f7beb6' },
-    saffron: { base: '#eae8f4', glow: '#fbd9b8', ink: '#2d2a72', blue: '#4f7fe0', teal: '#16a394', coral: '#e8554e', amber: '#f08a1c', violet: '#8e5fd0', mist: '#9a97c4', line: '#b4b1d6', rec: '#f5b8b3' },
-    mono:    { base: '#e7eaee', glow: '#cddcfb', ink: '#111827', blue: '#2563eb', teal: '#0d9488', coral: '#e5484d', amber: '#d99a1c', violet: '#7c3aed', mist: '#8a94a3', line: '#a9b1bd', rec: '#f3b6b8' },
-    night:   { base: '#1a3050', glow: '#1d5560', ink: '#dbe7f6', blue: '#6fb1ff', teal: '#3fd0c1', coral: '#ff7d8c', amber: '#ffc55c', violet: '#b39cff', mist: '#7f9cc0', line: '#56729a', rec: '#8a4857' }
+    light: { base: '#e7eaee', glow: '#cddcfb', ink: '#111827', blue: '#2563eb', teal: '#0d9488', coral: '#e5484d', amber: '#d99a1c', violet: '#7c3aed', mist: '#8a94a3', line: '#a9b1bd', rec: '#f3b6b8' },
+    dark:  { base: '#1a3050', glow: '#1d5560', ink: '#dbe7f6', blue: '#6fb1ff', teal: '#3fd0c1', coral: '#ff7d8c', amber: '#ffc55c', violet: '#b39cff', mist: '#7f9cc0', line: '#56729a', rec: '#8a4857' }
   };
   Object.keys(PALETTES).forEach(function (k) {
     Object.keys(PALETTES[k]).forEach(function (c) { PALETTES[k][c] = hex(PALETTES[k][c]); });
   });
+
+  var systemDark = window.matchMedia('(prefers-color-scheme: dark)');
+  function isDark() {
+    var t = document.documentElement.dataset.theme;
+    return t ? t === 'dark' : systemDark.matches;
+  }
 
   function readDesign() {
     var d = document.documentElement.dataset;
@@ -94,7 +97,7 @@
       gaps: d.gaps || 'open',
       crowd: d.crowd || 'band',
       opening: d.opening || 'none',
-      palette: PALETTES[d.palette] ? d.palette : 'coral'
+      palette: isDark() ? 'dark' : 'light'
     };
   }
 
@@ -1214,9 +1217,10 @@
       players.push(list[i].getAttribute('data-dotfield') === 'hero' ? new Hero(list[i]) : new Glyph(list[i]));
     }
   }
-  window.BLDotfield = {
-    refresh: function () { players.forEach(function (p) { p.refresh(); }); }
-  };
+  function refresh() { players.forEach(function (p) { p.refresh(); }); }
+  window.BLDotfield = { refresh: refresh };
+  systemDark.addEventListener('change', refresh);
+  new MutationObserver(refresh).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();

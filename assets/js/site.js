@@ -1,3 +1,20 @@
+// Light and dark theme. head.html applies a saved choice before the page paints.
+(function () {
+  var button = document.querySelector('.bl-theme');
+  if (!button) return;
+  var root = document.documentElement;
+  var query = window.matchMedia('(prefers-color-scheme: dark)');
+  function dark() { return root.dataset.theme ? root.dataset.theme === 'dark' : query.matches; }
+  function sync() { button.setAttribute('aria-pressed', dark() ? 'true' : 'false'); }
+  button.addEventListener('click', function () {
+    root.dataset.theme = dark() ? 'light' : 'dark';
+    try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
+    sync();
+  });
+  query.addEventListener('change', sync);
+  sync();
+})();
+
 // Small-screen menu.
 (function () {
   var button = document.querySelector('.bl-menu');

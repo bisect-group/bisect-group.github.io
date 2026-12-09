@@ -63,22 +63,6 @@ knobs:
     options:
       - {key: none, label: "None"}
       - {key: name, label: "Name in dots"}
-  - key: font
-    label: Type
-    options:
-      - {key: inter, label: "Inter"}
-      - {key: plex, label: "IBM Plex"}
-      - {key: grotesk, label: "Space Grotesk"}
-      - {key: serif, label: "Source Serif"}
-      - {key: manrope, label: "Manrope"}
-  - key: palette
-    label: Colours
-    options:
-      - {key: coral, label: "Navy and coral"}
-      - {key: teal, label: "Navy and teal"}
-      - {key: saffron, label: "Indigo and saffron"}
-      - {key: mono, label: "Ink and blue"}
-      - {key: night, label: "Night"}
   - key: areas
     label: Research areas
     options:
@@ -93,72 +77,70 @@ knobs:
 # Decided on 6 Dec 2026, so no longer switches: the dots are always large,
 # filled and fixed in place, and the lab name is always BiSECt over LAB.
 # News was taken off the site the same day, so its layout switch is gone too.
+# Locked on 9 Dec 2026 to Inter and Ink and blue, so type and colours are no longer
+# switches. Dark mode follows the system and the header toggle.
 
 versions:
   - key: live-candidate
     name: "Live candidate, 6 Dec"
     note: Saved in the design tool on 6 Dec 2026 as "test_6_12_possible_live_version". Name inside the band, gaps faded, outbreak beside the name, Inter, ink and blue.
-    set: {hero: band-inset, behind: soft, strength: medium, gaps: filled, crowd: block, shape: lens, opening: none, font: inter, palette: mono, areas: rows, portraits: circle}
+    set: {hero: band-inset, behind: soft, strength: medium, gaps: filled, crowd: block, shape: lens, opening: none, areas: rows, portraits: circle}
   - key: v1-claude
     name: "v1 Claude, dots fade"
     note: Full-width band. BiSECt sits on the band's lower edge with LAB below it. The dots fade gently next to the letters.
-    set: {hero: band-left, behind: soft, strength: medium, gaps: open, crowd: band, shape: lens, opening: none, font: plex, palette: teal, areas: grid, portraits: square}
+    set: {hero: band-left, behind: soft, strength: medium, gaps: open, crowd: band, shape: lens, opening: none, areas: grid, portraits: square}
   - key: v1-claude-light
     name: "v1 Claude, dots fade lightly"
     note: The same, with a lighter fade. The dots stay clearly visible between the letters.
-    set: {hero: band-left, behind: soft, strength: light, gaps: open, crowd: band, shape: lens, opening: none, font: plex, palette: teal, areas: grid, portraits: square}
+    set: {hero: band-left, behind: soft, strength: light, gaps: open, crowd: band, shape: lens, opening: none, areas: grid, portraits: square}
   - key: v1-claude-tint
     name: "v1 Claude, dots change colour"
     note: The same, but the dots next to the letters shift to a pale tint of the accent colour.
-    set: {hero: band-left, behind: tint, strength: strong, gaps: open, crowd: band, shape: lens, opening: none, font: plex, palette: teal, areas: grid, portraits: square}
+    set: {hero: band-left, behind: tint, strength: strong, gaps: open, crowd: band, shape: lens, opening: none, areas: grid, portraits: square}
   - key: v1-claude-small
     name: "v1 Claude, dots shrink"
     note: The same, but the dots get smaller next to the letters.
-    set: {hero: band-left, behind: small, strength: strong, gaps: open, crowd: band, shape: lens, opening: none, font: plex, palette: teal, areas: grid, portraits: square}
+    set: {hero: band-left, behind: small, strength: strong, gaps: open, crowd: band, shape: lens, opening: none, areas: grid, portraits: square}
   - key: band-inset
     name: "Name inside, dots fade"
     note: Full-width band with the name inside it on the left and the scenes on the right. The dots fade gently next to the letters.
-    set: {hero: band-inset, behind: soft, strength: medium, gaps: open, crowd: band, shape: lens, opening: none, font: grotesk, palette: saffron, areas: grid, portraits: circle}
+    set: {hero: band-inset, behind: soft, strength: medium, gaps: open, crowd: band, shape: lens, opening: none, areas: grid, portraits: circle}
   - key: band-inset-tint
     name: "Name inside, dots change colour"
     note: The same, but the dots next to the letters shift to a pale tint of the accent colour.
-    set: {hero: band-inset, behind: tint, strength: strong, gaps: open, crowd: band, shape: lens, opening: none, font: grotesk, palette: saffron, areas: grid, portraits: circle}
+    set: {hero: band-inset, behind: tint, strength: strong, gaps: open, crowd: band, shape: lens, opening: none, areas: grid, portraits: circle}
   - key: band-inset-gaps
     name: "Name inside, gaps faded too"
     note: Name inside the band. The dots between L, A and B fade as well, so none stand out between the letters.
-    set: {hero: band-inset, behind: soft, strength: medium, gaps: filled, crowd: band, shape: lens, opening: none, font: grotesk, palette: saffron, areas: grid, portraits: circle}
+    set: {hero: band-inset, behind: soft, strength: medium, gaps: filled, crowd: band, shape: lens, opening: none, areas: grid, portraits: circle}
   - key: band-inset-block
     name: "Name inside, outbreak beside the name"
     note: Name inside the band. The Populations scene keeps to the same area on the right as the other scenes and never reaches the name.
-    set: {hero: band-inset, behind: soft, strength: medium, gaps: filled, crowd: block, shape: lens, opening: none, font: grotesk, palette: saffron, areas: grid, portraits: circle}
+    set: {hero: band-inset, behind: soft, strength: medium, gaps: filled, crowd: block, shape: lens, opening: none, areas: grid, portraits: circle}
   - key: band-inset-lens
     name: "Name inside, outbreak in a lens"
     note: The same, but the Populations scene is cut to the lens outline of the first design.
-    set: {hero: band-inset, behind: soft, strength: medium, gaps: filled, crowd: lens, shape: lens, opening: none, font: grotesk, palette: saffron, areas: grid, portraits: circle}
+    set: {hero: band-inset, behind: soft, strength: medium, gaps: filled, crowd: lens, shape: lens, opening: none, areas: grid, portraits: circle}
   - key: band-below
     name: "Name below"
     note: Full-width band. The name sits under the band on the left and does not touch it.
-    set: {hero: band-below, behind: soft, strength: medium, gaps: open, crowd: band, shape: lens, opening: none, font: inter, palette: coral, areas: rows, portraits: circle}
+    set: {hero: band-below, behind: soft, strength: medium, gaps: open, crowd: band, shape: lens, opening: none, areas: rows, portraits: circle}
   - key: band-centre
     name: "Name centre"
     note: Full-width band. BiSECt sits on the middle of the lower edge with LAB below it.
-    set: {hero: band-center, behind: soft, strength: medium, gaps: open, crowd: band, shape: lens, opening: none, font: inter, palette: coral, areas: rows, portraits: circle}
+    set: {hero: band-center, behind: soft, strength: medium, gaps: open, crowd: band, shape: lens, opening: none, areas: rows, portraits: circle}
   - key: v0
     name: "v0 layout"
     note: The first iteration, rebuilt from the switches. The frozen copy is the exact original.
-    set: {hero: side, behind: soft, strength: medium, gaps: open, crowd: band, shape: lens, opening: none, font: inter, palette: coral, areas: rows, portraits: circle}
+    set: {hero: side, behind: soft, strength: medium, gaps: open, crowd: band, shape: lens, opening: none, areas: rows, portraits: circle}
   - key: stage-dish
     name: "Centred dish"
     note: No band. The name is centred over a round dish of dots.
-    set: {hero: stage, behind: soft, strength: medium, gaps: open, crowd: band, shape: dish, opening: none, font: serif, palette: mono, areas: grid, portraits: square}
+    set: {hero: stage, behind: soft, strength: medium, gaps: open, crowd: band, shape: dish, opening: none, areas: grid, portraits: square}
   - key: side-capsule
     name: "Side capsule"
     note: Close to v0, but the field is a capsule that opens with the name in dots.
-    set: {hero: side, behind: soft, strength: medium, gaps: open, crowd: band, shape: capsule, opening: name, font: manrope, palette: teal, areas: rows, portraits: circle}
-  - key: v1-night
-    name: "v1 Claude, night"
-    note: v1 Claude on a dark background, opening with the name in dots.
-    set: {hero: band-left, behind: soft, strength: medium, gaps: open, crowd: band, shape: lens, opening: name, font: plex, palette: night, areas: grid, portraits: square}
+    set: {hero: side, behind: soft, strength: medium, gaps: open, crowd: band, shape: capsule, opening: name, areas: rows, portraits: circle}
 
 frozen:
   - tag: v0

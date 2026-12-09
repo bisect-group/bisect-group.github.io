@@ -46,10 +46,11 @@ Optional bib fields: `abbr`, `html` (project page), `pdf`, `doi`, `code`, `arxiv
 
 ## Design switches and versions
 
-The look of the site is set by switches: hero layout, how the dots behave next to the lab name and how strongly, dot field outline, opening scene, type, colours, research layout, and portrait shape. `_data/designs.yml` lists every switch and its options, the named versions (each a combination of switch values), and which version is the default.
+The look of the site is set by switches: hero layout, how the dots behave next to the lab name and how strongly, dot field outline, opening scene, research layout, and portrait shape. `_data/designs.yml` lists every switch and its options, the named versions (each a combination of switch values), and which version is the default.
 
 - The default version's switches are written onto `<html>` as `data-` attributes when the site is built. `assets/css/site.css` and `assets/js/dotfield.js` read them.
 - To change the site's design, change `default` in `_data/designs.yml`, or edit that version's `set`.
+- Type (Inter) and colours (Ink and blue) are fixed since 9 Dec 2026. They are plain tokens in `:root` in `assets/css/site.css`.
 - To add a switch option, add it to `knobs` in `_data/designs.yml` and write its CSS under the matching section of `assets/css/site.css`.
 
 The design tool, the Versions page, and the frozen copies exist only on the test copy of the site, where `TESTING.md` covers them.
@@ -90,7 +91,8 @@ The tab icon files are `favicon.ico`, `favicon-32.png`, `favicon-192.png`, and `
 ## Theme
 
 - Layouts are in `_layouts/`, partials in `_includes/`, and styles in `assets/css/site.css`.
-- The fonts (Inter, IBM Plex Sans and Mono, Space Grotesk, Source Serif 4, Manrope) are in `assets/fonts/` with their licences. The site loads no external resources. A browser downloads only the fonts the chosen design uses.
+- The font (Inter) is in `assets/fonts/` with its licence. The site loads no external resources.
+- Dark mode follows the system setting on a first visit. The round button in the header switches it and saves the choice in `localStorage` (`theme`). A small script in `_includes/head.html` applies the saved choice before the page paints. The dark colours are the second token block in `assets/css/site.css` (written twice: once for `data-theme="dark"`, once for the system setting). `assets/js/dotfield.js` has a matching dark set of dot colours and redraws when the theme changes.
 - The first version (v0) follows the layout of the Newman Lab site at Stanford (<https://anlab.stanford.edu>). Later versions move away from it. The code and the animation are written for this site.
 
 ## Licence
