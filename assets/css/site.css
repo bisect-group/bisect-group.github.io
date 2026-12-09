@@ -2,9 +2,10 @@
  * BiSECt Lab site styles.
  *
  * Fonts are bundled in assets/fonts; the site loads nothing from other servers.
+ * Type (Inter) and colours (ink and blue) are fixed. Dark mode follows the system
+ * and the header toggle (html[data-theme], set by _includes/head.html and site.js).
  *
  * The design switches live on <html> as data- attributes (see _data/designs.yml):
- *   data-palette, data-font           colours and type, sections 1 and 2
  *   data-hero, data-shape             the home page hero, section 5
  *   data-areas, data-portraits        page pieces, sections 7 and 9
  * data-behind, data-strength and data-opening are read by assets/js/dotfield.js.
@@ -17,90 +18,63 @@
 @font-face { font-family: "Inter"; font-weight: 500; font-style: normal; font-display: swap; src: url("../fonts/inter-latin-500-normal.woff2") format("woff2"); }
 @font-face { font-family: "Inter"; font-weight: 600; font-style: normal; font-display: swap; src: url("../fonts/inter-latin-600-normal.woff2") format("woff2"); }
 @font-face { font-family: "Inter"; font-weight: 700; font-style: normal; font-display: swap; src: url("../fonts/inter-latin-700-normal.woff2") format("woff2"); }
-@font-face { font-family: "IBM Plex Sans"; font-weight: 300; font-style: normal; font-display: swap; src: url("../fonts/ibm-plex-sans-latin-300-normal.woff2") format("woff2"); }
-@font-face { font-family: "IBM Plex Sans"; font-weight: 400; font-style: normal; font-display: swap; src: url("../fonts/ibm-plex-sans-latin-400-normal.woff2") format("woff2"); }
-@font-face { font-family: "IBM Plex Sans"; font-weight: 500; font-style: normal; font-display: swap; src: url("../fonts/ibm-plex-sans-latin-500-normal.woff2") format("woff2"); }
-@font-face { font-family: "IBM Plex Sans"; font-weight: 600; font-style: normal; font-display: swap; src: url("../fonts/ibm-plex-sans-latin-600-normal.woff2") format("woff2"); }
-@font-face { font-family: "IBM Plex Mono"; font-weight: 400; font-style: normal; font-display: swap; src: url("../fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2"); }
-@font-face { font-family: "IBM Plex Mono"; font-weight: 500; font-style: normal; font-display: swap; src: url("../fonts/ibm-plex-mono-latin-500-normal.woff2") format("woff2"); }
-@font-face { font-family: "Space Grotesk"; font-weight: 400; font-style: normal; font-display: swap; src: url("../fonts/space-grotesk-latin-400-normal.woff2") format("woff2"); }
-@font-face { font-family: "Space Grotesk"; font-weight: 500; font-style: normal; font-display: swap; src: url("../fonts/space-grotesk-latin-500-normal.woff2") format("woff2"); }
-@font-face { font-family: "Space Grotesk"; font-weight: 600; font-style: normal; font-display: swap; src: url("../fonts/space-grotesk-latin-600-normal.woff2") format("woff2"); }
-@font-face { font-family: "Source Serif 4"; font-weight: 400; font-style: normal; font-display: swap; src: url("../fonts/source-serif-4-latin-400-normal.woff2") format("woff2"); }
-@font-face { font-family: "Source Serif 4"; font-weight: 600; font-style: normal; font-display: swap; src: url("../fonts/source-serif-4-latin-600-normal.woff2") format("woff2"); }
-@font-face { font-family: "Manrope"; font-weight: 400; font-style: normal; font-display: swap; src: url("../fonts/manrope-latin-400-normal.woff2") format("woff2"); }
-@font-face { font-family: "Manrope"; font-weight: 500; font-style: normal; font-display: swap; src: url("../fonts/manrope-latin-500-normal.woff2") format("woff2"); }
-@font-face { font-family: "Manrope"; font-weight: 600; font-style: normal; font-display: swap; src: url("../fonts/manrope-latin-600-normal.woff2") format("woff2"); }
-@font-face { font-family: "Manrope"; font-weight: 700; font-style: normal; font-display: swap; src: url("../fonts/manrope-latin-700-normal.woff2") format("woff2"); }
+
+/* ---------------------------------------------------------------- 2. type and colours */
 
 /* body: running text.  head: headings and the lab name.  label: small capitals. */
 :root {
   --f-body: "Inter"; --f-head: "Inter"; --f-label: "Inter";
   --w-body: 300; --w-head: 500; --w-name: 600; --w-label: 300;
   --h2: 24px; --label-space: 0.02em;
-}
-html[data-font="plex"] {
-  --f-body: "IBM Plex Sans"; --f-head: "IBM Plex Sans"; --f-label: "IBM Plex Mono";
-  --w-label: 400; --label-space: 0.03em;
-}
-html[data-font="grotesk"] {
-  --f-head: "Space Grotesk"; --f-label: "Space Grotesk";
-  --w-label: 400; --h2: 25px;
-}
-html[data-font="serif"] {
-  --f-head: "Source Serif 4";
-  --w-head: 600; --h2: 26px;
-}
-html[data-font="manrope"] {
-  --f-body: "Manrope"; --f-head: "Manrope"; --f-label: "Manrope";
-  --w-body: 400; --w-head: 600; --w-name: 700; --w-label: 500;
-}
 
-/* ---------------------------------------------------------------- 2. colours */
-
-:root {
+  color-scheme: light;
   --bg: #fff;
-  --ink: #17457a;          /* text and headings */
-  --ink-deep: #0f3360;
-  --muted: #5b7891;        /* secondary text */
-  --soft: #8fa4b8;         /* quiet labels */
-  --link: #d63c56;
-  --link-hover: #ad2440;
-  --panel: #e4eefa;        /* news box */
-  --panel-ink: #55718c;
-  --band: #f8fafc;         /* grey sections */
-  --rule: #d5e0ec;
-  --dot: #e6eef5;          /* resting dot colour, same as in dotfield.js */
-  --mark: #fde3e7;
+  --ink: #111827;          /* text and headings */
+  --ink-deep: #030712;
+  --muted: #5b6472;        /* secondary text */
+  --soft: #9aa2ae;         /* quiet labels */
+  --link: #1d4ed8;
+  --link-hover: #1e3a8a;
+  --panel: #eef1f5;        /* news box */
+  --panel-ink: #4b5563;
+  --band: #f7f8fa;         /* grey sections */
+  --rule: #dde1e7;
+  --dot: #e7eaee;          /* resting dot colour, same as in dotfield.js */
+  --mark: #dbe7ff;
+  --shadow: 0 24px 70px rgba(15, 23, 42, 0.28);
+  --show-sun: none; --show-moon: block;   /* which theme icon the header toggle shows */
   --wrap: 1110px;
   --gutter: 24px;
   --logo-size: 66px;
 }
-html[data-palette="teal"] {
-  --ink: #12365f; --ink-deep: #0b2748; --muted: #56728a; --soft: #8aa3b5;
-  --link: #0b7d72; --link-hover: #075e56;
-  --panel: #e1f1ee; --panel-ink: #456a6f; --band: #f6f9fa; --rule: #d3dfe6; --dot: #e2edf1; --mark: #d5f0ec;
-}
-html[data-palette="saffron"] {
-  --ink: #2d2a72; --ink-deep: #1f1c58; --muted: #66648f; --soft: #9a98bd;
-  --link: #c2540a; --link-hover: #94400a;
-  --panel: #efecfa; --panel-ink: #5c5a8a; --band: #f9f8fc; --rule: #dcd9ee; --dot: #eae8f4; --mark: #fde6d2;
-}
-html[data-palette="mono"] {
-  --ink: #111827; --ink-deep: #030712; --muted: #5b6472; --soft: #9aa2ae;
-  --link: #1d4ed8; --link-hover: #1e3a8a;
-  --panel: #eef1f5; --panel-ink: #4b5563; --band: #f7f8fa; --rule: #dde1e7; --dot: #e7eaee; --mark: #dbe7ff;
-}
-html[data-palette="night"] {
-  --bg: #0b1a2e;
-  --ink: #dbe7f6; --ink-deep: #fff; --muted: #9db3cc; --soft: #6f8aa8;
-  --link: #ff8fa0; --link-hover: #ffb9c3;
-  --panel: #132a47; --panel-ink: #b3c6dc; --band: #0f2138; --rule: #26405f; --dot: #1a3050; --mark: #4a2a3a;
+
+/* Dark: the same tokens. Keep the two blocks equal (the second is for visitors without a saved choice). */
+:root[data-theme="dark"] {
   color-scheme: dark;
+  --bg: #0b1a2e;
+  --ink: #dbe7f6; --ink-deep: #fff; --muted: #9db3cc; --soft: #8aa4c2;
+  --link: #8ab4f8; --link-hover: #b9d4fc;
+  --panel: #132a47; --panel-ink: #b3c6dc; --band: #0f2138; --rule: #26405f; --dot: #1a3050; --mark: #1e3a6e;
+  --shadow: 0 24px 70px rgba(0, 0, 0, 0.6), 0 0 0 1px var(--rule);
+  --show-sun: block; --show-moon: none;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #0b1a2e;
+    --ink: #dbe7f6; --ink-deep: #fff; --muted: #9db3cc; --soft: #8aa4c2;
+    --link: #8ab4f8; --link-hover: #b9d4fc;
+    --panel: #132a47; --panel-ink: #b3c6dc; --band: #0f2138; --rule: #26405f; --dot: #1a3050; --mark: #1e3a6e;
+    --shadow: 0 24px 70px rgba(0, 0, 0, 0.6), 0 0 0 1px var(--rule);
+    --show-sun: block; --show-moon: none;
+  }
 }
 
 /* The institute logos have white backgrounds; give them a tile to sit on. */
-html[data-palette="night"] .bl-affil img, html[data-palette="night"] .bl-footer-logos img { padding: 4px; border-radius: 8px; background: #fff; }
+:root[data-theme="dark"] :is(.bl-affil, .bl-footer-logos) img { padding: 4px; border-radius: 8px; background: #fff; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) :is(.bl-affil, .bl-footer-logos) img { padding: 4px; border-radius: 8px; background: #fff; }
+}
 
 /* ---------------------------------------------------------------- 3. base */
 
@@ -122,6 +96,7 @@ img { max-width: 100%; height: auto; }
 a { color: var(--link); text-decoration: none; }
 a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
 a:focus-visible, button:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; border-radius: 2px; }
+.bl-theme:focus-visible { border-radius: 50%; }
 p { margin: 0 0 1.1em; }
 strong, b { font-weight: 500; }
 hr { border: 0; border-top: 3px solid currentColor; margin: 22px 0; }
@@ -140,7 +115,6 @@ hr { border: 0; border-top: 3px solid currentColor; margin: 22px 0; }
   letter-spacing: var(--label-space);
   text-transform: uppercase;
 }
-html[data-font="plex"] .bl-eyebrow { font-size: 15px; }
 .bl-h2 {
   margin: 0 0 30px;
   font-family: var(--f-head), "Helvetica Neue", Arial, sans-serif;
@@ -162,7 +136,7 @@ html[data-font="plex"] .bl-eyebrow { font-size: 15px; }
 .bl-wordmark-a { font-weight: var(--w-name); letter-spacing: 0.02em; }
 .bl-wordmark-b { font-weight: 300; letter-spacing: 0.16em; }
 
-.bl-nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0 26px; }
+.bl-nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0 26px; margin-left: auto; }
 .bl-nav a {
   position: relative;
   padding: 14px 0;
@@ -185,6 +159,14 @@ html[data-font="plex"] .bl-eyebrow { font-size: 15px; }
   transition: transform 0.28s ease-out;
 }
 .bl-nav a:hover::after, .bl-nav a:focus-visible::after, .bl-nav a[aria-current="page"]::after { transform: scaleX(1); transform-origin: left center; }
+
+.bl-theme { visibility: hidden; }
+html.js .bl-theme { visibility: visible; }
+.bl-theme { order: 1; display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; padding: 0; border: 1px solid var(--rule); border-radius: 50%; background: none; color: var(--ink); cursor: pointer; }
+.bl-theme:hover { border-color: var(--ink); }
+.bl-theme svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.bl-theme-sun { display: var(--show-sun); }
+.bl-theme-moon { display: var(--show-moon); }
 
 .bl-menu { display: none; background: none; border: 0; padding: 10px; margin-right: -10px; cursor: pointer; color: var(--ink); }
 .bl-menu-bars, .bl-menu-bars::before, .bl-menu-bars::after { display: block; width: 26px; height: 2px; background: currentColor; border-radius: 1px; }
@@ -237,7 +219,6 @@ html[data-font="plex"] .bl-eyebrow { font-size: 15px; }
   cursor: pointer;
   transition: color 0.3s ease;
 }
-html[data-font="plex"] .bl-scales button { font-size: 12.5px; letter-spacing: 0.08em; }
 .bl-scales button::after {
   content: "";
   position: absolute;
@@ -408,7 +389,6 @@ html[data-areas="grid"] .bl-area-more > p.bl-area-more-title { display: block; m
 /* ---------------------------------------------------------------- 9. members */
 
 .bl-member-name { margin: 0 0 6px; font-family: var(--f-head), "Helvetica Neue", Arial, sans-serif; font-size: 24px; line-height: 1.3; font-weight: 400; }
-html[data-font="serif"] .bl-member-name { font-weight: 600; }
 .bl-member-role { margin: 0; font-size: 18px; font-weight: 400; line-height: 1.5; }
 .bl-member-meta { margin: 4px 0 0; font-size: 15px; line-height: 1.45; color: var(--muted); }
 .bl-member-bio { margin-top: 22px; font-size: 16px; line-height: 1.6; }
@@ -444,7 +424,7 @@ html[data-portraits="square"] .bl-member-lead .bl-portrait { border-radius: 30px
 .bl-member-open:focus-visible { outline: 2px solid var(--ink); outline-offset: 6px; }
 
 /* A member's profile, in a window over the page. */
-.bl-person { width: min(760px, calc(100vw - 32px)); max-width: none; max-height: calc(100vh - 48px); max-height: calc(100dvh - 48px); margin: auto; padding: 0; border: 0; border-radius: 14px; background: var(--bg); color: var(--ink); box-shadow: 0 24px 70px rgba(15, 23, 42, 0.28); overflow: auto; overscroll-behavior: contain; }
+.bl-person { width: min(760px, calc(100vw - 32px)); max-width: none; max-height: calc(100vh - 48px); max-height: calc(100dvh - 48px); margin: auto; padding: 0; border: 0; border-radius: 14px; background: var(--bg); color: var(--ink); box-shadow: var(--shadow); overflow: auto; overscroll-behavior: contain; }
 .bl-person::backdrop { background: rgba(15, 23, 42, 0.5); }
 .bl-person:focus { outline: none; }
 html:has(.bl-person[open]) { overflow: hidden; }
@@ -555,7 +535,8 @@ html:not(.bl-dialogs) .bl-person:target { display: block; position: fixed; inset
 @media (max-width: 900px) {
   body { font-size: 17px; }
   .bl-bar { padding-top: 20px; padding-bottom: 20px; flex-wrap: wrap; }
-  .bl-menu { display: block; }
+  .bl-theme { order: 0; margin-left: auto; }
+  .bl-menu { display: block; margin-left: 4px; }
   .bl-nav { display: none; flex-basis: 100%; flex-direction: column; gap: 0; padding: 8px 0 4px; }
   .bl-nav.is-open { display: flex; }
   .bl-nav a { padding: 12px 0; font-size: 17px; border-top: 1px solid var(--rule); }
